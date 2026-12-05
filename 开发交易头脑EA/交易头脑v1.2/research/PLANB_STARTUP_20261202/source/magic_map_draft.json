@@ -1,0 +1,79 @@
+{
+  "magic_map": {
+    "S1": 6101,
+    "S2": 6201,
+    "S3": 6301,
+    "S4": 6401,
+    "S5": 6501,
+    "S6": 6601,
+    "S7": 26082152
+  },
+  "s7_identity_magics": [
+    26082152
+  ],
+  "other_checked_magics": {
+    "Intraday": 26082102,
+    "Swing": 26082303
+  },
+  "current_and_prior_s7_sources": [
+    {
+      "path": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\work\\repair_research\\mt5_iteration10_20261004\\Scalping\\source\\TB500_Scalping_Handbook_Daily6_V1.mq5",
+      "sha256": "79faf1f66caf71d5bba88c657810ca582b611c402708b113531460554ebcdc1a",
+      "declarations": [
+        {
+          "line": 482,
+          "text": "input long   InpIntradayMagic            = 26082102;"
+        },
+        {
+          "line": 483,
+          "text": "input long   InpScalpMagic               = 26082152;"
+        },
+        {
+          "line": 484,
+          "text": "input long   InpSwingMagic               = 26082303;"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011\\baseline_restore\\Scalping_TB500_Scalping_DYNAMIC_COST_BREAKEVEN_V1_I15\\TB500_Scalping_DYNAMIC_COST_BREAKEVEN_V1_I15.mq5",
+      "sha256": "cbc629f049f701061c9cbe76e263ed42caef0d53b013b87fbcd79abfe8a0b5de",
+      "declarations": [
+        {
+          "line": 483,
+          "text": "input long   InpIntradayMagic            = 26082102;"
+        },
+        {
+          "line": 484,
+          "text": "input long   InpScalpMagic               = 26082152;"
+        },
+        {
+          "line": 485,
+          "text": "input long   InpSwingMagic               = 26082303;"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011\\MT5_Current_Research\\Scalping\\TB500_Scalping_SPREAD20_I18.mq5",
+      "sha256": "41f443dd4ee26c495354f3955d7931be92e3b09c1e70458fbbf1a446baef4f2f",
+      "declarations": [
+        {
+          "line": 484,
+          "text": "input long   InpIntradayMagic            = 26082102;"
+        },
+        {
+          "line": 485,
+          "text": "input long   InpScalpMagic               = 26082152;"
+        },
+        {
+          "line": 486,
+          "text": "input long   InpSwingMagic               = 26082303;"
+        }
+      ]
+    }
+  ],
+  "selected_magics_unique": true,
+  "s7_max_open_positions": 1,
+  "proposed_s7_max_active_setups": 1,
+  "cross_account_runtime_collision_status": "BLOCKED_EXTERNAL_INSTANCES_NOT_INVENTORIED",
+  "status": "research_draft"
+}

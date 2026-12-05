@@ -1,0 +1,195 @@
+{
+  "base_commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+  "local_date": "2026-12-03",
+  "readback_time_utc": "2026-12-03T10:26:11.4603722Z",
+  "stage": "G4_FILE_PLATFORM_CAPABILITY",
+  "operation": "read-only byte and line checks; historical probes",
+  "new_compile": "NOT RUN",
+  "new_demo": "NOT RUN",
+  "new_tester": "NOT RUN",
+  "re30": "NOT RUN",
+  "git_original_directory": "开发交易头脑EA/交易头脑v1.2/research/PLAN_B_20261018/G4",
+  "local_repair_archive": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\work\\repair_research\\plan_b_20261018",
+  "current_environment": {
+    "fixed_terminal": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\terminal64.exe",
+    "version": "5.0.0.6230",
+    "exe_sha256": "800efc58e49079d8969aa8aed24e89eb53f3ee95a4e551373759d45d12d69fd2",
+    "metaeditor": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\MetaEditor64.exe",
+    "metaeditor_version": "5.0.0.6230",
+    "portable_marker_present": true,
+    "common_files": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files",
+    "terminal_processes": 0,
+    "metaeditor_processes": 0,
+    "tester_processes": 8,
+    "tester_processes_matched_to_services": 8
+  },
+  "demo": [
+    {
+      "run_id": "G4D_2ec93af69f1640aab780be4418bab806",
+      "observed_result": "FAIL",
+      "historical_argv_portable": true,
+      "terminal_original_log": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\MQL5\\Logs\\20261018.log",
+      "original_full_file_sha256": "b26c4009d3ebab38fb6ca24c40108052061d44330bd1dab501b03242a7cbb98b",
+      "selected_line_numbers": [
+        1,
+        2
+      ],
+      "all_selected_lines_equal_git_excerpt": true,
+      "exchange": [
+        {
+          "file": "RESULT.txt",
+          "common_bytes": 251,
+          "common_sha256": "2ae48659cd4a66eade391d4cef49262af342bc15da06f1d0b8ecc5e77f0fcccb",
+          "repair_archive_sha256": "2ae48659cd4a66eade391d4cef49262af342bc15da06f1d0b8ecc5e77f0fcccb",
+          "git_worktree_sha256": "2ae48659cd4a66eade391d4cef49262af342bc15da06f1d0b8ecc5e77f0fcccb",
+          "text_equal": true
+        }
+      ]
+    },
+    {
+      "run_id": "G4D_0420a5ff88e34c2e81c114d131777a6f",
+      "observed_result": "FAIL",
+      "historical_argv_portable": true,
+      "terminal_original_log": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\MQL5\\Logs\\20261018.log",
+      "original_full_file_sha256": "b26c4009d3ebab38fb6ca24c40108052061d44330bd1dab501b03242a7cbb98b",
+      "selected_line_numbers": [
+        3,
+        4
+      ],
+      "all_selected_lines_equal_git_excerpt": true,
+      "exchange": [
+        {
+          "file": "RESULT.txt",
+          "common_bytes": 251,
+          "common_sha256": "0841329adbdd905f441bea600cd4f138ed036f6fafc57e0d45809848f6795cae",
+          "repair_archive_sha256": "0841329adbdd905f441bea600cd4f138ed036f6fafc57e0d45809848f6795cae",
+          "git_worktree_sha256": "0841329adbdd905f441bea600cd4f138ed036f6fafc57e0d45809848f6795cae",
+          "text_equal": true
+        }
+      ]
+    },
+    {
+      "run_id": "G4D_3abe0765c0ac401a8007c34a0662a9d2",
+      "observed_result": "PASS",
+      "historical_argv_portable": true,
+      "terminal_original_log": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\MQL5\\Logs\\20261019.log",
+      "original_full_file_sha256": "00f2547656bd83b5101baf3922cd228b48a28fd93cd0e2397c5459bcaaa9d6ed",
+      "selected_line_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_selected_lines_equal_git_excerpt": true,
+      "exchange": [
+        {
+          "file": "ACK.txt",
+          "common_bytes": 55,
+          "common_sha256": "24eac561439d9865e962e9f3d796d06df5322834efe46a4ca10599bd9c050fcc",
+          "repair_archive_sha256": "24eac561439d9865e962e9f3d796d06df5322834efe46a4ca10599bd9c050fcc",
+          "git_worktree_sha256": "24eac561439d9865e962e9f3d796d06df5322834efe46a4ca10599bd9c050fcc",
+          "text_equal": true
+        },
+        {
+          "file": "DONE.txt",
+          "common_bytes": 111,
+          "common_sha256": "591c229a9de9925f12874ef155067022f89a7f511e9ed69a3b8e99771a59776a",
+          "repair_archive_sha256": "591c229a9de9925f12874ef155067022f89a7f511e9ed69a3b8e99771a59776a",
+          "git_worktree_sha256": "591c229a9de9925f12874ef155067022f89a7f511e9ed69a3b8e99771a59776a",
+          "text_equal": true
+        },
+        {
+          "file": "PING.txt",
+          "common_bytes": 55,
+          "common_sha256": "82284a3da5f24ea08e8509b90b30ed45935ae46cd17460238e88fc9464a2e727",
+          "repair_archive_sha256": "82284a3da5f24ea08e8509b90b30ed45935ae46cd17460238e88fc9464a2e727",
+          "git_worktree_sha256": "82284a3da5f24ea08e8509b90b30ed45935ae46cd17460238e88fc9464a2e727",
+          "text_equal": true
+        },
+        {
+          "file": "RESULT.txt",
+          "common_bytes": 362,
+          "common_sha256": "b390134fd863fee122bbd7a8f3eb8c1a1859e8ad237daa51e2329281f0b64637",
+          "repair_archive_sha256": "b390134fd863fee122bbd7a8f3eb8c1a1859e8ad237daa51e2329281f0b64637",
+          "git_worktree_sha256": "b390134fd863fee122bbd7a8f3eb8c1a1859e8ad237daa51e2329281f0b64637",
+          "text_equal": true
+        }
+      ]
+    }
+  ],
+  "tester": [
+    {
+      "run_id": "G4_60513548b83f49f59dbd21e3405f5e10_A",
+      "historical_argv_portable": true,
+      "journals": [
+        {
+          "file": "journal_0.bin",
+          "repair_archive_sha256": "564f6fc7f973468f4c2bef7b5bc5fb8e028900296c7bcb07b54c31c2e23db577",
+          "archive_and_git_bytes_equal": true,
+          "source": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\Tester\\Agent-127.0.0.1-3000\\logs\\20261018.log",
+          "full_source_present_now": false,
+          "source_offset": 130050,
+          "byte_count": 13012,
+          "g4_lines": 17
+        },
+        {
+          "file": "journal_1.bin",
+          "repair_archive_sha256": "d97d3c5fae46538a33d9792e3616273a343be10045503df41f2dd6732ee352a7",
+          "archive_and_git_bytes_equal": true,
+          "source": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\Tester\\logs\\20261018.log",
+          "full_source_present_now": false,
+          "source_offset": 136228,
+          "byte_count": 13626,
+          "g4_lines": 17
+        }
+      ],
+      "decoded_g4_lines": 34,
+      "all_lines_equal_git_excerpt": true,
+      "common_state_file": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\TB_PLANB_G4\\G4_60513548b83f49f59dbd21e3405f5e10_A\\state.txt",
+      "state_text": "G4_60513548b83f49f59dbd21e3405f5e10_A",
+      "state_bytes": 37,
+      "state_sha256": "1108b5d5a611083b2217198360c664f6871df0696aa50cbb9e44b2a57b6ca8a1",
+      "negative_open_handle": -1,
+      "negative_open_error": 5004,
+      "on_tester": "PASS"
+    },
+    {
+      "run_id": "G4_60513548b83f49f59dbd21e3405f5e10_B",
+      "historical_argv_portable": true,
+      "journals": [
+        {
+          "file": "journal_0.bin",
+          "repair_archive_sha256": "b9b797fcfb570bdd8529446c4892bd976613d8f7cb9e74d69f2a08deffbef6bb",
+          "archive_and_git_bytes_equal": true,
+          "source": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\Tester\\Agent-127.0.0.1-3000\\logs\\20261018.log",
+          "full_source_present_now": false,
+          "source_offset": 143062,
+          "byte_count": 13870,
+          "g4_lines": 19
+        },
+        {
+          "file": "journal_1.bin",
+          "repair_archive_sha256": "64f2037186ce8d347e37fe42c31ff1ea1345fa62b94c27feb5af5bc0edb90b29",
+          "archive_and_git_bytes_equal": true,
+          "source": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\Tester\\logs\\20261018.log",
+          "full_source_present_now": false,
+          "source_offset": 149854,
+          "byte_count": 14428,
+          "g4_lines": 19
+        }
+      ],
+      "decoded_g4_lines": 38,
+      "all_lines_equal_git_excerpt": true,
+      "common_state_file": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\TB_PLANB_G4\\G4_60513548b83f49f59dbd21e3405f5e10_B\\state.txt",
+      "state_text": "G4_60513548b83f49f59dbd21e3405f5e10_B",
+      "state_bytes": 37,
+      "state_sha256": "1b21d6c09c7018bf5c637d2e3dc64147f23ee2f09fa0de3c2d2c246781cd00d2",
+      "negative_open_handle": -1,
+      "negative_open_error": 5004,
+      "on_tester": "PASS"
+    }
+  ]
+}

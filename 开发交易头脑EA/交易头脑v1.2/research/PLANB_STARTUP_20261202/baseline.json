@@ -1,0 +1,203 @@
+{
+  "checked_on": "2026-12-03",
+  "timezone": "Asia/Kuala_Lumpur",
+  "main": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+  "work_branch": "research/plan-b-startup-evidence-20261202",
+  "initial_worktree_status": "clean; existing unrelated .codex/ in original checkout preserved",
+  "published_by": "Codex via chanteck123-ux",
+  "pr_snapshot": [
+    {
+      "number": 20,
+      "state": "closed",
+      "merged": true,
+      "draft": true,
+      "base": "main",
+      "base_sha": "557d952c434b986d8d74cb47417835fb039ce757",
+      "head": "research/plan-b-r5-final-review-20261108",
+      "head_sha": "801674fcfc097be0c19cb7d6f531873308e55b54",
+      "merge_commit_sha": "801674fcfc097be0c19cb7d6f531873308e55b54",
+      "closed_at": "2026-11-08T07:55:21Z",
+      "merged_at": "2026-11-08T07:55:20Z",
+      "url": "https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/20",
+      "title": "[Draft] RiskExecution v1.1 P1：R5复审与正式接口升级提案"
+    },
+    {
+      "number": 24,
+      "state": "open",
+      "merged": false,
+      "draft": true,
+      "base": "main",
+      "base_sha": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "head": "research/plan-b-p2-lock-review-20261202",
+      "head_sha": "89a1fa43d5f7c697670aa9a341ef959f856ccbce",
+      "merge_commit_sha": "e3e76aa89c3c7affe2c76db2cf38a5087a8c56d3",
+      "closed_at": null,
+      "merged_at": null,
+      "url": "https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24",
+      "title": "RiskExecution v1.1 P2：统一锁后启动判定和故障用例"
+    }
+  ],
+  "pr24_review_comments": [
+    {
+      "url": "https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24#issuecomment-7342980318",
+      "who": "chanteck123-ux",
+      "first_line": "复审由 Claude Code 完成，原文由 Codex 代贴。已有用户授权在此记录双方复审。"
+    }
+  ],
+  "af55185_numstat": "15\t5\tcontracts/drafts/planB_v1.1_consistency_check_claude_20261018.md",
+  "fetched_remote_branches": [
+    "f9c8573c834744b6e318ecc67520c88a977f3f66\trefs/heads/draft/risk-execution-interface",
+    "c7a288d7adddb3e12a51f65087cf697573ffd203\trefs/heads/draft/riskexec-v1.1-claude-prefreeze-review",
+    "2db165fb2c25f66d7c370ebf2725e384e8350d77\trefs/heads/draft/strategy-provenance",
+    "454dc9abf0d142705b9e5e29e0ab141580906b09\trefs/heads/draft/v1.1-evidence-scope",
+    "14e52abe5820ea2de5ede04f552fc79a6d66df54\trefs/heads/main",
+    "5235921c22af9b0f8493c963aef6adadf0515619\trefs/heads/research/claude-audit-snapshot-20261107",
+    "7aaa409799bac13c2f0d1e769c90b127cf40fbdc\trefs/heads/research/codex-q11-q16-recheck-20261106",
+    "e634b2b966244ecc7f0aa38ef3d76ba01b0f6369\trefs/heads/research/codex/ea-plan-20260906",
+    "44930b495f900008f3ef211c0256725cebb432e6\trefs/heads/research/combined/codex/fee-rounding",
+    "c75c488fa7c3feddf01de2edd9314f99e689d8fa\trefs/heads/research/combined/codex/fxpro-research-delivery",
+    "2f7a3586729c7886b7beb74564fd79d5e21b6238\trefs/heads/research/combined/codex/risk-normalization",
+    "ccc4ece0274b5993e44bb44731bfd947e2ad298b\trefs/heads/research/kronos-knowledge-20261101",
+    "3b7021f91ae8db1d34cd48649a8ae50fb8ce48d7\trefs/heads/research/lean-gold/native-backtest-20260920",
+    "1f9e1b395e07ee7f71c66dba49e48846c32f3a64\trefs/heads/research/lean-snapshot-20261101",
+    "56bba07e423b6a88c9aef0d9d38df5104db59bb5\trefs/heads/research/plan-b-claude-evidence-review-20261019",
+    "dff9a05a2d5cc0d326cb97eee3f19d37edd1ab90\trefs/heads/research/plan-b-interface-resolution-20261021",
+    "7fb9b159b917ae022ae590edfe2b19c5176b7ea8\trefs/heads/research/plan-b-local-evidence-20261018",
+    "89a1fa43d5f7c697670aa9a341ef959f856ccbce\trefs/heads/research/plan-b-p2-lock-review-20261202",
+    "801674fcfc097be0c19cb7d6f531873308e55b54\trefs/heads/research/plan-b-r5-final-review-20261108",
+    "b7ee11548770e6c3945e9fb49c74db4b68357846\trefs/heads/research/plan-b-v1.1-claude-integration-20261021",
+    "e74983f50b42ac0ede891ff2472baefb78b429f0\trefs/heads/research/python/gsm-gold-analyzer-source-v1",
+    "8326fbab6ee8beb2a0db77aa1f1663e08c4bff41\trefs/heads/research/python/gsm-gold-analyzer-v1",
+    "c5fef14a5f81db8c331b5dea9713955c411f763e\trefs/heads/research/quantskills-archive-20261101",
+    "78473bc5d6a4e7cc02ffee3efe576aad0ff7bec5\trefs/heads/research/scalping/codex/nearest-zone",
+    "f608bc0c09a32a335a20b4c0aefd711a6a0ea377\trefs/heads/review/claude-pr20-r5-20261108"
+  ],
+  "documents": [
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "AGENTS.md",
+      "blob": "38f94f062533fc28771588207ce4e09a19699399",
+      "git_bytes_sha256": "d140d064d35146aef5bdfcd83ab152220b780f2e7aa08cb4822b0803b1679915",
+      "lines": 86
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "CLAUDE.md",
+      "blob": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+      "git_bytes_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+      "lines": 1
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "开发交易头脑EA/交易头脑v1.2/CLAUDE.md",
+      "blob": "e415c3b3408628ae094bd5a412e6030ea8014ba8",
+      "git_bytes_sha256": "726b3955906dfc3f7cad3b525934cb44dd31b9b2bb779e8ba830d37f4a9d8fb7",
+      "lines": 7
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "开发交易头脑EA/交易头脑v1.2/README.md",
+      "blob": "8f166c143dcce09e07baf9ce36dece5728673b67",
+      "git_bytes_sha256": "419463170d1943303de1e1a10bd6a280c49b51455354732c6e3e89e6948981e7",
+      "lines": 62
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "开发交易头脑EA/交易头脑v1.2/docs/PLAN_CN.md",
+      "blob": "75fc9fa682520fd82526bb84d86c088865d18756",
+      "git_bytes_sha256": "0d812e1fd502e3b718552d74e080d06f91be998d0d32b7677836d87fe9196786",
+      "lines": 366
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "开发交易头脑EA/交易头脑v1.2/docs/COLLABORATION_CN.md",
+      "blob": "7b60c8bbef4b80957a1606e33e0a9440fc185fa1",
+      "git_bytes_sha256": "57081475488ce53acb695e8c63411f5b7e542570bffcd9a029fbd4dc05a9cb44",
+      "lines": 109
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "开发交易头脑EA/交易头脑v1.2/research/CURRENT.json",
+      "blob": "d017d2bde649ce8af73a0cc5fd55338fc3fdbeab",
+      "git_bytes_sha256": "acc039b5312764d5f596a58ee278fd20e52e244fee36be080bd325ea113058b4",
+      "lines": 1573
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "开发交易头脑EA/交易头脑v1.2/research/evidence/MT5_ITERATION18_SELECTION_20261012.json",
+      "blob": "7652921a0bba99591e8c9ae54605a576713b8533",
+      "git_bytes_sha256": "3c2d5371836b65c6baa3b917db78f41b0fba0dc80edebee26bbbc0d4e31475ce",
+      "lines": 79
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "开发交易头脑EA/交易头脑v1.2/research/evidence/MT5_ITERATION18_DELIVERY_20261012.json",
+      "blob": "408831fb0daf8487d54c6175e338d680a742becd",
+      "git_bytes_sha256": "865a26a76449bb8bf137d080a798e87e2f3a60fb632e85baf8a585ec8d18b7f9",
+      "lines": 11
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "contracts/risk_execution_interface.md",
+      "blob": "122d9e70d61927e9ac0661068577e886ee0048f0",
+      "git_bytes_sha256": "77a9314066c6a50d37e30cf5a6dee127fa18170b238a59f0105c74a4d8240182",
+      "lines": 557
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "contracts/drafts/risk_execution_interface_v1.1_draft.md",
+      "blob": "152294c28ed5f3e4098b8cfb0f350180cdda6dde",
+      "git_bytes_sha256": "a32b7794ccf17c60ad1a60ec135b0add6493d8ce436ab06dac930389ac59608e",
+      "lines": 554
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "contracts/drafts/planB_v1.1_consistency_check_claude_20261018.md",
+      "blob": "c52c0cae81420fa786e252cfd8e150641f5ee186",
+      "git_bytes_sha256": "c922df398a69fb03937abc8a1177958a2f2b5e9f76e51e6a1b400f8459298913",
+      "lines": 103
+    },
+    {
+      "commit": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+      "path": "contracts/drafts/planB_v1.1_P1_claude_review_20261108.md",
+      "blob": "59b6867910bacfc59f0623435ae13b67092420c6",
+      "git_bytes_sha256": "55c880636810477a305188fb30af1027300d561e4f075bb6447517601925edfa",
+      "lines": 54
+    },
+    {
+      "commit": "557d952c434b986d8d74cb47417835fb039ce757",
+      "path": "contracts/risk_execution_interface.md",
+      "blob": "2dbd0d3476cf6a1db86ab78ffa130844226e2c21",
+      "git_bytes_sha256": "abc3e89bbd12b54e01c55d3689a42fe193c106d1d4d4fdb96ca67d584a64b1f1",
+      "lines": 205
+    },
+    {
+      "commit": "af551855bc4cc40470f44cad57cff553570f2102",
+      "path": "contracts/drafts/planB_v1.1_consistency_check_claude_20261018.md",
+      "blob": "2d358ca19e13c20cb19fcb2a4f0a9065c527c443",
+      "git_bytes_sha256": "6b538bd86b235ba452e88ff7aa89345b621804c8dbfa203b54b365416d3967f3",
+      "lines": 101
+    },
+    {
+      "commit": "3f774d200b46b1a85c52cbcac918c72e7c358005",
+      "path": "contracts/drafts/planB_v1.1_consistency_check_claude_20261018.md",
+      "blob": "3167795ce2c4fe5e9a6966d78c87be89c75c1d1a",
+      "git_bytes_sha256": "637090c4048cc497e7c2aa6acd40f5688fef97521a12f6a684c4d8eca8d55a9e",
+      "lines": 91
+    },
+    {
+      "commit": "454dc9abf0d142705b9e5e29e0ab141580906b09",
+      "path": "contracts/drafts/v1.1_preliminary_evidence_iteration10_cn.md",
+      "blob": "c654b694cc9e4b33987ac12fede2b1a8416aec23",
+      "git_bytes_sha256": "05f1aea13a9fef9d2315551dc3d6671bc161c2d2bf954901cacae92e655e5282",
+      "lines": 81
+    },
+    {
+      "commit": "89a1fa43d5f7c697670aa9a341ef959f856ccbce",
+      "path": "contracts/risk_execution_interface.md",
+      "blob": "b4296adb875613a0211bbdf18c3625b61c4db238",
+      "git_bytes_sha256": "ec580dd4a3743f53d231fcf404335884234810592e88f70470adcc6399dd4aad",
+      "lines": 557
+    }
+  ]
+}
