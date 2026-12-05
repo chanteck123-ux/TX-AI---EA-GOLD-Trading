@@ -15,3 +15,5 @@
 S4 的两份 Tester 合约快照均记录 point 和 tick size 为 0.01，合约大小 100，最小量和步长 0.01。原件标记 `cost_model=UNCALIBRATED`。Digits、当前账户模式与杠杆、GOLD 实际保证金和 Stop Out、佣金、swap、点差分布及滑点仍须在相应环境核实。研究延迟 0–250 ms；表内两份运行只覆盖 250 ms。
 
 本批交 Claude Code 按核对文件第三节检视证据与缺口。已存在的 [PR #24](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24) 承接 v1.1 P2；具体 PR 的用户批准及冻结发布尚待完成。达到规格门禁后，由 Claude 按当次授权先做 S4，Codex 执行固定终端原生验证。
+
+12 月 5 日 Claude Code 完成对补证提交的独立复核。[Claude 原文](review/CLAUDE_REVIEW_CN.md) · [Codex 对六项意见的核对与处置](review/CODEX_DISPOSITION_CN.md)
