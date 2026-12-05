@@ -1,0 +1,611 @@
+{
+  "date": "2026-12-03 Asia/Kuala_Lumpur",
+  "main": "14e52abe5820ea2de5ede04f552fc79a6d66df54",
+  "local_root": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5",
+  "mq5_I9_to_I18": [
+    {
+      "sid": "S1",
+      "i9_path": "outputs/TradingBrain_I9_Seven_Strategies_20261004/MT5/RETAINED_REFERENCE/TB500_S1_TRIGGER_M5_SL_R2/TB500_S1_TRIGGER_M5_SL_R2.mq5",
+      "i9_sha256": "05d1efc953ae8ef24779e738e4cde7b37095bede5217576cb301c8185f85eb67",
+      "i18_path": "outputs/TradingBrain_I18_Seven_Strategies_20261011/MT5_Current_Research/S1/TB500_S1_TRIGGER_M5_SL_R2.mq5",
+      "i18_sha256": "05d1efc953ae8ef24779e738e4cde7b37095bede5217576cb301c8185f85eb67",
+      "same_file": true,
+      "parsed_input_default_changes": []
+    },
+    {
+      "sid": "S2",
+      "i9_path": "outputs/TradingBrain_I9_Seven_Strategies_20261004/MT5/RETAINED_REFERENCE/TB500_S2_SND_SAME_CLOSE/TB500_S2_SND_SAME_CLOSE.mq5",
+      "i9_sha256": "9103c1eac2343c7db98f6f62859a23aa1a5d6bdd227dae1d347d08d7add9a191",
+      "i18_path": "outputs/TradingBrain_I18_Seven_Strategies_20261011/MT5_Current_Research/S2/TB500_S2_PROGRESS_RISK2_BE1_I11.mq5",
+      "i18_sha256": "734d447ead4b90b092be2c397784ae7b3d3e0d9cdea839d877f73f834d815eab",
+      "same_file": false,
+      "parsed_input_default_changes": [
+        {
+          "name": "InpManagedEngine",
+          "i9": {
+            "value": "0",
+            "line": 63
+          },
+          "i18": {
+            "value": "2",
+            "line": 63
+          }
+        },
+        {
+          "name": "InpRiskS2",
+          "i9": {
+            "value": "1.0",
+            "line": 25
+          },
+          "i18": {
+            "value": "2.0",
+            "line": 25
+          }
+        },
+        {
+          "name": "InpRunLabel",
+          "i9": {
+            "value": "\"TB500_S2_SND_SAME_CLOSE\"",
+            "line": 21
+          },
+          "i18": {
+            "value": "\"TB500_S2_PROGRESS_RISK2_BE1_I11\"",
+            "line": 21
+          }
+        },
+        {
+          "name": "InpUseBreakEven",
+          "i9": {
+            "value": "false",
+            "line": 64
+          },
+          "i18": {
+            "value": "true",
+            "line": 64
+          }
+        }
+      ]
+    },
+    {
+      "sid": "S2",
+      "i9_path": "outputs/TradingBrain_I9_Seven_Strategies_20261004/MT5/NEW_RESEARCH_CANDIDATE/TB500_S2_NEXT_M5_PROGRESS/TB500_S2_NEXT_M5_PROGRESS.mq5",
+      "i9_sha256": "e25fac2f1cf3ae33b963af3fae43a534fba8b47cf3ccd9a057684c4cb2cc1591",
+      "i18_path": "outputs/TradingBrain_I18_Seven_Strategies_20261011/MT5_Current_Research/S2/TB500_S2_PROGRESS_RISK2_BE1_I11.mq5",
+      "i18_sha256": "734d447ead4b90b092be2c397784ae7b3d3e0d9cdea839d877f73f834d815eab",
+      "same_file": false,
+      "parsed_input_default_changes": [
+        {
+          "name": "InpManagedEngine",
+          "i9": {
+            "value": "0",
+            "line": 63
+          },
+          "i18": {
+            "value": "2",
+            "line": 63
+          }
+        },
+        {
+          "name": "InpRiskS2",
+          "i9": {
+            "value": "1.0",
+            "line": 25
+          },
+          "i18": {
+            "value": "2.0",
+            "line": 25
+          }
+        },
+        {
+          "name": "InpRunLabel",
+          "i9": {
+            "value": "\"TB500_S2_NEXT_M5_PROGRESS\"",
+            "line": 21
+          },
+          "i18": {
+            "value": "\"TB500_S2_PROGRESS_RISK2_BE1_I11\"",
+            "line": 21
+          }
+        },
+        {
+          "name": "InpUseBreakEven",
+          "i9": {
+            "value": "false",
+            "line": 64
+          },
+          "i18": {
+            "value": "true",
+            "line": 64
+          }
+        }
+      ]
+    },
+    {
+      "sid": "S3",
+      "i9_path": "outputs/TradingBrain_I9_Seven_Strategies_20261004/MT5/RETAINED_REFERENCE/TB500_S3_H1_SLOPE_PRICE/TB500_S3_H1_SLOPE_PRICE.mq5",
+      "i9_sha256": "0f2901565718506bbdb3f344ceaab572bfef01e08efef8e28b12fcedff728f54",
+      "i18_path": "outputs/TradingBrain_I18_Seven_Strategies_20261011/MT5_Current_Research/S3/TB500_S3_H1_SLOPE_PRICE.mq5",
+      "i18_sha256": "0f2901565718506bbdb3f344ceaab572bfef01e08efef8e28b12fcedff728f54",
+      "same_file": true,
+      "parsed_input_default_changes": []
+    },
+    {
+      "sid": "S4",
+      "i9_path": "outputs/TradingBrain_I9_Seven_Strategies_20261004/MT5/RETAINED_REFERENCE/TB500_S4_BE125/TB500_S4_BE125.mq5",
+      "i9_sha256": "f6abe1abc8d9cfca27e6483f344aab03110b9df11b8d1b458e3fce432d63be47",
+      "i18_path": "outputs/TradingBrain_I18_Seven_Strategies_20261011/MT5_Current_Research/S4/TB500_S4_BE125.mq5",
+      "i18_sha256": "f6abe1abc8d9cfca27e6483f344aab03110b9df11b8d1b458e3fce432d63be47",
+      "same_file": true,
+      "parsed_input_default_changes": []
+    },
+    {
+      "sid": "S5",
+      "i9_path": "outputs/TradingBrain_I9_Seven_Strategies_20261004/MT5/RETAINED_REFERENCE/TB500_S5_REQUEST_FINALITY_V1/TB500_S5_REQUEST_FINALITY_V1.mq5",
+      "i9_sha256": "631ef2c3ce325fa2ec279766ce4c907f4d5a107509688f247fd2e3d99c2d99a1",
+      "i18_path": "outputs/TradingBrain_I18_Seven_Strategies_20261011/MT5_Current_Research/S5/TB500_S5_REQUEST_FINALITY_V1.mq5",
+      "i18_sha256": "631ef2c3ce325fa2ec279766ce4c907f4d5a107509688f247fd2e3d99c2d99a1",
+      "same_file": true,
+      "parsed_input_default_changes": []
+    },
+    {
+      "sid": "S6",
+      "i9_path": "outputs/TradingBrain_I9_Seven_Strategies_20261004/MT5/RETAINED_REFERENCE/TB500_S6_DISTINCT_TRIGGER_BE1/TB500_S6_DISTINCT_TRIGGER_BE1.mq5",
+      "i9_sha256": "956d2fec9c809b8cb60b879a7868e08b3b2114e8e7b384347777617becaf4bdf",
+      "i18_path": "outputs/TradingBrain_I18_Seven_Strategies_20261011/MT5_Current_Research/S6/TB500_S6_DISTINCT_TRIGGER_BE1.mq5",
+      "i18_sha256": "956d2fec9c809b8cb60b879a7868e08b3b2114e8e7b384347777617becaf4bdf",
+      "same_file": true,
+      "parsed_input_default_changes": []
+    },
+    {
+      "sid": "Scalping",
+      "i9_path": "outputs/TradingBrain_I9_Seven_Strategies_20261004/MT5/SCALPING_RESEARCH/TB500_Scalping_Handbook_Daily6_V1/TB500_Scalping_Handbook_Daily6_V1.mq5",
+      "i9_sha256": "79faf1f66caf71d5bba88c657810ca582b611c402708b113531460554ebcdc1a",
+      "i18_path": "outputs/TradingBrain_I18_Seven_Strategies_20261011/MT5_Current_Research/Scalping/TB500_Scalping_SPREAD20_I18.mq5",
+      "i18_sha256": "41f443dd4ee26c495354f3955d7931be92e3b09c1e70458fbbf1a446baef4f2f",
+      "same_file": false,
+      "parsed_input_default_changes": [
+        {
+          "name": "InpI15CloseCommissionPerLot",
+          "i9": null,
+          "i18": {
+            "value": "4.00",
+            "line": 593
+          }
+        },
+        {
+          "name": "InpI15ExitMode",
+          "i9": null,
+          "i18": {
+            "value": "1",
+            "line": 591
+          }
+        },
+        {
+          "name": "InpI15MaxCostOffsetPrice",
+          "i9": null,
+          "i18": {
+            "value": "1.00",
+            "line": 595
+          }
+        },
+        {
+          "name": "InpI15SlippageBufferPrice",
+          "i9": null,
+          "i18": {
+            "value": "0.02",
+            "line": 594
+          }
+        },
+        {
+          "name": "InpI15TrailDistancePrice",
+          "i9": null,
+          "i18": {
+            "value": "2.00",
+            "line": 596
+          }
+        },
+        {
+          "name": "InpI15TrailStepPrice",
+          "i9": null,
+          "i18": {
+            "value": "0.50",
+            "line": 597
+          }
+        },
+        {
+          "name": "InpI15TriggerPrice",
+          "i9": null,
+          "i18": {
+            "value": "2.50",
+            "line": 592
+          }
+        },
+        {
+          "name": "InpScalpMaxSpreadPoints",
+          "i9": {
+            "value": "80",
+            "line": 580
+          },
+          "i18": {
+            "value": "20",
+            "line": 582
+          }
+        }
+      ]
+    }
+  ],
+  "signal_csharp_files": [
+    {
+      "name": "C7Signals.Core.cs",
+      "i9_delivery": "outputs/TradingBrain_I9_Seven_Strategies_20261004/CSharp/algorithm/C7Signals.Core.cs",
+      "i9_delivered_sha256": "261b96eb242267aa7471b89c9d73b3f8076b816b020fbecd41dc8239f55dd595",
+      "local_source": "work/repair_research/mt5_iteration9_20261004/algorithm/C7Signals.Core.cs",
+      "local_sha256": "261b96eb242267aa7471b89c9d73b3f8076b816b020fbecd41dc8239f55dd595",
+      "main_checkout": "开发交易头脑EA/交易头脑v1.2/research/LEAN_MCP_20261012/B4B1_20261014/source/C7Signals.Core.cs",
+      "main_checkout_sha256": "261b96eb242267aa7471b89c9d73b3f8076b816b020fbecd41dc8239f55dd595",
+      "all_byte_equal": true,
+      "main_worktree_lines_equal": true
+    },
+    {
+      "name": "SevenSignalsAlgorithm.cs",
+      "i9_delivery": "outputs/TradingBrain_I9_Seven_Strategies_20261004/CSharp/algorithm/SevenSignalsAlgorithm.cs",
+      "i9_delivered_sha256": "aa22efd12f77a80bde8d887b80beea5ab98051cc24bf88b37a151855767885ff",
+      "local_source": "work/repair_research/mt5_iteration9_20261004/algorithm/SevenSignalsAlgorithm.cs",
+      "local_sha256": "aa22efd12f77a80bde8d887b80beea5ab98051cc24bf88b37a151855767885ff",
+      "main_checkout": "开发交易头脑EA/交易头脑v1.2/research/LEAN_MCP_20261012/B4B1_20261014/source/SevenSignalsAlgorithm.cs",
+      "main_checkout_sha256": "aa22efd12f77a80bde8d887b80beea5ab98051cc24bf88b37a151855767885ff",
+      "all_byte_equal": true,
+      "main_worktree_lines_equal": true
+    },
+    {
+      "name": "Strategy123.cs",
+      "i9_delivery": "outputs/TradingBrain_I9_Seven_Strategies_20261004/CSharp/algorithm/Strategy123.cs",
+      "i9_delivered_sha256": "1be13bfe8ceda032430bdd3cb087f5b474e6ceaec9efba650767aabd246e3bd9",
+      "local_source": "work/repair_research/mt5_iteration9_20261004/algorithm/Strategy123.cs",
+      "local_sha256": "1be13bfe8ceda032430bdd3cb087f5b474e6ceaec9efba650767aabd246e3bd9",
+      "main_checkout": "开发交易头脑EA/交易头脑v1.2/research/LEAN_MCP_20261012/B4B1_20261014/source/Strategy123.cs",
+      "main_checkout_sha256": "1be13bfe8ceda032430bdd3cb087f5b474e6ceaec9efba650767aabd246e3bd9",
+      "all_byte_equal": true,
+      "main_worktree_lines_equal": true
+    },
+    {
+      "name": "Strategy456.cs",
+      "i9_delivery": "outputs/TradingBrain_I9_Seven_Strategies_20261004/CSharp/algorithm/Strategy456.cs",
+      "i9_delivered_sha256": "cffb2b726971c6d5088c1e0285191b8e01a4f4b77ae5e3c6d79a7e881f12e2fb",
+      "local_source": "work/repair_research/mt5_iteration9_20261004/algorithm/Strategy456.cs",
+      "local_sha256": "cffb2b726971c6d5088c1e0285191b8e01a4f4b77ae5e3c6d79a7e881f12e2fb",
+      "main_checkout": "开发交易头脑EA/交易头脑v1.2/research/LEAN_MCP_20261012/B4B1_20261014/source/Strategy456.cs",
+      "main_checkout_sha256": "cffb2b726971c6d5088c1e0285191b8e01a4f4b77ae5e3c6d79a7e881f12e2fb",
+      "all_byte_equal": true,
+      "main_worktree_lines_equal": true
+    },
+    {
+      "name": "StrategyScalping.cs",
+      "i9_delivery": "outputs/TradingBrain_I9_Seven_Strategies_20261004/CSharp/algorithm/StrategyScalping.cs",
+      "i9_delivered_sha256": "1576cd1e3993201541fb941943ba287a0fbfaa4afbd306b071ecbab092fcde09",
+      "local_source": "work/repair_research/mt5_iteration9_20261004/algorithm/StrategyScalping.cs",
+      "local_sha256": "1576cd1e3993201541fb941943ba287a0fbfaa4afbd306b071ecbab092fcde09",
+      "main_checkout": "开发交易头脑EA/交易头脑v1.2/research/LEAN_MCP_20261012/B4B1_20261014/source/StrategyScalping.cs",
+      "main_checkout_sha256": "1576cd1e3993201541fb941943ba287a0fbfaa4afbd306b071ecbab092fcde09",
+      "all_byte_equal": true,
+      "main_worktree_lines_equal": true
+    }
+  ],
+  "matrix": "outputs/TradingBrain_S4_B5_20261018/research/S4_EXECUTION_ACCEPTANCE_MATRIX_20261017_R3.json",
+  "matrix_sha256": "074b4e5f41d839349cbbd7b49279188a247fe6c8f699ce282e7160d187c9576c",
+  "b5_runs": [
+    {
+      "id": "S4B5_S1_D0_da8355507430",
+      "variant": "S1_D0",
+      "receipt": "outputs/TradingBrain_S4_B5_20261018/runs/S4B5_S1_D0_da8355507430/probe_result.json",
+      "receipt_sha256": "423f7f48a9d2760a55b00ab70ce568acafcaa20763f40ec4d32b2794a237e641",
+      "actual_probe_ex5_sha256": "521955931a9b0b29b2441d81c3d24af11c81266a33b8e1abc194b8bb44dd9b76",
+      "orders": 18,
+      "transactions": 78,
+      "retcode3_rows": [],
+      "verified_receipt_members": [
+        {
+          "path": "probe_output/meta.csv",
+          "actual_sha256": "5433bb427f8cd8b4437d2a8889f38a0ab1c9c61174e7fcebc3c1216060a98f5b"
+        },
+        {
+          "path": "probe_output/events.csv",
+          "actual_sha256": "7172b18c1bd0bac6d4e838556cda2ec2d0a8aa2e88e380bbd08ebb76d0c1acf0"
+        },
+        {
+          "path": "probe_output/focus_ticks.csv",
+          "actual_sha256": "74fea1428c14f16be0e87798b9102028addb2b93ed8bc90a3c96f725c060dc83"
+        },
+        {
+          "path": "probe_output/orders.csv",
+          "actual_sha256": "ca139fb5139bb06e9124877e169019a4cc976bbacb7c07c90618727345fb35b9"
+        },
+        {
+          "path": "probe_output/transactions.csv",
+          "actual_sha256": "8ab71208dbcce70ca7a4d3affe4ca7da9c12b94c778bc3ce3cdac7b8939ac0da"
+        },
+        {
+          "path": "probe_output/summary.csv",
+          "actual_sha256": "ed89ae153bea99e22c3f38f553bcdf2c175701e9f3d543b4f37eff2cdd5a30ee"
+        },
+        {
+          "path": "report/da835550743049feae4711fdf90b882a.html",
+          "actual_sha256": "2af6facc21a4da307e86ea6fb1eac9f98164a8a05d15b90202ade61d813e20b7"
+        },
+        {
+          "path": "report/da835550743049feae4711fdf90b882a-holding.png",
+          "actual_sha256": "72b6a3c69064b43568688e3116386f4b67cf33ac54808b58f0574299e7949997"
+        },
+        {
+          "path": "report/da835550743049feae4711fdf90b882a-hst.png",
+          "actual_sha256": "0a31f82d56962b1290c0b0577f51365206743760065e4cb75ebc2298f8063bc3"
+        },
+        {
+          "path": "report/da835550743049feae4711fdf90b882a-mfemae.png",
+          "actual_sha256": "f26f7eaf5f027f5f04b5afa875aff47bfa121857b1ee40656d0d613bd7fc8265"
+        },
+        {
+          "path": "report/da835550743049feae4711fdf90b882a.png",
+          "actual_sha256": "414ef1970cb7e2ac80d197c327de93442f729dfcd0745fdc75f8da485cfa2371"
+        },
+        {
+          "path": "tester_journal.log",
+          "actual_sha256": "aea35842f642a929898094ddf7c3c93e13baaab2af6d7adbc3d62b2249f18a7d"
+        },
+        {
+          "path": "effective.set",
+          "actual_sha256": "940c724fc5cb270f927fe8cae23a8acaea97f35291b8ff3630e4e842eb66ac42"
+        },
+        {
+          "path": "scenario.json",
+          "actual_sha256": "06c215ce70e19eb18ede84f54ab8ffab4a81f2f0e4d356171d190de57b11b868"
+        },
+        {
+          "path": "tester.ini",
+          "actual_sha256": "bc2d7aa11a8e2389991101d75268539175e15b727bf2be0cb5680f7ca12a7989"
+        },
+        {
+          "path": "launch_identity.json",
+          "actual_sha256": "3ccb6ea3285ead839cb2203b3bf2782bb1cb625bd9623bf9b5411da560366429"
+        }
+      ]
+    },
+    {
+      "id": "S4B5_S1_D250_7746a098aa89",
+      "variant": "S1_D250",
+      "receipt": "outputs/TradingBrain_S4_B5_20261018/runs/S4B5_S1_D250_7746a098aa89/probe_result.json",
+      "receipt_sha256": "ffc4be15223cc94621dd8759140383469924ae7709ddb80fd0f48cbfb117ef3c",
+      "actual_probe_ex5_sha256": "521955931a9b0b29b2441d81c3d24af11c81266a33b8e1abc194b8bb44dd9b76",
+      "orders": 8,
+      "transactions": 37,
+      "retcode3_rows": [
+        {
+          "event_id": "S1_E05",
+          "purpose": "MODIFY_P_SL_ONE_TICK",
+          "retcode": "3",
+          "res_comment": "Invalid parameters"
+        }
+      ],
+      "verified_receipt_members": [
+        {
+          "path": "probe_output/meta.csv",
+          "actual_sha256": "31d4c7dbd6fc4dc9670cd4abbfd44175e4f4dc3197118ea3576b45f9279acb93"
+        },
+        {
+          "path": "probe_output/events.csv",
+          "actual_sha256": "d8115b7b8e1a37ea8f29fc376965286ec55a1554e7f1a53fecd25941c9bb9999"
+        },
+        {
+          "path": "probe_output/focus_ticks.csv",
+          "actual_sha256": "dd4234938ada0a1514803bf9072daa797f2b438239232d4a921f0e5807986146"
+        },
+        {
+          "path": "probe_output/orders.csv",
+          "actual_sha256": "04709226dc3cddb7606f47cc9a645c54f61a0c9c575b72a035efd6777b94c001"
+        },
+        {
+          "path": "probe_output/transactions.csv",
+          "actual_sha256": "e452a9d9bc4f2ac9f18a04d429b564e30d4de9f00d3a2ee79433e3bc25a853b1"
+        },
+        {
+          "path": "probe_output/summary.csv",
+          "actual_sha256": "d7b9cc434174c5ea64c63e6499ffd5662b8b3ec0955b02abd67d2311a36caf68"
+        },
+        {
+          "path": "report/7746a098aa89465daa74a69bb114b7d0.html",
+          "actual_sha256": "ff66fb6c09b9b8b6af5ec2b1a1a6370b05767c089ee60f508c734f7993ef11c3"
+        },
+        {
+          "path": "report/7746a098aa89465daa74a69bb114b7d0-holding.png",
+          "actual_sha256": "d7dfd7877a43d5e2046f024584f2ca145ae6dcfb884f83bdf266d4b91ac74cbd"
+        },
+        {
+          "path": "report/7746a098aa89465daa74a69bb114b7d0-hst.png",
+          "actual_sha256": "bb9f3c199e0b5926505cf82c8a47c5d3b1ce77577ea2f4098e2e2f512e817c67"
+        },
+        {
+          "path": "report/7746a098aa89465daa74a69bb114b7d0-mfemae.png",
+          "actual_sha256": "3fcb52edc40a05a075b5b8c329172c0855110c5fcd9e618a4a3a4c0633cd5921"
+        },
+        {
+          "path": "report/7746a098aa89465daa74a69bb114b7d0.png",
+          "actual_sha256": "e257b9a96917c657814cbc0b9ed9502410b1dbac2f537f7565bbb92e8b267bba"
+        },
+        {
+          "path": "tester_journal.log",
+          "actual_sha256": "77d4ae4de396af458ea1f2f37d9b2fadd8e826dc4859fa4b5cbb3550340f2604"
+        },
+        {
+          "path": "effective.set",
+          "actual_sha256": "8b5f97ba1c3e0b1181e0702cc25f6cde5968361dce1342914d13b514d834d1e8"
+        },
+        {
+          "path": "scenario.json",
+          "actual_sha256": "f68ac9dbd387a059f5261ae64019ce56f68dd316525071bb99688d1ccd7ce618"
+        },
+        {
+          "path": "tester.ini",
+          "actual_sha256": "c909e43022326ce072ea648377f8d202ed61c46b1b20bfd89774dc7b1e3a9766"
+        },
+        {
+          "path": "launch_identity.json",
+          "actual_sha256": "cd05d0b334ea7855914d45a35736f86e4d056b5078253cc76c7141e566baf02e"
+        }
+      ]
+    },
+    {
+      "id": "S4B5_S2_D0_687ce7e87cb6",
+      "variant": "S2_D0",
+      "receipt": "outputs/TradingBrain_S4_B5_20261018/runs/S4B5_S2_D0_687ce7e87cb6/probe_result.json",
+      "receipt_sha256": "324acc6925f569daf10e2346fdb3c5f34b916681c25697f984d77339b0955e8b",
+      "actual_probe_ex5_sha256": "521955931a9b0b29b2441d81c3d24af11c81266a33b8e1abc194b8bb44dd9b76",
+      "orders": 31,
+      "transactions": 151,
+      "retcode3_rows": [],
+      "verified_receipt_members": [
+        {
+          "path": "probe_output/meta.csv",
+          "actual_sha256": "f26a4adb6ed79e878fc314c1ef4cefe835a3a612e258273b47ad0405d054b966"
+        },
+        {
+          "path": "probe_output/events.csv",
+          "actual_sha256": "7515674218f1c5f6c57e4d0562afa6a94751969935adcfac248e14de5ef8b4c3"
+        },
+        {
+          "path": "probe_output/focus_ticks.csv",
+          "actual_sha256": "0b9426f694aafb9b667e94ff2de1ddebbb18419c8447d959067511239d69ab50"
+        },
+        {
+          "path": "probe_output/orders.csv",
+          "actual_sha256": "98c1e09da4091609096268ad202bdb6a0fc5b8efe95ab9954aca77ac856aee40"
+        },
+        {
+          "path": "probe_output/transactions.csv",
+          "actual_sha256": "e60b418b6085c34abb5568be1a9e097039543e6c2ac9453d72ccbf5cc66ee107"
+        },
+        {
+          "path": "probe_output/summary.csv",
+          "actual_sha256": "2ff7b5d0e995480fbbeafb6a7d44f80f052d0c6b6c403ec49776f24559227fe9"
+        },
+        {
+          "path": "report/687ce7e87cb64e8daca1d14b9795cab0.html",
+          "actual_sha256": "2ce3c43c26482b2aa8e6ceb7bbb9c6c5df9a53e4ff932309d5d5d0750323c16d"
+        },
+        {
+          "path": "report/687ce7e87cb64e8daca1d14b9795cab0-holding.png",
+          "actual_sha256": "39a471bfa504279062e53ba152f51daace45c985760ecaa564d95a1376de1b32"
+        },
+        {
+          "path": "report/687ce7e87cb64e8daca1d14b9795cab0-hst.png",
+          "actual_sha256": "2fbd4c823277af52c6f718e1200005cc40514533ceae51db468d8a8e48a0095b"
+        },
+        {
+          "path": "report/687ce7e87cb64e8daca1d14b9795cab0-mfemae.png",
+          "actual_sha256": "568b814dd54981d1dc94fe10860cce1fc1dfbee4372d18fecb1c6b8391cf6e13"
+        },
+        {
+          "path": "report/687ce7e87cb64e8daca1d14b9795cab0.png",
+          "actual_sha256": "e33a4b62f258519150812f18af65d37bb5005f3f8f75f8204643a15a7db8f56a"
+        },
+        {
+          "path": "tester_journal.log",
+          "actual_sha256": "090a15ca949b644d0a56e07f0f0a050f8f1db1e84a2698761c03c5ba647efbba"
+        },
+        {
+          "path": "effective.set",
+          "actual_sha256": "1e6b6a8db11cfe096d11a438e0317b1a853df13773a7ad94a4cbc0a9a203e4a8"
+        },
+        {
+          "path": "scenario.json",
+          "actual_sha256": "79872a3cbf956a43c5d3c0c4880503fc69b1e6ab2f60a6d75b5e590b0b0ca073"
+        },
+        {
+          "path": "tester.ini",
+          "actual_sha256": "bda83e52e4136a2a30288f3c8ffcdc69bd6953aa2ccc4294bc8e175fa942b507"
+        },
+        {
+          "path": "launch_identity.json",
+          "actual_sha256": "7a063507022ed9520ca48931162ec0465ec592a14e701762ba890002e7ac18d8"
+        }
+      ]
+    },
+    {
+      "id": "S4B5_S2_D250_857bcc1cef2e",
+      "variant": "S2_D250",
+      "receipt": "outputs/TradingBrain_S4_B5_20261018/runs/S4B5_S2_D250_857bcc1cef2e/probe_result.json",
+      "receipt_sha256": "ecc5356e742768ab1e6e1f93bc5bec91ab05cdae26f5249707e5dc29245d773b",
+      "actual_probe_ex5_sha256": "521955931a9b0b29b2441d81c3d24af11c81266a33b8e1abc194b8bb44dd9b76",
+      "orders": 31,
+      "transactions": 151,
+      "retcode3_rows": [],
+      "verified_receipt_members": [
+        {
+          "path": "probe_output/meta.csv",
+          "actual_sha256": "aed93ff373d790b9ecf09bc9cf83f75475ff28a42ba31f117d27f10a6565e4f8"
+        },
+        {
+          "path": "probe_output/events.csv",
+          "actual_sha256": "d1e36e52b4a363691f52ad7d25999d7928811afbce863135282f0b0f7ca2371c"
+        },
+        {
+          "path": "probe_output/focus_ticks.csv",
+          "actual_sha256": "72462fc5c37b171a29db738e19ad9fedcebadd41d3361b62a6b9ca2caa4b0960"
+        },
+        {
+          "path": "probe_output/orders.csv",
+          "actual_sha256": "7dbada7e8d06ff68846ccb123481ba3507731cd4193dc9d58d5265c79f7f9df5"
+        },
+        {
+          "path": "probe_output/transactions.csv",
+          "actual_sha256": "22a14ee2bed55428ae9a95b699b2598ce76c534228acdb4e8f3b004a05bb5e2c"
+        },
+        {
+          "path": "probe_output/summary.csv",
+          "actual_sha256": "3c303a6336491bcae94b6ad47a3b4e5fda6a5ee9a7eb38ba600e99fb32f5ccdd"
+        },
+        {
+          "path": "report/857bcc1cef2e41528a358ba308833762.html",
+          "actual_sha256": "4c9dbeafc35eb733407d31bbb57fb29a2acaed986d3efa7b4197771805e9ffb5"
+        },
+        {
+          "path": "report/857bcc1cef2e41528a358ba308833762-holding.png",
+          "actual_sha256": "6095a3d90d1123d26587f142d3c4f41fc41c241c7492abcc25929cbc00af8378"
+        },
+        {
+          "path": "report/857bcc1cef2e41528a358ba308833762-hst.png",
+          "actual_sha256": "64c1507bd5a7f0018fd1e8484175d1ab54a1a655afaca84c69cae3f0c1c1ff16"
+        },
+        {
+          "path": "report/857bcc1cef2e41528a358ba308833762-mfemae.png",
+          "actual_sha256": "f63708ba6e3a1667752619350a2094e7028dc9b8df98bc8defa7ab48b23f01e7"
+        },
+        {
+          "path": "report/857bcc1cef2e41528a358ba308833762.png",
+          "actual_sha256": "b3fd38ae324f34a94a5c414b50bf841fb9deaf971ab94b39757244e7ad8a8659"
+        },
+        {
+          "path": "tester_journal.log",
+          "actual_sha256": "f430eedc08cb966595d7c22c45f7f911edda182d8d6d34ba23a5c790a9cf2c4c"
+        },
+        {
+          "path": "effective.set",
+          "actual_sha256": "925ca6b45340c3e3db0000a3a3640688fcf3e33f70edb8a3597614986f323c00"
+        },
+        {
+          "path": "scenario.json",
+          "actual_sha256": "5ccd5775cfc46de878b652e4ece4313d42d024890b95183d1e684a79a6d53dd0"
+        },
+        {
+          "path": "tester.ini",
+          "actual_sha256": "753182b5514f34b3e49d0c828b630ede2e389fe6f04fdb2d758cdc7bb879e8eb"
+        },
+        {
+          "path": "launch_identity.json",
+          "actual_sha256": "cf9ce48e2868e2523e5832535867c45cc4fca1f3edc880b3477fb3012c5c6882"
+        }
+      ]
+    }
+  ],
+  "new_lean": 0,
+  "new_mt5_in_this_check": 0
+}

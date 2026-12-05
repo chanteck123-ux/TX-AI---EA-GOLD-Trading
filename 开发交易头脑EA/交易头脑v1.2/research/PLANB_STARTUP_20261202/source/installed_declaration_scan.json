@@ -1,0 +1,180 @@
+{
+  "checked": "2026-12-03 Asia/Kuala_Lumpur",
+  "scope": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\MQL5\\Experts",
+  "read_scope": "MQL5 source text only, no account connection or trades",
+  "glob": [
+    "-g",
+    "*.mq5",
+    "-g",
+    "*.mqh",
+    "-g",
+    "!**/*[oO][oO][sS]*/**",
+    "-g",
+    "!*OOS*",
+    "-g",
+    "!*oos*"
+  ],
+  "source_files_in_scope": 1169,
+  "matched_declaration_files": 332,
+  "matched_declaration_rows": 432,
+  "sought_values_regex": "(?i)\\b(6101|6201|6301|6401|6501|6601|26082152|26082102|26082303)\\b",
+  "declaration_filter": "Starts with optional input/const, long/ulong/int and an identifier containing magic followed by = or numeric array then =",
+  "result": [
+    {
+      "magic": 6101,
+      "declarations": 282,
+      "files": 282,
+      "examples": [
+        {
+          "path": "TradingBrain_AutoLab\\ff9d212e36de49ab873d79bb94e54a77\\TB500_S3_TRIGGER_INVALIDATION.mq5",
+          "line": 85,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        },
+        {
+          "path": "TradingBrain_Iteration2_500\\TB500_S4_BE1.mq5",
+          "line": 84,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        }
+      ]
+    },
+    {
+      "magic": 6201,
+      "declarations": 282,
+      "files": 282,
+      "examples": [
+        {
+          "path": "TradingBrain_AutoLab\\ff9d212e36de49ab873d79bb94e54a77\\TB500_S3_TRIGGER_INVALIDATION.mq5",
+          "line": 85,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        },
+        {
+          "path": "TradingBrain_Iteration2_500\\TB500_S4_BE1.mq5",
+          "line": 84,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        }
+      ]
+    },
+    {
+      "magic": 6301,
+      "declarations": 282,
+      "files": 282,
+      "examples": [
+        {
+          "path": "TradingBrain_AutoLab\\ff9d212e36de49ab873d79bb94e54a77\\TB500_S3_TRIGGER_INVALIDATION.mq5",
+          "line": 85,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        },
+        {
+          "path": "TradingBrain_Iteration2_500\\TB500_S4_BE1.mq5",
+          "line": 84,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        }
+      ]
+    },
+    {
+      "magic": 6401,
+      "declarations": 282,
+      "files": 282,
+      "examples": [
+        {
+          "path": "TradingBrain_AutoLab\\ff9d212e36de49ab873d79bb94e54a77\\TB500_S3_TRIGGER_INVALIDATION.mq5",
+          "line": 85,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        },
+        {
+          "path": "TradingBrain_Iteration2_500\\TB500_S4_BE1.mq5",
+          "line": 84,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        }
+      ]
+    },
+    {
+      "magic": 6501,
+      "declarations": 282,
+      "files": 282,
+      "examples": [
+        {
+          "path": "TradingBrain_AutoLab\\ff9d212e36de49ab873d79bb94e54a77\\TB500_S3_TRIGGER_INVALIDATION.mq5",
+          "line": 85,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        },
+        {
+          "path": "TradingBrain_Iteration2_500\\TB500_S4_BE1.mq5",
+          "line": 84,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        }
+      ]
+    },
+    {
+      "magic": 6601,
+      "declarations": 282,
+      "files": 282,
+      "examples": [
+        {
+          "path": "TradingBrain_AutoLab\\ff9d212e36de49ab873d79bb94e54a77\\TB500_S3_TRIGGER_INVALIDATION.mq5",
+          "line": 85,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        },
+        {
+          "path": "TradingBrain_Iteration2_500\\TB500_S4_BE1.mq5",
+          "line": 84,
+          "text": "long g_magics[6]={6101,6201,6301,6401,6501,6601};"
+        }
+      ]
+    },
+    {
+      "magic": 26082152,
+      "declarations": 50,
+      "files": 50,
+      "examples": [
+        {
+          "path": "Scalping_P1C\\1eb09b0cecf74855b1ad3321718c443e\\Scalping_P1C.mq5",
+          "line": 482,
+          "text": "input long   InpScalpMagic               = 26082152;"
+        },
+        {
+          "path": "TradingBrain_Direct_20260920\\Scalping_P1C.mq5",
+          "line": 482,
+          "text": "input long   InpScalpMagic               = 26082152;"
+        }
+      ]
+    },
+    {
+      "magic": 26082102,
+      "declarations": 50,
+      "files": 50,
+      "examples": [
+        {
+          "path": "Scalping_P1C\\1eb09b0cecf74855b1ad3321718c443e\\Scalping_P1C.mq5",
+          "line": 481,
+          "text": "input long   InpIntradayMagic            = 26082102;"
+        },
+        {
+          "path": "TradingBrain_Direct_20260920\\Scalping_P1C.mq5",
+          "line": 481,
+          "text": "input long   InpIntradayMagic            = 26082102;"
+        }
+      ]
+    },
+    {
+      "magic": 26082303,
+      "declarations": 50,
+      "files": 50,
+      "examples": [
+        {
+          "path": "Scalping_P1C\\1eb09b0cecf74855b1ad3321718c443e\\Scalping_P1C.mq5",
+          "line": 483,
+          "text": "input long   InpSwingMagic               = 26082303;"
+        },
+        {
+          "path": "TradingBrain_Direct_20260920\\Scalping_P1C.mq5",
+          "line": 483,
+          "text": "input long   InpSwingMagic               = 26082303;"
+        }
+      ]
+    }
+  ],
+  "previous_full_line_inventory": "../../PLAN_B_20261018/G1_INSTALLED_SOURCE_OVERLAPS.json",
+  "previous_full_line_inventory_sha256": "d7eb2837b59565c09188747cd5e35f16c9ff6fde39c0830567f553479bb62839",
+  "limitation": "Literal declarations can repeat across copies. EX5-only, computed values, presets, attached charts, other terminals and other users of the account are outside this inventory."
+}

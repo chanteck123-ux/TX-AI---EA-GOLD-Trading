@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-03 Asia/Kuala_Lumpur",
+  "remote": "chanteck123-ux/gsm-mt5-indicators",
+  "local": "C:\\Users\\A\\Documents\\Codex\\2026-09-08\\created-by-user-chrismoody-updated-4\\work\\github-indicators-payload",
+  "main": "c1a0021f2a6db562f9e791e620c08352a743e6ca",
+  "documents": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "5993e9b2e8017c927cd5ea40a65d1a4f5bbcd34de68a65673be127f37429e3f0",
+      "lines": 35,
+      "sections": [
+        "## Codex 与 Claude 当前分工及知识入口（2026-10-03）",
+        "## 读取顺序",
+        "## 已有授权",
+        "## 指标库特定边界"
+      ]
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+      "lines": 1,
+      "sections": []
+    },
+    {
+      "path": "README.md",
+      "sha256": "b1f58281df603889e9faa04fb06e07c7488ae34552be1bf9a12973f8ee3cc6d3",
+      "lines": 91,
+      "sections": [
+        "## Codex 与 Claude 记忆及图书馆",
+        "## 安装",
+        "## 指标与说明",
+        "## 供 EA 开发读取",
+        "## 真实验证与尚未完成项目",
+        "## 源码与版权"
+      ]
+    },
+    {
+      "path": "indicator_manifest.json",
+      "sha256": "7584fd08b768e35721751a6584f54d9583a58414a83907779a94373c80dfd93d",
+      "lines": 137,
+      "sections": []
+    },
+    {
+      "path": "docs/INDICATOR_RESEARCH_PRINCIPLES_CN_20260927.md",
+      "sha256": "6bfb1b06e6285f452bf6089485ebf560fb1d8ee0581871e9bf7706034d217030",
+      "lines": 98,
+      "sections": [
+        "## 1. 分清计算定义、经验参数与风险偏好",
+        "## 2. 同名MACD、同为12／26／9，不保证相同信号",
+        "## 3. 黄金成交量：先确认数据代表什么",
+        "## 4. 指标不能替代独立风险控制",
+        "## 5. 两项研究的结论与外推边界",
+        "## 6. 指标搭配必须检验新增条件的贡献",
+        "## 7. 仓库接口与保存范围"
+      ]
+    },
+    {
+      "path": "docs/PVO_PRICE_VOLUME_INTERPRETATION_CN_20261003.md",
+      "sha256": "75a5cdcd82d60065ad7b66a3148d8d99ee72ad3db02ac959b65730022eb92c69",
+      "lines": 115,
+      "sections": [
+        "## 1. PVO 是什么",
+        "## 2. 价格 + PVO 四种组合",
+        "## 3. 简化记法",
+        "## 4. EA 研究使用边界",
+        "## 5. 后续验证要求"
+      ]
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/GSM_ADX_BUFFER_MAP.md",
+      "sha256": "5e6a648f7d27f0cc19704f6c78e1092f725228aa1f81f4a42dfdd7cf27f7c351",
+      "lines": 209,
+      "sections": [
+        "## 位置与无效值",
+        "## 固定映射",
+        "## 精确定义",
+        "## 预热及必要历史",
+        "## 最简单的无交易读取示例",
+        "## 显式输入的完整顺序"
+      ]
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/GSM_ADX_TEST_REPORT.md",
+      "sha256": "2bd1fedca6710dc8cd4a1d59d5f0e09357d479d7b0e080c769903bb1d9b2936f",
+      "lines": 82,
+      "sections": [
+        "## 成品与环境",
+        "## 分项结果",
+        "## 真实行情数值对照",
+        "## 规则、增量与数据故障",
+        "## Pine ADX and DI",
+        "## 图形和提醒边界",
+        "## 复核方式"
+      ]
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/README_GSM_ADX_ZH.md",
+      "sha256": "76d4bf2cd6145093dca4243d7e05842438aaad58574eae71b69eb1ad9a34bb19",
+      "lines": 128,
+      "sections": [
+        "## 安装与加载",
+        "## 如何读图",
+        "## 参数",
+        "## 事件含义",
+        "## 提醒设置及边界",
+        "## 数据准备与历史一致性",
+        "## 包内文件与官方资料"
+      ]
+    },
+    {
+      "path": "packages/GSM_ATR_VFI/Saty_ATR_测试报告.md",
+      "sha256": "d37a591c20a63453988d5217de1462e11f7a574581741d1fd9f614b0eb4e8b13",
+      "lines": 92,
+      "sections": [
+        "## 编译与被测文件",
+        "## 数据、算法与误差",
+        "## 已执行的检查",
+        "## 尚未验证与运行限制"
+      ]
+    },
+    {
+      "path": "packages/GSM_ATR_VFI/Saty_ATR_规则与缓冲区说明.md",
+      "sha256": "8501528200e9cb2bc3d062bfa3abb157e44cfea14a0de38f8c2f2bacbebea8cd",
+      "lines": 112,
+      "sections": [
+        "## 安装与默认设置",
+        "## ATR、锚点与时间对齐",
+        "## 水平线和面板",
+        "## 固定公开缓冲区",
+        "## 验证边界"
+      ]
+    },
+    {
+      "path": "packages/GSM_ATR_VFI/VFI_测试报告.md",
+      "sha256": "d6742ecd89d8eb00b31cd119a878f578481d2b2ea8475a4548ef5b1ff180dfc8",
+      "lines": 84,
+      "sections": [
+        "## 实际环境与编译",
+        "## 独立数值核对",
+        "## 边界与历史一致性",
+        "## 未测试或不作结论的项目"
+      ]
+    },
+    {
+      "path": "packages/GSM_ATR_VFI/VFI_规则与缓冲区说明.md",
+      "sha256": "16349ad3ebafa0abfd4ea11b4d136abc14ab5aef89a253eeebfb96a5118c045b",
+      "lines": 78,
+      "sections": [
+        "## 安装与默认值",
+        "## 与附件对应的公式",
+        "## 数据边界和历史行为",
+        "## 公开缓冲区",
+        "## 验证证据的范围"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/MACD_比较说明.md",
+      "sha256": "f60536f380e28224a6d37179ade7b54f427ef2d7ee031dd9b6177bba2c97cbb6",
+      "lines": 80,
+      "sections": [
+        "## 1. 先看公式",
+        "## 2. 颜色与交叉怎么读",
+        "## 3. 周期功能有区别",
+        "## 4. 同一批数据实际比较",
+        "## 5. 数值是否做对了"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/SMC_规则与数据接口.md",
+      "sha256": "ecef0b107c22041e9a9bc24c3066c2c366f58f854a878fe11dc7eb808b113a3c",
+      "lines": 118,
+      "sections": [
+        "## 来源与许可",
+        "## 已实现的原规则",
+        "## 必须披露的移植差异",
+        "## 源码显示门控也影响计算",
+        "## 输入契约（没有 input group）",
+        "## 35 个公开 buffer（0-based）",
+        "## 验证证据"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/SND_规则与数据接口.md",
+      "sha256": "e28298027c0f4ff30cbd766fbdcc3d382f942c5322d36b72c5f022d9d5771e91",
+      "lines": 88,
+      "sections": [
+        "## 教材规则与程序定义",
+        "## 先确认 30 pt 的单位",
+        "## 图表状态与确认时间",
+        "## 常用设置",
+        "## 数据接口",
+        "## 已验证结果"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/SNR_规则与数据接口.md",
+      "sha256": "e31017c718454a745b69eae6873946ddd7baf9a8cdb1916f58db523594217806",
+      "lines": 70,
+      "sections": [
+        "## 教材页码对应",
+        "## 工程量化默认值",
+        "## 第7页覆盖补充",
+        "## 缓冲区",
+        "## 独立测试脚本"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/使用说明.md",
+      "sha256": "f4d1ec76d03cc0596e7ed2867150b7ed50c79c2104d8fb5b62ff647f8b750236",
+      "lines": 103,
+      "sections": [
+        "## 安装",
+        "## 布林带 + RSI",
+        "## SMA 与 EMA",
+        "## 两种 MACD 与 Stoch RSI",
+        "## SMC 源码移植",
+        "## GSM SNR 与 SND",
+        "## Volume Profile",
+        "## EA 读取接口",
+        "## 验证与原始资料"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/图表预览.md",
+      "sha256": "06d6dfa3ee3dff35ab0dc0442a290ff3fefec0beee1065516b8a51159592604e",
+      "lines": 55,
+      "sections": [
+        "## 两种 MACD",
+        "## 布林带 + RSI",
+        "## 十条 SMA",
+        "## 四条 EMA",
+        "## Volume Profile",
+        "## CM 与 Stoch RSI",
+        "## 完整源码 SMC",
+        "## GSM SNR",
+        "## GSM SND"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/验证结果.md",
+      "sha256": "ca14a263f1263a594597a20cfe360dca903e06baed3e27205a7525170500aa70",
+      "lines": 43,
+      "sections": [
+        "## 环境和成品一致性",
+        "## 分项结果",
+        "## 关键证据与范围",
+        "## 本次没有验证的内容"
+      ]
+    }
+  ],
+  "verified_pairs": [
+    {
+      "name": "GSM_ADX_Trend_Meter",
+      "version": "1.00",
+      "icustom": "GSM\\GSM_ADX_Trend_Meter",
+      "source": "packages/GSM_ADX_Trend_Meter/MQL5/Indicators/GSM/GSM_ADX_Trend_Meter.mq5",
+      "actual_source_sha256": "dd9d9843faec00000b9a02ebf039da1373ff7a885061280ad0faf4f7e41b1d96",
+      "binary": "packages/GSM_ADX_Trend_Meter/MQL5/Indicators/GSM/GSM_ADX_Trend_Meter.ex5",
+      "actual_ex5_sha256": "799e756e87abb9471496950c64744799fc894f1b4b7f5a107a88ac9a389eead2",
+      "matches_manifest": true
+    },
+    {
+      "name": "Saty_ATR_Levels_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\Saty_ATR_Levels_MT5",
+      "source": "packages/GSM_ATR_VFI/MQL5/Indicators/GSM/Saty_ATR_Levels_MT5.mq5",
+      "actual_source_sha256": "66d52bd48563f013736b1118c800bc27d41ac331a6e0b64f0b74aed57fdb9779",
+      "binary": "packages/GSM_ATR_VFI/MQL5/Indicators/GSM/Saty_ATR_Levels_MT5.ex5",
+      "actual_ex5_sha256": "d316258cbcf21c949db5ea8ad323fd0a1f711755d086423e47788af0fce32f32",
+      "matches_manifest": true
+    },
+    {
+      "name": "Volume_Flow_Indicator_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\Volume_Flow_Indicator_MT5",
+      "source": "packages/GSM_ATR_VFI/MQL5/Indicators/GSM/Volume_Flow_Indicator_MT5.mq5",
+      "actual_source_sha256": "a44356cdddf4f9eacc625fbf65995cd84b33695954eb0e97e0c80a14b612ac0e",
+      "binary": "packages/GSM_ATR_VFI/MQL5/Indicators/GSM/Volume_Flow_Indicator_MT5.ex5",
+      "actual_ex5_sha256": "567d075f86a5a8798a766b7f0747d710300c8f5172f2e8ed3394ce0e589db9aa",
+      "matches_manifest": true
+    },
+    {
+      "name": "Bollinger_RSI_ChartArt_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\Bollinger_RSI_ChartArt_MT5",
+      "source": "packages/MT5_Indicator_Suite/Bollinger_RSI_ChartArt_MT5.mq5",
+      "actual_source_sha256": "c97eb1a381e5c86adf7775ad2cbaeeb230bfaaf06b483c84387359c1f7398aca",
+      "binary": "packages/MT5_Indicator_Suite/Bollinger_RSI_ChartArt_MT5.ex5",
+      "actual_ex5_sha256": "fca1fe68ec9e92f69ccd50f23d7822217a30b12f1300cecf7d4f7329436a812c",
+      "matches_manifest": true
+    },
+    {
+      "name": "CM_MACD_Ult_MTF_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\CM_MACD_Ult_MTF_MT5",
+      "source": "packages/MT5_Indicator_Suite/CM_MACD_Ult_MTF_MT5.mq5",
+      "actual_source_sha256": "ccbe5367aa6fb1021663f4feae555f19a73b709926d2fe9909121138a04e4876",
+      "binary": "packages/MT5_Indicator_Suite/CM_MACD_Ult_MTF_MT5.ex5",
+      "actual_ex5_sha256": "7cd0c8375bff41b72e972953efd43ec9ea56195d1c98ab5a83af31fee612ce1d",
+      "matches_manifest": true
+    },
+    {
+      "name": "EMA_20_50_100_200_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\EMA_20_50_100_200_MT5",
+      "source": "packages/MT5_Indicator_Suite/EMA_20_50_100_200_MT5.mq5",
+      "actual_source_sha256": "7c69a5ffb8b108a7072aa0a0522cc1b2a4593401d40983ab742ffc7979563b1f",
+      "binary": "packages/MT5_Indicator_Suite/EMA_20_50_100_200_MT5.ex5",
+      "actual_ex5_sha256": "977efc81263bf78ea3d8b73da860c45cb9e9c759f6067aeb45f535bfbf9cc171",
+      "matches_manifest": true
+    },
+    {
+      "name": "GSM_SND_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\GSM_SND_MT5",
+      "source": "packages/MT5_Indicator_Suite/GSM_SND_MT5.mq5",
+      "actual_source_sha256": "c753309c3ef86b2f4aa88c932525cd7fdcba234395154f09ac380f471f9d8f69",
+      "binary": "packages/MT5_Indicator_Suite/GSM_SND_MT5.ex5",
+      "actual_ex5_sha256": "346ad99a150a622b677b08bbc0c4834fb89ee60ff95e8dd78bc07bbd683952a7",
+      "matches_manifest": true
+    },
+    {
+      "name": "GSM_SNR_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\GSM_SNR_MT5",
+      "source": "packages/MT5_Indicator_Suite/GSM_SNR_MT5.mq5",
+      "actual_source_sha256": "68715755d58cf2002d3e09eaddf53b656414325789a58b606cd2c5e70c01322c",
+      "binary": "packages/MT5_Indicator_Suite/GSM_SNR_MT5.ex5",
+      "actual_ex5_sha256": "703008e8a93f488d42c1c9ed945a388c24201eb644189738c0989d0f1597738a",
+      "matches_manifest": true
+    },
+    {
+      "name": "SMA_Ribbon_10_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\SMA_Ribbon_10_MT5",
+      "source": "packages/MT5_Indicator_Suite/SMA_Ribbon_10_MT5.mq5",
+      "actual_source_sha256": "cf900a90af6e879e564c79c4db0494e99fcd2b54789157273df6aa6d7f7aced7",
+      "binary": "packages/MT5_Indicator_Suite/SMA_Ribbon_10_MT5.ex5",
+      "actual_ex5_sha256": "801dae5e29750f410ab5b95d95dfc0876e51a775ff971ffbd44f6d9bf18ea32d",
+      "matches_manifest": true
+    },
+    {
+      "name": "SMC_Structure_MT5",
+      "version": "2.00",
+      "icustom": "GSM\\SMC_Structure_MT5",
+      "source": "packages/MT5_Indicator_Suite/SMC_Structure_MT5.mq5",
+      "actual_source_sha256": "139f563b2be042938e3f4ce81bd371e6cc6eee45589029560d3f6f3b41d23bcb",
+      "binary": "packages/MT5_Indicator_Suite/SMC_Structure_MT5.ex5",
+      "actual_ex5_sha256": "9a391964d0aef043acb21b51c3bc4ae4c6fe1526a349c123f18fced7486f0bf2",
+      "matches_manifest": true
+    },
+    {
+      "name": "Stoch_RSI_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\Stoch_RSI_MT5",
+      "source": "packages/MT5_Indicator_Suite/Stoch_RSI_MT5.mq5",
+      "actual_source_sha256": "0ebfb5de1e448ba02273ae31be47a6288fb99717eaef8be1c93de73a3675bff4",
+      "binary": "packages/MT5_Indicator_Suite/Stoch_RSI_MT5.ex5",
+      "actual_ex5_sha256": "a5b7ae063d2436e40ef23e069ecdf9477fd939f1ca2d179cb4940fb0bb35c398",
+      "matches_manifest": true
+    },
+    {
+      "name": "Volume_Profile_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\Volume_Profile_MT5",
+      "source": "packages/MT5_Indicator_Suite/Volume_Profile_MT5.mq5",
+      "actual_source_sha256": "007ec76fe7a132d8b6089ac35584566b4262e563cd65673f48a1d0494202afad",
+      "binary": "packages/MT5_Indicator_Suite/Volume_Profile_MT5.ex5",
+      "actual_ex5_sha256": "083334cc911e53edf01c691a2a34a20373ebd89d825b1f30a8837d1445e4a642",
+      "matches_manifest": true
+    },
+    {
+      "name": "ZeroLag_MACD_MT5",
+      "version": "1.00",
+      "icustom": "GSM\\ZeroLag_MACD_MT5",
+      "source": "packages/MT5_Indicator_Suite/ZeroLag_MACD_MT5.mq5",
+      "actual_source_sha256": "5922f3a25cb84ef4ac44c5d049b6f4fa15789a780f3f4ee720d722384d6200a8",
+      "binary": "packages/MT5_Indicator_Suite/ZeroLag_MACD_MT5.ex5",
+      "actual_ex5_sha256": "1e0a1f6d194735ab4529e7fbfbe719ed4ce15e0452e3fa83a0a763acd4e9dfdd",
+      "matches_manifest": true
+    }
+  ],
+  "historical_results": [
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/evidence/GSM_ADX_Alerts_Ticks_results.txt",
+      "sha256": "af9f167c8d235956cb936197f6534bf270dd134ad96394c9a879662e38d12507",
+      "lines": 18,
+      "result_lines": []
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/evidence/GSM_ADX_Compare_Broker_results.txt",
+      "sha256": "830123757547d758b3033fe64245a603f11e93094d81adbe9e7a247ef0c02656",
+      "lines": 149,
+      "result_lines": []
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/evidence/GSM_ADX_Engineering_results.txt",
+      "sha256": "354d13585e17ae3df6c82326fc81931df25310a8673decd460eab34adbcb3471",
+      "lines": 75,
+      "result_lines": [
+        "OVERALL=PASS_ENGINEERING_SCOPE groups=39 failed=0 elapsed_ms=25422"
+      ]
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/evidence/GSM_ADX_Fault_results.txt",
+      "sha256": "e08d4b8958f9d76363d30897cc1368d9087327f5267a698b5af43b1d7795ee79",
+      "lines": 32,
+      "result_lines": [
+        "OVERALL=PASS|groups=10|passed_groups=10|assertions=11128|failures=0"
+      ]
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/evidence/GSM_ADX_GOLD_Visual_results.txt",
+      "sha256": "f35cc00ac4c2a7c5c81e0bfeebb5abe6f4d240025257ed155b59255409a5671c",
+      "lines": 62,
+      "result_lines": []
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/evidence/GSM_ADX_Rules_results.txt",
+      "sha256": "46232fab2ca7980f9e3de96d7490aee25ac2e7349076a5831458ab8d48937378",
+      "lines": 23,
+      "result_lines": [
+        "OVERALL=PASS|groups=16|passed_groups=16|assertions=6494|failures=0"
+      ]
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/evidence/GSM_ADX_Second_EURUSD_M15_results.txt",
+      "sha256": "46c65602bbf1d0d538a64e11400cba101485fc056ba0f29d3b62476273fd34b8",
+      "lines": 18,
+      "result_lines": []
+    },
+    {
+      "path": "packages/GSM_ATR_VFI/evidence/atr/Saty_ATR_validation_results.txt",
+      "sha256": "37cc87544a70efb52de91de0d2c2448fa5d80e9239acc5b7a1b510721663aa39",
+      "lines": 32,
+      "result_lines": [
+        "OVERALL=PASS groups=26 failures=0"
+      ]
+    },
+    {
+      "path": "packages/GSM_ATR_VFI/evidence/vfi/VFI_Validation_results.txt",
+      "sha256": "68a7f4fceda5d83d5f8da0c5375471c3cc87a1a98dd5017f2126a80237914cfc",
+      "lines": 155,
+      "result_lines": [
+        "OVERALL=PASS|groups=18|passed_groups=18|assertions=72927|failures=0"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/evidence/suite_classic_results.txt",
+      "sha256": "f266df92556ab71a0e5455244dadbd0e22630eb102f925f5d6417f0fb63e4002",
+      "lines": 35,
+      "result_lines": [
+        "OVERALL=PASS | metric_groups=14 | failed_groups=0 | elapsed_ms=187"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/evidence/suite_preview_results.txt",
+      "sha256": "8625878df9ebb872c7905c7cabfcc017a1038bed6d08af4c3cd1ad4318e16393",
+      "lines": 20,
+      "result_lines": []
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/evidence/suite_smc_results.txt",
+      "sha256": "c5dc1874664e934861a808a12503919bc872cd390e529b9a964bf76b6c981434",
+      "lines": 53,
+      "result_lines": [
+        "OVERALL=PASS | groups=12 | failed_groups=0 | elapsed_ms=3094"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/evidence/suite_snd_results.txt",
+      "sha256": "784e29d2349e4c1e1a509ce17fe6912adc0446fc5f33f1e5e74b73b90ed4c37c",
+      "lines": 28,
+      "result_lines": [
+        "OVERALL=PASS | groups=23 failed=0 elapsed_ms=1734"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/evidence/suite_snr_results.txt",
+      "sha256": "26eed1a10c090c2e12322017e957b44390df8bfe2ed0fc8ecd262b3a4b9ff36e",
+      "lines": 44,
+      "result_lines": [
+        "OVERALL=PASS | metric_groups=17 | failed_groups=0 | elapsed_ms=1953"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/evidence/suite_zl_results.txt",
+      "sha256": "75a3f49a18744ddb7c62139920ce73b4638e62d784e47700012dd6b22a7363f0",
+      "lines": 43,
+      "result_lines": [
+        "OVERALL=PASS | metric_groups=35 | failed_groups=0 | elapsed_ms=1329"
+      ]
+    },
+    {
+      "path": "packages/MT5_Indicator_Suite/evidence/prior_CM_Stoch/validation_results.txt",
+      "sha256": "bd7206626af69205d7d935fbffe0f7bb5885cf83ab09d949757dd013f73121fb",
+      "lines": 27,
+      "result_lines": [
+        "OVERALL=PASS | metric_groups=20 | failed_groups=0 | elapsed_ms=1828"
+      ]
+    },
+    {
+      "path": "packages/GSM_ADX_Trend_Meter/evidence/GSM_ADX_Pine_Test.txt",
+      "sha256": "566a5152eeaf4a2aafff2f2c27ec5e5b0ed4374df05035c1d909034a6e040584",
+      "lines": 47,
+      "result_lines": [
+        "OVERALL=PASS groups=43 passed=43 failed=0 not_tested=1 elapsed_ms=25093"
+      ]
+    }
+  ],
+  "new_compile": 0,
+  "new_runtime": 0
+}
