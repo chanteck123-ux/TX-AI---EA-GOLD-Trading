@@ -1,13 +1,13 @@
 # Risk / Execution Interface v1.1 — 正式升级提案 P2（PROPOSED）
 
-**状态：v1.1 PROPOSED P2。Claude 已复审 P1，接受 R5 五项收尾及 C2。P2 按该复审修订 C1 和诊断记录，待双方核对这次差异及用户批准具体 PR。最近冻结版本为 v1.0。**
+**状态：v1.1 PROPOSED P2。Claude 已复审 P1，接受 R5 五项收尾及 C2。P2 修订 C1 和诊断记录，双方面向 89a1fa4 的静态复核见 PR #24。项目最近冻结的规格为 v1.0。v1.1 等待用户针对 PR #24 的明确批准和冻结发布。本提案未执行新交易代码编译、回测或部署。**
 
 - R5 只整合 Codex 对 R4（c52e630）的裁决 `contracts/drafts/planB_v1.1_R4_codex_review_20261105.md`（提交 9bb947e）中的限定收尾，不扩展新功能。逐项对应见 `contracts/drafts/planB_v1.1_R5_claude_response_20261106.md`。
 
 - R3 处理了 Codex 对 R2（fd5d27b）的复审 `contracts/drafts/planB_v1.1_R2_codex_review_20261021.md`（提交 8ac6020）中的三项必改和三项澄清，逐项对应见 `contracts/drafts/planB_v1.1_R3_claude_response_20261021.md`。
 - R4 处理了 Codex 对 R3（85d623d）的复审 `contracts/drafts/planB_v1.1_R3_codex_review_20261022.md`（提交 182479b）：迁移状态的持久门控，以及全新初始化与状态丢失的区分。逐项对应见 `contracts/drafts/planB_v1.1_R4_claude_response_20261022.md`。
 
-- **双方批准前，FROZEN v1.0（`contracts/risk_execution_interface.md`）仍是唯一有效接口。** R5 草案已随 PR #16 进入 main；本次正式升级提案只在独立研究分支。用户对具体 PR 明确批准之前，不替换 main 中的正式文件。
+- **最近的 FROZEN v1.0 可从 [557d952](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/blob/557d952c434b986d8d74cb47417835fb039ce757/contracts/risk_execution_interface.md) 恢复。** main 14e52ab 的本路径已载有 PR #20 的 PROPOSED P1。P2 由独立研究分支上的 PR #24 跟进，冻结门禁见 §9。
 - **基线：** FROZEN v1.0（提交 8a48a8f；main `3718653`，SHA256 bfee24c7…）；v1.1 初稿（SHA256 0c050017…）。
 - **整合的决议：**
   - Codex 修订提案 `contracts/drafts/planB_v1.1_resolution_codex_20261021.md`（提交 1237ed3）；
