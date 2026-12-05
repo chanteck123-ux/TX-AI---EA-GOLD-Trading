@@ -1,4 +1,9 @@
 {
+  "plan_b_evidence_recheck": {
+    "as_of": "2026-12-05",
+    "project_relative_path": "research/PLANB_STARTUP_20261202/README_CN.md",
+    "scope": "I18_LOCAL_AND_HISTORICAL_NATIVE_EVIDENCE_READBACK"
+  },
   "schema": "TRADINGBRAIN_PLAN_EVIDENCE_V1",
   "checked_on": "2026-10-12",
   "timezone": "Asia/Kuala_Lumpur",

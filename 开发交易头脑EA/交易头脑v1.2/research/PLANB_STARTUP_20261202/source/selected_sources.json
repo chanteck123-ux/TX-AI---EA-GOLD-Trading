@@ -1,0 +1,749 @@
+{
+  "checked_on": "2026-12-03 Asia/Kuala_Lumpur",
+  "package_directory": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011",
+  "zip_path": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011.zip",
+  "zip_sha256": "a3e8abde9b16d4e9a47b59d6600573eeeb0c84b3378596686fa0cacd19f91e4b",
+  "zip_members": 1163,
+  "selection": {
+    "path": "CURRENT_RESEARCH_SELECTION_I18.json",
+    "sha256": "3c2d5371836b65c6baa3b917db78f41b0fba0dc80edebee26bbbc0d4e31475ce",
+    "bytes": 3608,
+    "zip_entry_matches": true
+  },
+  "github_selection": "开发交易头脑EA/交易头脑v1.2/research/evidence/MT5_ITERATION18_SELECTION_20261012.json",
+  "same_selection_rows": true,
+  "delivery_checked": "MT5_ITERATION18_DELIVERY_20261012.json",
+  "mode": "Local extracted file and ZIP member read; no compile or Tester launch",
+  "rows": [
+    {
+      "sid": "S1",
+      "selection_role": "BASELINE_RETAINED",
+      "candidate_id": "TB500_S1_TRIGGER_M5_SL_R2",
+      "source": {
+        "path": "MT5_Current_Research/S1/TB500_S1_TRIGGER_M5_SL_R2.mq5",
+        "sha256": "05d1efc953ae8ef24779e738e4cde7b37095bede5217576cb301c8185f85eb67",
+        "bytes": 187411,
+        "zip_entry_matches": true
+      },
+      "ex5": {
+        "path": "MT5_Current_Research/S1/TB500_S1_TRIGGER_M5_SL_R2.ex5",
+        "sha256": "3a4bc73c5c4d2e9350090a5566672451724856c5033e808ce472d06502da7175",
+        "bytes": 644274,
+        "zip_entry_matches": true
+      },
+      "compile_log": {
+        "path": "MT5_Current_Research/S1/compile.log",
+        "sha256": "af66bae4a82e313f760449fc818c5a00e2d082418d273ca6c4d9ea88e3ff102a",
+        "bytes": 5838,
+        "zip_entry_matches": true
+      },
+      "historical_compiler_result": "Result: 0 errors, 0 warnings, 5947 ms elapsed, cpu='X64 Regular'",
+      "baked_defaults": {
+        "path": "MT5_Current_Research/S1/BAKED_DEFAULTS.json",
+        "sha256": "b6622a44aae702fcfac5c12d2ac0a7ae4468d752d179099ae0e34be161860c0e",
+        "bytes": 1710,
+        "zip_entry_matches": true
+      },
+      "magic": 6101,
+      "magic_type": "initialized_global_array_not_const_or_input",
+      "declaration_line": 88,
+      "strategy_enabled_line": 12,
+      "trade_magic_set_line": 3091,
+      "baseline_restore_source": {
+        "path": "baseline_restore/S1_TB500_S1_TRIGGER_M5_SL_R2/TB500_S1_TRIGGER_M5_SL_R2.mq5",
+        "sha256": "05d1efc953ae8ef24779e738e4cde7b37095bede5217576cb301c8185f85eb67",
+        "bytes": 187411,
+        "zip_entry_matches": true
+      },
+      "baseline_restore_ex5": {
+        "path": "baseline_restore/S1_TB500_S1_TRIGGER_M5_SL_R2/TB500_S1_TRIGGER_M5_SL_R2.ex5",
+        "sha256": "3a4bc73c5c4d2e9350090a5566672451724856c5033e808ce472d06502da7175",
+        "bytes": 644274,
+        "zip_entry_matches": true
+      },
+      "restore_matches_selected": true,
+      "runs": [
+        {
+          "month": "JUNE",
+          "set": {
+            "path": "baseline_runs/S1/JUNE/effective.set",
+            "sha256": "1fa54b00d21867d00c2f5f769d1a9739713c694d43a9117e52bc908145618cfa",
+            "bytes": 424,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S1/JUNE/tester.ini",
+            "sha256": "2865f1149368d45e96009c5c048d683bf019a54d6c1dd22f281b5861afb79375",
+            "bytes": 1280,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_373a222ab6c1453cb3d59771608f2df3_I10_S1_BASE_JUNE_D250",
+            "InpS1=true",
+            "InpS2=false",
+            "InpS3=false",
+            "InpS4=false",
+            "InpS5=false",
+            "InpS6=false"
+          ]
+        },
+        {
+          "month": "AUG",
+          "set": {
+            "path": "baseline_runs/S1/AUG/effective.set",
+            "sha256": "f2aab9beaa30b593f4ca13fa8cf3b4d04f12f1217e99fc24d6de097b6889ecd2",
+            "bytes": 420,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S1/AUG/tester.ini",
+            "sha256": "8d3d4cf1fb098bcc936777a9bd4f3ca8f68bb72c3476161a7136387c1219bef0",
+            "bytes": 1280,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_1e2d800e185d49628dfb9af317967dc1_I9_S1_BASE_AUG_D250",
+            "InpS1=true",
+            "InpS2=false",
+            "InpS3=false",
+            "InpS4=false",
+            "InpS5=false",
+            "InpS6=false"
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "S2",
+      "selection_role": "BASELINE_RETAINED",
+      "candidate_id": "TB500_S2_PROGRESS_RISK2_BE1_I11",
+      "source": {
+        "path": "MT5_Current_Research/S2/TB500_S2_PROGRESS_RISK2_BE1_I11.mq5",
+        "sha256": "734d447ead4b90b092be2c397784ae7b3d3e0d9cdea839d877f73f834d815eab",
+        "bytes": 191234,
+        "zip_entry_matches": true
+      },
+      "ex5": {
+        "path": "MT5_Current_Research/S2/TB500_S2_PROGRESS_RISK2_BE1_I11.ex5",
+        "sha256": "f25d3592bce56dc1eb1ad1d13d4f9fa04ef7b97664a07aef7f3b6ec76a6bd672",
+        "bytes": 654184,
+        "zip_entry_matches": true
+      },
+      "compile_log": {
+        "path": "MT5_Current_Research/S2/compile.log",
+        "sha256": "06bccabda190921a7be981acbabb892a2c282b42accb1429c0f6256fb4cb07cb",
+        "bytes": 5934,
+        "zip_entry_matches": true
+      },
+      "historical_compiler_result": "Result: 0 errors, 0 warnings, 5977 ms elapsed, cpu='X64 Regular'",
+      "baked_defaults": {
+        "path": "MT5_Current_Research/S2/BAKED_DEFAULTS.json",
+        "sha256": "c09e99b1cdecdaec12b9db2a293caa01ecee53b9f4026020e5d9deabee82e32d",
+        "bytes": 1608,
+        "zip_entry_matches": true
+      },
+      "magic": 6201,
+      "magic_type": "initialized_global_array_not_const_or_input",
+      "declaration_line": 85,
+      "strategy_enabled_line": 13,
+      "trade_magic_set_line": 3180,
+      "baseline_restore_source": {
+        "path": "baseline_restore/S2_TB500_S2_PROGRESS_RISK2_BE1_I11/TB500_S2_PROGRESS_RISK2_BE1_I11.mq5",
+        "sha256": "734d447ead4b90b092be2c397784ae7b3d3e0d9cdea839d877f73f834d815eab",
+        "bytes": 191234,
+        "zip_entry_matches": true
+      },
+      "baseline_restore_ex5": {
+        "path": "baseline_restore/S2_TB500_S2_PROGRESS_RISK2_BE1_I11/TB500_S2_PROGRESS_RISK2_BE1_I11.ex5",
+        "sha256": "f25d3592bce56dc1eb1ad1d13d4f9fa04ef7b97664a07aef7f3b6ec76a6bd672",
+        "bytes": 654184,
+        "zip_entry_matches": true
+      },
+      "restore_matches_selected": true,
+      "runs": [
+        {
+          "month": "JUNE",
+          "set": {
+            "path": "baseline_runs/S2/JUNE/effective.set",
+            "sha256": "f59b4df625a8ac1e1e3aa25f512bead90a4ad103c68218977b9b62fc1db4928a",
+            "bytes": 452,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S2/JUNE/tester.ini",
+            "sha256": "b8c405531b1a64aa1d2cfdb29f14749b6d98d6c8bfb885be4d138ae392dc2ecf",
+            "bytes": 1292,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_a8f1350eebef4b918122198287738e46_I11_S2_PROGRESS_RISK2_BE1_JUNE_D250",
+            "InpS1=false",
+            "InpS2=true",
+            "InpS3=false",
+            "InpS4=false",
+            "InpS5=false",
+            "InpS6=false"
+          ]
+        },
+        {
+          "month": "AUG",
+          "set": {
+            "path": "baseline_runs/S2/AUG/effective.set",
+            "sha256": "24375d8c4d901e70d499e3c2d0ba343495eadf5e419072e5be86499240936059",
+            "bytes": 450,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S2/AUG/tester.ini",
+            "sha256": "71458a1f4230057a6a9a7356c730154ed07ed95a855917b4d107c65bb7dc5730",
+            "bytes": 1292,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_be96ddd24a854b298ae96a294c181242_I11_S2_PROGRESS_RISK2_BE1_AUG_D250",
+            "InpS1=false",
+            "InpS2=true",
+            "InpS3=false",
+            "InpS4=false",
+            "InpS5=false",
+            "InpS6=false"
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "S3",
+      "selection_role": "BASELINE_RETAINED",
+      "candidate_id": "TB500_S3_H1_SLOPE_PRICE",
+      "source": {
+        "path": "MT5_Current_Research/S3/TB500_S3_H1_SLOPE_PRICE.mq5",
+        "sha256": "0f2901565718506bbdb3f344ceaab572bfef01e08efef8e28b12fcedff728f54",
+        "bytes": 192870,
+        "zip_entry_matches": true
+      },
+      "ex5": {
+        "path": "MT5_Current_Research/S3/TB500_S3_H1_SLOPE_PRICE.ex5",
+        "sha256": "fb9c30c97feb993ce115e6f225bc8097b7e664958ad03a0ce3d2f75aa6ee9615",
+        "bytes": 654556,
+        "zip_entry_matches": true
+      },
+      "compile_log": {
+        "path": "MT5_Current_Research/S3/compile.log",
+        "sha256": "4f7f7826f7f112f817bbde79aa1e076fb90fe920aba70b583e04e3f9073cdcc8",
+        "bytes": 5822,
+        "zip_entry_matches": true
+      },
+      "historical_compiler_result": "Result: 0 errors, 0 warnings, 5984 ms elapsed, cpu='X64 Regular'",
+      "baked_defaults": {
+        "path": "MT5_Current_Research/S3/BAKED_DEFAULTS.json",
+        "sha256": "72abeb0656752d5144a35008a80b22f5f416952f2cecc71570ab73f2156f026f",
+        "bytes": 1701,
+        "zip_entry_matches": true
+      },
+      "magic": 6301,
+      "magic_type": "initialized_global_array_not_const_or_input",
+      "declaration_line": 88,
+      "strategy_enabled_line": 14,
+      "trade_magic_set_line": 3225,
+      "baseline_restore_source": {
+        "path": "baseline_restore/S3_TB500_S3_H1_SLOPE_PRICE/TB500_S3_H1_SLOPE_PRICE.mq5",
+        "sha256": "0f2901565718506bbdb3f344ceaab572bfef01e08efef8e28b12fcedff728f54",
+        "bytes": 192870,
+        "zip_entry_matches": true
+      },
+      "baseline_restore_ex5": {
+        "path": "baseline_restore/S3_TB500_S3_H1_SLOPE_PRICE/TB500_S3_H1_SLOPE_PRICE.ex5",
+        "sha256": "fb9c30c97feb993ce115e6f225bc8097b7e664958ad03a0ce3d2f75aa6ee9615",
+        "bytes": 654556,
+        "zip_entry_matches": true
+      },
+      "restore_matches_selected": true,
+      "runs": [
+        {
+          "month": "JUNE",
+          "set": {
+            "path": "baseline_runs/S3/JUNE/effective.set",
+            "sha256": "3db2ae9eb6a85b564c5b602cbdfafb21891d07ec3a5963627693baa281f8dabb",
+            "bytes": 424,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S3/JUNE/tester.ini",
+            "sha256": "416b85914ed4b12e4dad952b0007d3f18679fa51fcf3daf9a6fea914eed1ad0d",
+            "bytes": 1276,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_8f7bfcf6335a49a8a3b2094cd182785f_I10_S3_BASE_JUNE_D250",
+            "InpS1=false",
+            "InpS2=false",
+            "InpS3=true",
+            "InpS4=false",
+            "InpS5=false",
+            "InpS6=false"
+          ]
+        },
+        {
+          "month": "AUG",
+          "set": {
+            "path": "baseline_runs/S3/AUG/effective.set",
+            "sha256": "1df9c419ffa7681df9db47013ab766bf23b498eaab7814d0f874b75115c49f43",
+            "bytes": 420,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S3/AUG/tester.ini",
+            "sha256": "20c129401fb3a4b7830d59431c3489e3af71f240bd34d9cdb92d01e6f59c85da",
+            "bytes": 1276,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_864beeeb5aac4a688ae51f5ad292a3f3_I9_S3_BASE_AUG_D250",
+            "InpS1=false",
+            "InpS2=false",
+            "InpS3=true",
+            "InpS4=false",
+            "InpS5=false",
+            "InpS6=false"
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "S4",
+      "selection_role": "BASELINE_RETAINED",
+      "candidate_id": "TB500_S4_BE125",
+      "source": {
+        "path": "MT5_Current_Research/S4/TB500_S4_BE125.mq5",
+        "sha256": "f6abe1abc8d9cfca27e6483f344aab03110b9df11b8d1b458e3fce432d63be47",
+        "bytes": 180446,
+        "zip_entry_matches": true
+      },
+      "ex5": {
+        "path": "MT5_Current_Research/S4/TB500_S4_BE125.ex5",
+        "sha256": "dfc67a50a6fe7cc4ec297ad4d59017409bafe4244dadcbf18d410568d474bbfc",
+        "bytes": 624136,
+        "zip_entry_matches": true
+      },
+      "compile_log": {
+        "path": "MT5_Current_Research/S4/compile.log",
+        "sha256": "73cd23dfd365261145144acb912965793a502ec5c3cc0eb0d15e7d1f36f06dab",
+        "bytes": 5762,
+        "zip_entry_matches": true
+      },
+      "historical_compiler_result": "Result: 0 errors, 0 warnings, 5629 ms elapsed, cpu='X64 Regular'",
+      "baked_defaults": {
+        "path": "MT5_Current_Research/S4/BAKED_DEFAULTS.json",
+        "sha256": "9429fc8fa8ba094918a87d914718a85023285bacfc9e9025231902fb7e59686b",
+        "bytes": 1555,
+        "zip_entry_matches": true
+      },
+      "magic": 6401,
+      "magic_type": "initialized_global_array_not_const_or_input",
+      "declaration_line": 84,
+      "strategy_enabled_line": 15,
+      "trade_magic_set_line": 2994,
+      "baseline_restore_source": {
+        "path": "baseline_restore/S4_TB500_S4_BE125/TB500_S4_BE125.mq5",
+        "sha256": "f6abe1abc8d9cfca27e6483f344aab03110b9df11b8d1b458e3fce432d63be47",
+        "bytes": 180446,
+        "zip_entry_matches": true
+      },
+      "baseline_restore_ex5": {
+        "path": "baseline_restore/S4_TB500_S4_BE125/TB500_S4_BE125.ex5",
+        "sha256": "dfc67a50a6fe7cc4ec297ad4d59017409bafe4244dadcbf18d410568d474bbfc",
+        "bytes": 624136,
+        "zip_entry_matches": true
+      },
+      "restore_matches_selected": true,
+      "runs": [
+        {
+          "month": "JUNE",
+          "set": {
+            "path": "baseline_runs/S4/JUNE/effective.set",
+            "sha256": "98b91bb99045cd7433926c9728396bf34fa0988d0f5ab2efbe3ac11b549e1215",
+            "bytes": 424,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S4/JUNE/tester.ini",
+            "sha256": "48ca6c33c547807e9317acfe49f36a46fdf2e744dd2e129bf111db04dd174260",
+            "bytes": 1258,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_3176374c2a3b4b9fa20a62971f43a4df_I10_S4_BASE_JUNE_D250",
+            "InpS1=false",
+            "InpS2=false",
+            "InpS3=false",
+            "InpS4=true",
+            "InpS5=false",
+            "InpS6=false"
+          ]
+        },
+        {
+          "month": "AUG",
+          "set": {
+            "path": "baseline_runs/S4/AUG/effective.set",
+            "sha256": "75626b3e055fd93267d502fb70bcb7809a00df2e43560d92fbb0465c909c9401",
+            "bytes": 420,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S4/AUG/tester.ini",
+            "sha256": "9a06900be69556277799dcb26292904628dd94c108ef5f3802a14bea41c86a8c",
+            "bytes": 1258,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_c0af82fbf7464663a9090308095a482e_I9_S4_BASE_AUG_D250",
+            "InpS1=false",
+            "InpS2=false",
+            "InpS3=false",
+            "InpS4=true",
+            "InpS5=false",
+            "InpS6=false"
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "S5",
+      "selection_role": "BASELINE_RETAINED",
+      "candidate_id": "TB500_S5_REQUEST_FINALITY_V1",
+      "source": {
+        "path": "MT5_Current_Research/S5/TB500_S5_REQUEST_FINALITY_V1.mq5",
+        "sha256": "631ef2c3ce325fa2ec279766ce4c907f4d5a107509688f247fd2e3d99c2d99a1",
+        "bytes": 210645,
+        "zip_entry_matches": true
+      },
+      "ex5": {
+        "path": "MT5_Current_Research/S5/TB500_S5_REQUEST_FINALITY_V1.ex5",
+        "sha256": "e519d018f0732d92063ea75ffe9c84ed7cd5fdd0bcf5606677043890b984e9dc",
+        "bytes": 711068,
+        "zip_entry_matches": true
+      },
+      "compile_log": {
+        "path": "MT5_Current_Research/S5/compile.log",
+        "sha256": "db3e6b7d6d3c770604ef44614748eeb3acda3d9a7132217428c547232f3b8605",
+        "bytes": 5778,
+        "zip_entry_matches": true
+      },
+      "historical_compiler_result": "Result: 0 errors, 0 warnings, 6868 ms elapsed, cpu='X64 Regular'",
+      "baked_defaults": {
+        "path": "MT5_Current_Research/S5/BAKED_DEFAULTS.json",
+        "sha256": "86ed62d63bcef5940f9bd2aa729f0db1b063693b4bd3f02400e03829361abd89",
+        "bytes": 1640,
+        "zip_entry_matches": true
+      },
+      "magic": 6501,
+      "magic_type": "initialized_global_array_not_const_or_input",
+      "declaration_line": 86,
+      "strategy_enabled_line": 16,
+      "trade_magic_set_line": 3229,
+      "baseline_restore_source": {
+        "path": "baseline_restore/S5_TB500_S5_REQUEST_FINALITY_V1/TB500_S5_REQUEST_FINALITY_V1.mq5",
+        "sha256": "631ef2c3ce325fa2ec279766ce4c907f4d5a107509688f247fd2e3d99c2d99a1",
+        "bytes": 210645,
+        "zip_entry_matches": true
+      },
+      "baseline_restore_ex5": {
+        "path": "baseline_restore/S5_TB500_S5_REQUEST_FINALITY_V1/TB500_S5_REQUEST_FINALITY_V1.ex5",
+        "sha256": "e519d018f0732d92063ea75ffe9c84ed7cd5fdd0bcf5606677043890b984e9dc",
+        "bytes": 711068,
+        "zip_entry_matches": true
+      },
+      "restore_matches_selected": true,
+      "runs": [
+        {
+          "month": "JUNE",
+          "set": {
+            "path": "baseline_runs/S5/JUNE/effective.set",
+            "sha256": "98410ff55dd5af4733843094817aabf2fa4712b3155a9d4e6084de4f44c2187f",
+            "bytes": 432,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S5/JUNE/tester.ini",
+            "sha256": "2f5775fe75110fe9a88cf8fbba2416a939782010ae995b94b977109d2735f04c",
+            "bytes": 1286,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_489fada811d848ca97a3bf487e01c19b_I8_S5_JUNE_DELAY250_L1000",
+            "InpS1=false",
+            "InpS2=false",
+            "InpS3=false",
+            "InpS4=false",
+            "InpS5=true",
+            "InpS6=false"
+          ]
+        },
+        {
+          "month": "AUG",
+          "set": {
+            "path": "baseline_runs/S5/AUG/effective.set",
+            "sha256": "2f51ceb633b1f797d1c66da045da85a8fafaa066c6695e21fd2633ecf80eaa28",
+            "bytes": 436,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S5/AUG/tester.ini",
+            "sha256": "3b306476f9b4669215bfcc918243b48433766982c1df31841a1be853a6224560",
+            "bytes": 1286,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_15ee3b4720574b4db4ceb33878f058fb_I8_S5_AUGUST_DELAY250_L1000",
+            "InpS1=false",
+            "InpS2=false",
+            "InpS3=false",
+            "InpS4=false",
+            "InpS5=true",
+            "InpS6=false"
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "S6",
+      "selection_role": "BASELINE_RETAINED",
+      "candidate_id": "TB500_S6_DISTINCT_TRIGGER_BE1",
+      "source": {
+        "path": "MT5_Current_Research/S6/TB500_S6_DISTINCT_TRIGGER_BE1.mq5",
+        "sha256": "956d2fec9c809b8cb60b879a7868e08b3b2114e8e7b384347777617becaf4bdf",
+        "bytes": 183356,
+        "zip_entry_matches": true
+      },
+      "ex5": {
+        "path": "MT5_Current_Research/S6/TB500_S6_DISTINCT_TRIGGER_BE1.ex5",
+        "sha256": "47c2a6d51306f6465746f274a52164a76dec1fc6264386cef1734cfe631ae3d0",
+        "bytes": 634310,
+        "zip_entry_matches": true
+      },
+      "compile_log": {
+        "path": "MT5_Current_Research/S6/compile.log",
+        "sha256": "1792deb617c93f61398a622a9ec99292a0cdede041f0ed1d41ce7bc0559faf9f",
+        "bytes": 5870,
+        "zip_entry_matches": true
+      },
+      "historical_compiler_result": "Result: 0 errors, 0 warnings, 5762 ms elapsed, cpu='X64 Regular'",
+      "baked_defaults": {
+        "path": "MT5_Current_Research/S6/BAKED_DEFAULTS.json",
+        "sha256": "9a50d96e790d0258cce6ed01e147353286e4f1f2d1adb7214c6ca5fbfa9ce40c",
+        "bytes": 1638,
+        "zip_entry_matches": true
+      },
+      "magic": 6601,
+      "magic_type": "initialized_global_array_not_const_or_input",
+      "declaration_line": 86,
+      "strategy_enabled_line": 17,
+      "trade_magic_set_line": 3052,
+      "baseline_restore_source": {
+        "path": "baseline_restore/S6_TB500_S6_DISTINCT_TRIGGER_BE1/TB500_S6_DISTINCT_TRIGGER_BE1.mq5",
+        "sha256": "956d2fec9c809b8cb60b879a7868e08b3b2114e8e7b384347777617becaf4bdf",
+        "bytes": 183356,
+        "zip_entry_matches": true
+      },
+      "baseline_restore_ex5": {
+        "path": "baseline_restore/S6_TB500_S6_DISTINCT_TRIGGER_BE1/TB500_S6_DISTINCT_TRIGGER_BE1.ex5",
+        "sha256": "47c2a6d51306f6465746f274a52164a76dec1fc6264386cef1734cfe631ae3d0",
+        "bytes": 634310,
+        "zip_entry_matches": true
+      },
+      "restore_matches_selected": true,
+      "runs": [
+        {
+          "month": "JUNE",
+          "set": {
+            "path": "baseline_runs/S6/JUNE/effective.set",
+            "sha256": "e0e15144dfe12cbe8675a001b47d9b89620129a5012c32a0ef871d9178c86253",
+            "bytes": 424,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S6/JUNE/tester.ini",
+            "sha256": "5a79cc4847ddef83ab084891f95631fb181555cc649bee8877df532c724a684d",
+            "bytes": 1288,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_78c8959c26454f2fbf8bf4d15759b973_I10_S6_BASE_JUNE_D250",
+            "InpS1=false",
+            "InpS2=false",
+            "InpS3=false",
+            "InpS4=false",
+            "InpS5=false",
+            "InpS6=true"
+          ]
+        },
+        {
+          "month": "AUG",
+          "set": {
+            "path": "baseline_runs/S6/AUG/effective.set",
+            "sha256": "11eb73ff00724565fcc60b93d946d7b81ce3cac5fa65dc2c55fa62b3a4b9086c",
+            "bytes": 420,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "baseline_runs/S6/AUG/tester.ini",
+            "sha256": "e2f425b852960081f95205fac7b1c76c2944c257837ab7573c69332a43c1b839",
+            "bytes": 1288,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpRunLabel=AUTOLAB_c8776f5ffe364263a152682eece03817_I9_S6_BASE_AUG_D250",
+            "InpS1=false",
+            "InpS2=false",
+            "InpS3=false",
+            "InpS4=false",
+            "InpS5=false",
+            "InpS6=true"
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "S7",
+      "selection_role": "DEVELOPMENT_BEST_CANDIDATE_ONLY",
+      "candidate_id": "TB500_Scalping_SPREAD20_I18",
+      "source": {
+        "path": "MT5_Current_Research/Scalping/TB500_Scalping_SPREAD20_I18.mq5",
+        "sha256": "41f443dd4ee26c495354f3955d7931be92e3b09c1e70458fbbf1a446baef4f2f",
+        "bytes": 424195,
+        "zip_entry_matches": true
+      },
+      "ex5": {
+        "path": "MT5_Current_Research/Scalping/TB500_Scalping_SPREAD20_I18.ex5",
+        "sha256": "6e53ed697aefe084e4d79fdf79c6e2b68abcac3b5198b544d1cf39bf18c10060",
+        "bytes": 406318,
+        "zip_entry_matches": true
+      },
+      "compile_log": {
+        "path": "MT5_Current_Research/Scalping/compile.log",
+        "sha256": "8c718af077dfe857f295a6ac1ea06a6c7eb6edc7c58cd5c9b0296834987d35c6",
+        "bytes": 6946,
+        "zip_entry_matches": true
+      },
+      "historical_compiler_result": "Result: 0 errors, 0 warnings, 2863 ms elapsed, cpu='X64 Regular'",
+      "baked_defaults": {
+        "path": "MT5_Current_Research/Scalping/BAKED_DEFAULTS.json",
+        "sha256": "49558c378c676e4fe8435457055b5529503adfd61e28ccd3f2c2b6010e19816d",
+        "bytes": 11377,
+        "zip_entry_matches": true
+      },
+      "magic": 26082152,
+      "magic_type": "input_checked_by_OnInit",
+      "declaration_line": 485,
+      "strategy_enabled_line": 2040,
+      "trade_magic_set_line": 4588,
+      "baseline_restore_source": {
+        "path": "baseline_restore/Scalping_TB500_Scalping_DYNAMIC_COST_BREAKEVEN_V1_I15/TB500_Scalping_DYNAMIC_COST_BREAKEVEN_V1_I15.mq5",
+        "sha256": "cbc629f049f701061c9cbe76e263ed42caef0d53b013b87fbcd79abfe8a0b5de",
+        "bytes": 423920,
+        "zip_entry_matches": true
+      },
+      "baseline_restore_ex5": {
+        "path": "baseline_restore/Scalping_TB500_Scalping_DYNAMIC_COST_BREAKEVEN_V1_I15/TB500_Scalping_DYNAMIC_COST_BREAKEVEN_V1_I15.ex5",
+        "sha256": "be1deaeee298413c6184f26897f61c746b1798ad3559d53fe1f62e5f5572daed",
+        "bytes": 406952,
+        "zip_entry_matches": true
+      },
+      "restore_matches_selected": false,
+      "runs": [
+        {
+          "month": "JUNE",
+          "set": {
+            "path": "candidates/Scalping_TB500_Scalping_SPREAD20_I18/runs/JUNE/effective.set",
+            "sha256": "63e6e9efb2fdabb26e0ea300332c41d6280fb62a246b172875639a6ab5c04243",
+            "bytes": 640,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "candidates/Scalping_TB500_Scalping_SPREAD20_I18/runs/JUNE/tester.ini",
+            "sha256": "ca84344764f74b0b3d880b561a4e863a7c722e6a20eca5a4a154f0ede9feb6d0",
+            "bytes": 1386,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpAuditRunLabel=SCALPI1820261011_S20_JUNE_DELAY250_efa681b8"
+          ]
+        },
+        {
+          "month": "AUG",
+          "set": {
+            "path": "candidates/Scalping_TB500_Scalping_SPREAD20_I18/runs/AUG/effective.set",
+            "sha256": "3b75a4a6a77bc000ced8913880dec9be6a1395ee58e6e24399390da4ed98f0f5",
+            "bytes": 656,
+            "zip_entry_matches": true
+          },
+          "ini": {
+            "path": "candidates/Scalping_TB500_Scalping_SPREAD20_I18/runs/AUG/tester.ini",
+            "sha256": "46e8766b12f00ede978d75e5fc9b90f78b19be35421183ac8901b4f95f21b325",
+            "bytes": 1394,
+            "zip_entry_matches": true
+          },
+          "selected_inputs": [
+            "InpAuditRunLabel=SCALPI1820261011_S20_AUGUST_DELAY250_905a99f0"
+          ]
+        }
+      ]
+    }
+  ],
+  "S7_direct_standard_include": {
+    "source_line": 13,
+    "installed_path": "C:\\Users\\A\\AppData\\Roaming\\MetaQuotes\\Terminal\\523FF71FCA93BC15AC28868379E0D478\\MQL5\\Include\\Trade\\Trade.mqh",
+    "installed_sha256": "96e6781624534377fe7971cba52cca3d62d1b030bc10d5e4ebf3ed8c541399ed",
+    "today_header_lines": [
+      {
+        "line": 91,
+        "source": "void              SetExpertMagicNumber(const ulong magic)     { m_magic=magic;                    }"
+      },
+      {
+        "line": 321,
+        "source": "m_request.magic    =m_magic;"
+      },
+      {
+        "line": 354,
+        "source": "m_request.magic   =m_magic;"
+      },
+      {
+        "line": 378,
+        "source": "m_request.magic   =m_magic;"
+      },
+      {
+        "line": 428,
+        "source": "m_request.magic    =m_magic;"
+      },
+      {
+        "line": 500,
+        "source": "m_request.magic    =m_magic;"
+      },
+      {
+        "line": 539,
+        "source": "m_request.magic      =m_magic;"
+      },
+      {
+        "line": 590,
+        "source": "m_request.magic    =m_magic;"
+      },
+      {
+        "line": 638,
+        "source": "m_request.magic    =m_magic;"
+      },
+      {
+        "line": 687,
+        "source": "m_request.magic       =m_magic;"
+      },
+      {
+        "line": 734,
+        "source": "m_request.magic       =m_magic;"
+      },
+      {
+        "line": 757,
+        "source": "m_request.magic     =m_magic;"
+      }
+    ],
+    "historical_header_hash": "unconfirmed"
+  }
+}

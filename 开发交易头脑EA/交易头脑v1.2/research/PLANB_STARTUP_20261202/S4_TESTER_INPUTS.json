@@ -1,0 +1,40 @@
+[
+  {
+    "period": "JUNE",
+    "source": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011\\baseline_runs\\S4\\JUNE\\audit\\0888F5CB_contract_snapshot.csv",
+    "sha256": "D1FE87084A501006262275B19422B87995015D2C476EA210BF0D2C34823A3D4D",
+    "native_contract": "currency=USD;initial_balance=500.0000000000;run_kind=AUTOLAB_3176374c2a3b4b9fa20a62971f43a4df_I10_S4_BASE_JUNE_D250;enabled_strategies=S4;equity_sampling=tick_extrema_and_1min_curve;strategy_id_base=1;cost_model=UNCALIBRATED;time_mapping=USER_CONFIRMED;build=6230;symbol=GOLD;point=0.0100000000;tick_size=0.0100000000;volume_min=0.0100000000;volume_step=0.0100000000;contract_size=100.0000000000;tester=1",
+    "ini": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011\\baseline_runs\\S4\\JUNE\\tester.ini",
+    "ini_sha256": "48CA6C33C547807E9317ACFE49F36A46FDF2E744DD2E129BF111DB04DD174260",
+    "native_inputs": [
+      "Symbol=GOLD",
+      "Period=M5",
+      "Model=4",
+      "ExecutionMode=250",
+      "FromDate=2026.06.01",
+      "ToDate=2026.07.01",
+      "Deposit=500",
+      "Currency=USD",
+      "Leverage=1:1000"
+    ]
+  },
+  {
+    "period": "AUG",
+    "source": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011\\baseline_runs\\S4\\AUG\\audit\\D4BF2385_contract_snapshot.csv",
+    "sha256": "AB0CD90842FE157BF827317834D4776BE3075BD6B820386AEDB76C5F933E9FF7",
+    "native_contract": "currency=USD;initial_balance=500.0000000000;run_kind=AUTOLAB_c0af82fbf7464663a9090308095a482e_I9_S4_BASE_AUG_D250;enabled_strategies=S4;equity_sampling=tick_extrema_and_1min_curve;strategy_id_base=1;cost_model=UNCALIBRATED;time_mapping=USER_CONFIRMED;build=6230;symbol=GOLD;point=0.0100000000;tick_size=0.0100000000;volume_min=0.0100000000;volume_step=0.0100000000;contract_size=100.0000000000;tester=1",
+    "ini": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011\\baseline_runs\\S4\\AUG\\tester.ini",
+    "ini_sha256": "9A06900BE69556277799DCB26292904628DD94C108EF5F3802A14BEA41C86A8C",
+    "native_inputs": [
+      "Symbol=GOLD",
+      "Period=M5",
+      "Model=4",
+      "ExecutionMode=250",
+      "FromDate=2026.08.01",
+      "ToDate=2026.09.01",
+      "Deposit=500",
+      "Currency=USD",
+      "Leverage=1:1000"
+    ]
+  }
+]

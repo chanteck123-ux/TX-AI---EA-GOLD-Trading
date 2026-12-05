@@ -1,0 +1,981 @@
+{
+  "date": "2026-12-03 Asia/Kuala_Lumpur",
+  "source_scope": "I10 and I18 retained S7 June/August used development runs. Only journal_3.log per run, to exclude duplicated tester journal output.",
+  "evidence_type": "Existing native events independently reread. No new runs.",
+  "event_status": {
+    "six_wins_lock": "UNOBSERVED",
+    "six_losses_lock": "UNOBSERVED",
+    "threshold_cancellation": "UNOBSERVED",
+    "unlock_after_observed_lock_on_server_date_change": "UNOBSERVED"
+  },
+  "runs": [
+    {
+      "source": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I10_Seven_Strategies_20261004\\evidence\\new\\SCALP_JUN_D250\\journal_3.log",
+      "sha256": "8a3fe971166eec0eb963357b240bad52db69601dd9c0925bc14c55cec2cb1602",
+      "capture_binds_agent_log": null,
+      "agent_journal_lines": 6080,
+      "daily_state_records": 65,
+      "completed_setup_events": 44,
+      "distinct_completed_orders": 44,
+      "max_wins": 2.0,
+      "max_losses": 4.0,
+      "days_with_wins_ge6": [],
+      "days_with_losses_ge6": [],
+      "days_locked": [],
+      "own_entry_cancel_rows": 0,
+      "sample_raw_lines": [
+        {
+          "line": 965,
+          "raw": "I9_SCALP_DAILY|day=1780358400|wins=2|losses=0|zero=0|locked=0|inflight=0|basis=complete_entry_order_net_all_deal_fees|server_reset=00:00"
+        },
+        {
+          "line": 4703,
+          "raw": "I9_SCALP_DAILY|day=1782172800|wins=0|losses=4|zero=0|locked=0|inflight=0|basis=complete_entry_order_net_all_deal_fees|server_reset=00:00"
+        }
+      ],
+      "daily_reconciliation": [
+        {
+          "server_day_epoch": 1780272000,
+          "daily_final_line": 757,
+          "wins": 1,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780358400,
+          "daily_final_line": 965,
+          "wins": 2,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780444800,
+          "daily_final_line": 1188,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780531200,
+          "daily_final_line": 1583,
+          "wins": 1,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780617600,
+          "daily_final_line": 1780,
+          "wins": 2,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780876800,
+          "daily_final_line": 2151,
+          "wins": 1,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780963200,
+          "daily_final_line": 2245,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781049600,
+          "daily_final_line": 2515,
+          "wins": 0,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781136000,
+          "daily_final_line": 2650,
+          "wins": 0,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781222400,
+          "daily_final_line": 3020,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781481600,
+          "daily_final_line": 3081,
+          "wins": 0,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781568000,
+          "daily_final_line": 3493,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781654400,
+          "daily_final_line": 3643,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781740800,
+          "daily_final_line": 3847,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781827200,
+          "daily_final_line": 4058,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782086400,
+          "daily_final_line": 4395,
+          "wins": 0,
+          "losses": 3,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782172800,
+          "daily_final_line": 4703,
+          "wins": 0,
+          "losses": 4,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782259200,
+          "daily_final_line": 5009,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782345600,
+          "daily_final_line": 5171,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782432000,
+          "daily_final_line": 5572,
+          "wins": 1,
+          "losses": 3,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782691200,
+          "daily_final_line": 5686,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782777600,
+          "daily_final_line": 5959,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        }
+      ]
+    },
+    {
+      "source": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I10_Seven_Strategies_20261004\\evidence\\reused\\SCALP_AUGUST_DELAY250\\journal_3.log",
+      "sha256": "b503683a3d320f1b18c471ac740de14f588426ed5aa8387e4e73c7f0e90514ed",
+      "capture_binds_agent_log": null,
+      "agent_journal_lines": 6012,
+      "daily_state_records": 63,
+      "completed_setup_events": 42,
+      "distinct_completed_orders": 42,
+      "max_wins": 3.0,
+      "max_losses": 3.0,
+      "days_with_wins_ge6": [],
+      "days_with_losses_ge6": [],
+      "days_locked": [],
+      "own_entry_cancel_rows": 0,
+      "sample_raw_lines": [
+        {
+          "line": 1559,
+          "raw": "I9_SCALP_DAILY|day=1785974400|wins=3|losses=1|zero=0|locked=0|inflight=0|basis=complete_entry_order_net_all_deal_fees|server_reset=00:00"
+        },
+        {
+          "line": 4282,
+          "raw": "I9_SCALP_DAILY|day=1787270400|wins=3|losses=3|zero=0|locked=0|inflight=0|basis=complete_entry_order_net_all_deal_fees|server_reset=00:00"
+        }
+      ],
+      "daily_reconciliation": [
+        {
+          "server_day_epoch": 1785715200,
+          "daily_final_line": 720,
+          "wins": 2,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1785801600,
+          "daily_final_line": 817,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1785888000,
+          "daily_final_line": 1125,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1785974400,
+          "daily_final_line": 1559,
+          "wins": 3,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786060800,
+          "daily_final_line": 1806,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786320000,
+          "daily_final_line": 1949,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786406400,
+          "daily_final_line": 2240,
+          "wins": 2,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786492800,
+          "daily_final_line": 2287,
+          "wins": 0,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786579200,
+          "daily_final_line": 2713,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786665600,
+          "daily_final_line": 2846,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786924800,
+          "daily_final_line": 3131,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787011200,
+          "daily_final_line": 3420,
+          "wins": 2,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787097600,
+          "daily_final_line": 3429,
+          "wins": 0,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787184000,
+          "daily_final_line": 3773,
+          "wins": 0,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787270400,
+          "daily_final_line": 4282,
+          "wins": 3,
+          "losses": 3,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787529600,
+          "daily_final_line": 4444,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787616000,
+          "daily_final_line": 4818,
+          "wins": 2,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787702400,
+          "daily_final_line": 5152,
+          "wins": 2,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787788800,
+          "daily_final_line": 5407,
+          "wins": 3,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787875200,
+          "daily_final_line": 5633,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1788134400,
+          "daily_final_line": 5908,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        }
+      ]
+    },
+    {
+      "source": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011\\candidates\\Scalping_TB500_Scalping_SPREAD20_I18\\runs\\JUNE\\journal_3.log",
+      "sha256": "b6c89c8d226ecf7821b17c5e095f87eaa6c9cb99cc882caab50e542cf5505371",
+      "capture_binds_agent_log": true,
+      "agent_journal_lines": 6110,
+      "daily_state_records": 59,
+      "completed_setup_events": 38,
+      "distinct_completed_orders": 38,
+      "max_wins": 2.0,
+      "max_losses": 3.0,
+      "days_with_wins_ge6": [],
+      "days_with_losses_ge6": [],
+      "days_locked": [],
+      "own_entry_cancel_rows": 0,
+      "sample_raw_lines": [
+        {
+          "line": 784,
+          "raw": "I9_SCALP_DAILY|day=1780272000|wins=2|losses=1|zero=0|locked=0|inflight=0|basis=complete_entry_order_net_all_deal_fees|server_reset=00:00"
+        },
+        {
+          "line": 4716,
+          "raw": "I9_SCALP_DAILY|day=1782172800|wins=0|losses=3|zero=0|locked=0|inflight=0|basis=complete_entry_order_net_all_deal_fees|server_reset=00:00"
+        }
+      ],
+      "daily_reconciliation": [
+        {
+          "server_day_epoch": 1780272000,
+          "daily_final_line": 784,
+          "wins": 2,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780358400,
+          "daily_final_line": 1004,
+          "wins": 2,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780444800,
+          "daily_final_line": 1207,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780531200,
+          "daily_final_line": 1653,
+          "wins": 2,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780617600,
+          "daily_final_line": 1789,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780876800,
+          "daily_final_line": 2179,
+          "wins": 1,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1780963200,
+          "daily_final_line": 2275,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781049600,
+          "daily_final_line": 2553,
+          "wins": 0,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781136000,
+          "daily_final_line": 2688,
+          "wins": 0,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781222400,
+          "daily_final_line": 3066,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781481600,
+          "daily_final_line": 3127,
+          "wins": 0,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781568000,
+          "daily_final_line": 3549,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781654400,
+          "daily_final_line": 3703,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781740800,
+          "daily_final_line": 3887,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1781827200,
+          "daily_final_line": 4100,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782086400,
+          "daily_final_line": 4417,
+          "wins": 0,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782172800,
+          "daily_final_line": 4716,
+          "wins": 0,
+          "losses": 3,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782259200,
+          "daily_final_line": 5033,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782345600,
+          "daily_final_line": 5203,
+          "wins": 0,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782432000,
+          "daily_final_line": 5589,
+          "wins": 1,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782691200,
+          "daily_final_line": 5709,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1782777600,
+          "daily_final_line": 5988,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        }
+      ]
+    },
+    {
+      "source": "C:\\Users\\A\\Documents\\Codex\\2026-09-10\\v1-2-ea-mt5\\outputs\\TradingBrain_I18_Seven_Strategies_20261011\\candidates\\Scalping_TB500_Scalping_SPREAD20_I18\\runs\\AUG\\journal_3.log",
+      "sha256": "b8908615811077f09371ac8a826983fdbf74b6c809773888cc6ee8d8d9f66801",
+      "capture_binds_agent_log": true,
+      "agent_journal_lines": 6114,
+      "daily_state_records": 59,
+      "completed_setup_events": 38,
+      "distinct_completed_orders": 38,
+      "max_wins": 3.0,
+      "max_losses": 2.0,
+      "days_with_wins_ge6": [],
+      "days_with_losses_ge6": [],
+      "days_locked": [],
+      "own_entry_cancel_rows": 0,
+      "sample_raw_lines": [
+        {
+          "line": 1557,
+          "raw": "I9_SCALP_DAILY|day=1785974400|wins=3|losses=1|zero=0|locked=0|inflight=0|basis=complete_entry_order_net_all_deal_fees|server_reset=00:00"
+        },
+        {
+          "line": 3830,
+          "raw": "I9_SCALP_DAILY|day=1787184000|wins=0|losses=2|zero=0|locked=0|inflight=0|basis=complete_entry_order_net_all_deal_fees|server_reset=00:00"
+        }
+      ],
+      "daily_reconciliation": [
+        {
+          "server_day_epoch": 1785715200,
+          "daily_final_line": 741,
+          "wins": 2,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1785801600,
+          "daily_final_line": 798,
+          "wins": 0,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1785888000,
+          "daily_final_line": 1103,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1785974400,
+          "daily_final_line": 1557,
+          "wins": 3,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786060800,
+          "daily_final_line": 1810,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786320000,
+          "daily_final_line": 1957,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786406400,
+          "daily_final_line": 2262,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786492800,
+          "daily_final_line": 2309,
+          "wins": 0,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786579200,
+          "daily_final_line": 2743,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786665600,
+          "daily_final_line": 2881,
+          "wins": 0,
+          "losses": 0,
+          "zero": 1,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1786924800,
+          "daily_final_line": 3173,
+          "wins": 1,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787011200,
+          "daily_final_line": 3473,
+          "wins": 2,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787097600,
+          "daily_final_line": 3482,
+          "wins": 0,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787184000,
+          "daily_final_line": 3830,
+          "wins": 0,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787270400,
+          "daily_final_line": 4297,
+          "wins": 3,
+          "losses": 2,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787529600,
+          "daily_final_line": 4503,
+          "wins": 0,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787616000,
+          "daily_final_line": 4891,
+          "wins": 2,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787702400,
+          "daily_final_line": 5243,
+          "wins": 2,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787788800,
+          "daily_final_line": 5492,
+          "wins": 3,
+          "losses": 0,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1787875200,
+          "daily_final_line": 5726,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        },
+        {
+          "server_day_epoch": 1788134400,
+          "daily_final_line": 6009,
+          "wins": 1,
+          "losses": 1,
+          "zero": 0,
+          "locked": 0,
+          "last_daily_equals_logged_setup_classes": true,
+          "unique_orders": true
+        }
+      ]
+    }
+  ]
+}
