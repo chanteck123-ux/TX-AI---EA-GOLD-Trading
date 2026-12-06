@@ -1,0 +1,34 @@
+{
+  "candidate_id": "S4_CORE_20261206",
+  "parent": "I18 TB500_S4_BE125",
+  "parent_mq5_sha256": "f6abe1abc8d9cfca27e6483f344aab03110b9df11b8d1b458e3fce432d63be47",
+  "hypothesis": "Moving GSMMomentum and GSMScan4 to an include at their original location preserves the observed strategy behaviour.",
+  "variable": "source module boundary only",
+  "defaults": "preserve registered I18 defaults and both archived effective.set files, vary the run label for audit isolation",
+  "variants": [
+    "retained",
+    "candidate"
+  ],
+  "dates": [
+    [
+      "2026.06.01",
+      "2026.07.01"
+    ],
+    [
+      "2026.08.01",
+      "2026.09.01"
+    ]
+  ],
+  "symbol": "GOLD",
+  "period": "M5",
+  "deposit_usd": 500,
+  "leverage": "1:1000",
+  "execution_delay_ms": 250,
+  "model": 4,
+  "comparison": "Independent monthly development accounts. Compare original and candidate on the same feed/build. Check effective inputs, report metadata, accepted S4 signals, fills, volume, timestamps, protection/exit events, reported net profit, equity drawdown, PF, closed trades and explicit costs. Differences must be explained and retained.",
+  "test_budget": "2 variants x 2 months. Additional runs for diagnosed verification failures recorded separately.",
+  "score": "N/A / SCORE_TARGETS_UNSET",
+  "costs": "I18 uncalibrated research policy, do not deduct reported costs twice",
+  "OOS": "closed",
+  "live": false
+}
