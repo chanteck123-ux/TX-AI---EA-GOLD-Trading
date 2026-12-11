@@ -1,0 +1,132 @@
+{
+  "scope": "S4 build 6380. Both variants matched per UTC event and amount. Each month starts from 500 USD.",
+  "timing": "Audit time_msc stores the current quote timestamp. The quote gaps are not measured fill durations or server latency.",
+  "risk": "Excess is estimated risk above the initial budget after entry. Realized net is based on matched closing volume and all booked fees.",
+  "daily_stop": "Account-level 3% lock for new entries. UTC day-start event and next observed entry show recovery. Times refer to the EA audit.",
+  "drawdown": "TesterStatistics and EA snapshots are separate measures. Snapshot peak uses equity less cumulative cash flow. Max amount and max relative percent may occur at different times.",
+  "months": {
+    "JUNE": {
+      "native_max_equity_dd_usd": 41.47,
+      "native_max_relative_dd_pct": 7.4082675337,
+      "ea_max_equity_dd_usd": 44.28,
+      "ea_max_relative_dd_pct": 7.8837731,
+      "cash_flow_observed": false,
+      "risk_overruns": [
+        {
+          "utc": "2026.06.05 13:01:42",
+          "budget_usd": 10.0516,
+          "postfill_risk_usd": 10.18,
+          "excess_usd": 0.1284,
+          "exit_lots": 0.01,
+          "retcode": 10009,
+          "quote_gap_ms": 301,
+          "exit_utc": "2026.06.05 13:01:42",
+          "realized_net_usd": -0.6
+        },
+        {
+          "utc": "2026.06.05 14:02:40",
+          "budget_usd": 10.0396,
+          "postfill_risk_usd": 10.2,
+          "excess_usd": 0.1604,
+          "exit_lots": 0.01,
+          "retcode": 10009,
+          "quote_gap_ms": 305,
+          "exit_utc": "2026.06.05 14:02:40",
+          "realized_net_usd": -0.31
+        },
+        {
+          "utc": "2026.06.10 09:15:04",
+          "budget_usd": 10.7156,
+          "postfill_risk_usd": 10.77,
+          "excess_usd": 0.0544,
+          "exit_lots": 0.01,
+          "retcode": 10009,
+          "quote_gap_ms": 302,
+          "exit_utc": "2026.06.10 09:15:04",
+          "realized_net_usd": -0.24
+        },
+        {
+          "utc": "2026.06.24 13:03:40",
+          "budget_usd": 11.1688,
+          "postfill_risk_usd": 11.3,
+          "excess_usd": 0.1312,
+          "exit_lots": 0.01,
+          "retcode": 10009,
+          "quote_gap_ms": 302,
+          "exit_utc": "2026.06.24 13:03:40",
+          "realized_net_usd": 0.06
+        },
+        {
+          "utc": "2026.06.29 14:10:15",
+          "budget_usd": 11.7298,
+          "postfill_risk_usd": 12.09,
+          "excess_usd": 0.3602,
+          "exit_lots": 0.01,
+          "retcode": 10009,
+          "quote_gap_ms": 301,
+          "exit_utc": "2026.06.29 14:10:15",
+          "realized_net_usd": -0.18
+        }
+      ],
+      "overrun_exit_net_usd": -1.27,
+      "daily_stops": [
+        {
+          "trigger_utc": "2026.06.11 12:03:37",
+          "daily_dd_pct": 3.0099076912,
+          "orders_reserved_before_reset": 0,
+          "entries_before_reset": 0,
+          "explicit_lock_rejections": 0,
+          "next_day_start_utc": "2026.06.12 00:00:00",
+          "first_new_fill_audit_utc": "2026.06.15 08:05:00"
+        },
+        {
+          "trigger_utc": "2026.06.17 14:02:54",
+          "daily_dd_pct": 3.01448737,
+          "orders_reserved_before_reset": 0,
+          "entries_before_reset": 0,
+          "explicit_lock_rejections": 0,
+          "next_day_start_utc": "2026.06.18 00:00:00",
+          "first_new_fill_audit_utc": "2026.06.18 07:40:00"
+        },
+        {
+          "trigger_utc": "2026.06.19 13:12:12",
+          "daily_dd_pct": 3.0375988849,
+          "orders_reserved_before_reset": 0,
+          "entries_before_reset": 0,
+          "explicit_lock_rejections": 0,
+          "next_day_start_utc": "2026.06.21 22:00:30",
+          "first_new_fill_audit_utc": "2026.06.22 09:05:00"
+        }
+      ]
+    },
+    "AUG": {
+      "native_max_equity_dd_usd": 33.22,
+      "native_max_relative_dd_pct": 5.5903205117,
+      "ea_max_equity_dd_usd": 35.88,
+      "ea_max_relative_dd_pct": 6.07191609,
+      "cash_flow_observed": false,
+      "risk_overruns": [],
+      "overrun_exit_net_usd": 0,
+      "daily_stops": [
+        {
+          "trigger_utc": "2026.08.13 12:10:38",
+          "daily_dd_pct": 3.0055430884,
+          "orders_reserved_before_reset": 0,
+          "entries_before_reset": 0,
+          "explicit_lock_rejections": 1,
+          "next_day_start_utc": "2026.08.14 00:00:00",
+          "first_new_fill_audit_utc": "2026.08.14 07:45:00"
+        },
+        {
+          "trigger_utc": "2026.08.27 13:03:05",
+          "daily_dd_pct": 3.0357486682,
+          "orders_reserved_before_reset": 0,
+          "entries_before_reset": 0,
+          "explicit_lock_rejections": 0,
+          "next_day_start_utc": "2026.08.28 00:00:00",
+          "first_new_fill_audit_utc": "2026.08.28 07:00:00"
+        }
+      ]
+    }
+  }
+}
