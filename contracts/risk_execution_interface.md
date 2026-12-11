@@ -3,8 +3,8 @@
 **发布状态为 PROPOSED P2，当前生效版本为 v1.0。**
 
 - **获批内容。** [PR #24](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24) 的 head 为 `1a827e8c2f44899010b3d105793aec1111c4fc2f`，[合并提交](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/commit/ad17a113e162ee231d9dba71697b969a4c22443a)为 `ad17a113e162ee231d9dba71697b969a4c22443a`。两处的接口文件都是 Git blob `9a2379ef579cb9166a01c55f0604397a91790bb5`，原始字节（LF）的 SHA-256 为 `0b3f4dc99b7c9fa2489803bc2bc93a7179d9f14eb48c7178072c61c70c443b41`。
-- **批准与生效。** #24 的批准在该 PR 合并后补记。[批准记录](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24#issuecomment-7433978185)。本次发布采用 [PR #27](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/27) 登记的两行替换及预期 SHA-256。双方复核草案后，由用户针对该 PR 和预计发布字节批准。获授权的发布提交只替换标题和状态行，提交说明引用批准记录。双方复核实际差异和最终文件哈希，合并后以远端 main 确认生效，在研究状态记录中登记批准依据、最终文件哈希、合并提交与实际操作者。§9 保留获批提案的原始门禁表述。
-- **实施状态。** 本次仅发布接口规格。RiskExecution v1.1 尚未实现，§8 的 76 项 RE 用例全部记为 NOT RUN。S7 六盈锁、六亏锁、阈值撤单及换日解锁均未观测。本次没有相应的实现编译或运行成绩，Demo、部署及实盘须另按授权。
+- **批准与生效。** #24 的批准在该 PR 合并后补记。[批准记录](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24#issuecomment-7433978185)。本次发布采用 [PR #27](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/27) 登记的两行替换及预期 SHA-256。双方复核草案后，由用户针对该 PR 和预计发布字节批准。获授权的发布提交只替换标题和状态行，提交说明引用批准记录。双方复核实际差异和最终文件哈希，合并后以远端 main 确认生效，在研究状态记录中登记批准依据、最终文件哈希、合并提交与实际操作者。生效状态以文件顶部的发布状态行为准。§9 中“本提案尚未生效”保留获批提案当时的表述。
+- **实施状态。** 本次仅发布接口规格。RiskExecution v1.1 尚未实现，§8 的 76 项 RE 用例中，75 项为 NOT RUN，RE-18 为 DEFERRED / NETTING RELEASE GATE。全部尚未执行。S7 六盈锁、六亏锁、阈值撤单及换日解锁均未观测。本次没有相应的实现编译或运行成绩，Demo、部署及实盘须另按授权。
 
 - R5 只整合 Codex 对 R4（c52e630）的裁决 `contracts/drafts/planB_v1.1_R4_codex_review_20261105.md`（提交 9bb947e）中的限定收尾，不扩展新功能。逐项对应见 `contracts/drafts/planB_v1.1_R5_claude_response_20261106.md`。
 
