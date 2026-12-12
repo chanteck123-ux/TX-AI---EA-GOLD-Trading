@@ -9,7 +9,16 @@
     "requires_user_approval_for_pr": 24
   },
   "schema": "TRADINGBRAIN_CURRENT_V1",
-  "updated_on": "2026-12-05",
+  "updated_on": "2026-12-12",
+  "s4_core_parity_20261206": {
+    "candidate_id": "S4_CORE_20261206",
+    "status": "MATCH",
+    "scope": "S4 closed-bar extraction, two previously used development months, four build-6380 runs. No OOS, demo or live validation.",
+    "comparison": "S4_CORE_20261206/matched_results.json",
+    "risk_events": "S4_CORE_20261206/risk_events.json",
+    "dual_review": "S4_CORE_20261206/RESULTS_CN.md",
+    "score_status": "SCORE_TARGETS_UNSET"
+  },
   "plan_b_phase1": {
     "status": "INDEPENDENT_REVIEW_COMPLETE_WITH_LIMITATIONS",
     "claude_review_commit": "56bba07e423b6a88c9aef0d9d38df5104db59bb5",

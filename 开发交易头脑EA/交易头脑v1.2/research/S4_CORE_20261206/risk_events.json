@@ -1,6 +1,7 @@
 {
   "scope": "S4 build 6380. Both variants matched per UTC event and amount. Each month starts from 500 USD.",
   "timing": "Audit time_msc stores the current quote timestamp. The quote gaps are not measured fill durations or server latency.",
+  "exit_times": "exit_utc is the legacy alias for exit_request_utc (EA audit). exit_fill_utc is the timestamp in the native HTML closing deal at one-second resolution, converted using the offset in the matching audit row and cross-checked against complete_trades.exit_time. position_id links the request and the closing deal in the EA audit.",
   "risk": "Excess is estimated risk above the initial budget after entry. Realized net is based on matched closing volume and all booked fees.",
   "daily_stop": "Account-level 3% lock for new entries. UTC day-start event and next observed entry show recovery. Times refer to the EA audit.",
   "drawdown": "TesterStatistics and EA snapshots are separate measures. Snapshot peak uses equity less cumulative cash flow. Max amount and max relative percent may occur at different times.",
@@ -21,6 +22,9 @@
           "retcode": 10009,
           "quote_gap_ms": 301,
           "exit_utc": "2026.06.05 13:01:42",
+          "position_id": 16,
+          "exit_request_utc": "2026.06.05 13:01:42",
+          "exit_fill_utc": "2026.06.05 13:01:42",
           "realized_net_usd": -0.6
         },
         {
@@ -32,6 +36,9 @@
           "retcode": 10009,
           "quote_gap_ms": 305,
           "exit_utc": "2026.06.05 14:02:40",
+          "position_id": 18,
+          "exit_request_utc": "2026.06.05 14:02:40",
+          "exit_fill_utc": "2026.06.05 14:02:41",
           "realized_net_usd": -0.31
         },
         {
@@ -43,6 +50,9 @@
           "retcode": 10009,
           "quote_gap_ms": 302,
           "exit_utc": "2026.06.10 09:15:04",
+          "position_id": 30,
+          "exit_request_utc": "2026.06.10 09:15:04",
+          "exit_fill_utc": "2026.06.10 09:15:05",
           "realized_net_usd": -0.24
         },
         {
@@ -54,6 +64,9 @@
           "retcode": 10009,
           "quote_gap_ms": 302,
           "exit_utc": "2026.06.24 13:03:40",
+          "position_id": 84,
+          "exit_request_utc": "2026.06.24 13:03:40",
+          "exit_fill_utc": "2026.06.24 13:03:40",
           "realized_net_usd": 0.06
         },
         {
@@ -65,6 +78,9 @@
           "retcode": 10009,
           "quote_gap_ms": 301,
           "exit_utc": "2026.06.29 14:10:15",
+          "position_id": 92,
+          "exit_request_utc": "2026.06.29 14:10:15",
+          "exit_fill_utc": "2026.06.29 14:10:15",
           "realized_net_usd": -0.18
         }
       ],
