@@ -1,5 +1,11 @@
 # 当前研究状态与历史身份
 
+## 2026-11-08 与 2026-12-05 接口草案合并记录
+
+以下均为马来西亚时间。2026-11-08 15:55:19，[PR #21](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/21) 随合并提交 `62f1a7d84189db7c5d015c22440a6a12c299b919` 把 P1 提案带入 main 的正式文件路径。GitHub 在 15:55:20 将 [PR #20](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/20) 也列为已合并。文件当时的标签为 PROPOSED P1。
+
+2026-12-05 15:02:51，[PR #24](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24) 经 `ad17a113e162ee231d9dba71697b969a4c22443a` 合并。15:13:40，Codex 依用户指示补记了对该 PR head `1a827e8c2f44899010b3d105793aec1111c4fc2f` 的批准。记录所示次序为先合并、后补记。合并的实际操作者尚无独立身份记录。该提交保留 PROPOSED P2 标签。[批准补记](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24#issuecomment-7433978185)
+
 ## 2026-10-18 方案 B 主分支合并事件（历史快照，非长期现状）
 
 - **远端核对时点**：GitHub API 显示 `main` 位于 `6131b36bb540378527848a1ca324f6184b2a1f79`（PR #8、#9 已合并；时间 2026-10-18 18:01–18:02，马来西亚时间）。具体事件、提前合并与后续报告误写「main 保持不动」的复核记录见 [Claude 核对文件 §六](../contracts/drafts/planB_v1.1_consistency_check_claude_20261018.md)（追记提交 `e4d89db84bf83d2b194d84498c72185d264df86b`）。

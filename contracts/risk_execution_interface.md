@@ -1,13 +1,17 @@
-# Risk / Execution Interface v1.1 — 正式升级提案 P2（PROPOSED）
+# Risk / Execution Interface v1.1 — FROZEN v1.1
 
-**状态：v1.1 PROPOSED P2。Claude 已复审 P1，接受 R5 五项收尾及 C2。P2 修订 C1 和诊断记录，双方面向 89a1fa4 的静态复核见 PR #24。项目最近冻结的规格为 v1.0。v1.1 等待用户针对 PR #24 的明确批准和冻结发布。本提案未执行新交易代码编译、回测或部署。**
+**发布状态为 FROZEN v1.1，自本发布提交合并至 main 起生效。**
+
+- **获批内容。** [PR #24](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24) 的 head 为 `1a827e8c2f44899010b3d105793aec1111c4fc2f`，[合并提交](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/commit/ad17a113e162ee231d9dba71697b969a4c22443a)为 `ad17a113e162ee231d9dba71697b969a4c22443a`。两处的接口文件都是 Git blob `9a2379ef579cb9166a01c55f0604397a91790bb5`，原始字节（LF）的 SHA-256 为 `0b3f4dc99b7c9fa2489803bc2bc93a7179d9f14eb48c7178072c61c70c443b41`。
+- **批准与生效。** #24 的批准在该 PR 合并后补记。[批准记录](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/24#issuecomment-7433978185)。本次发布采用 [PR #27](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/27) 登记的两行替换及预期 SHA-256。双方复核草案后，由用户针对该 PR 和预计发布字节批准。获授权的发布提交只替换标题和状态行，提交说明引用批准记录。双方复核实际差异和最终文件哈希，合并后以远端 main 确认生效，在研究状态记录中登记批准依据、最终文件哈希、合并提交与实际操作者。生效状态以文件顶部的发布状态行为准。§9 中“本提案尚未生效”保留获批提案当时的表述。
+- **实施状态。** 本次仅发布接口规格。RiskExecution v1.1 尚未实现，§8 的 76 项 RE 用例中，75 项为 NOT RUN，RE-18 为 DEFERRED / NETTING RELEASE GATE。全部尚未执行。S7 六盈锁、六亏锁、阈值撤单及换日解锁均未观测。本次没有相应的实现编译或运行成绩，Demo、部署及实盘须另按授权。
 
 - R5 只整合 Codex 对 R4（c52e630）的裁决 `contracts/drafts/planB_v1.1_R4_codex_review_20261105.md`（提交 9bb947e）中的限定收尾，不扩展新功能。逐项对应见 `contracts/drafts/planB_v1.1_R5_claude_response_20261106.md`。
 
 - R3 处理了 Codex 对 R2（fd5d27b）的复审 `contracts/drafts/planB_v1.1_R2_codex_review_20261021.md`（提交 8ac6020）中的三项必改和三项澄清，逐项对应见 `contracts/drafts/planB_v1.1_R3_claude_response_20261021.md`。
 - R4 处理了 Codex 对 R3（85d623d）的复审 `contracts/drafts/planB_v1.1_R3_codex_review_20261022.md`（提交 182479b）：迁移状态的持久门控，以及全新初始化与状态丢失的区分。逐项对应见 `contracts/drafts/planB_v1.1_R4_claude_response_20261022.md`。
 
-- **最近的 FROZEN v1.0 可从 [557d952](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/blob/557d952c434b986d8d74cb47417835fb039ce757/contracts/risk_execution_interface.md) 恢复。** main 14e52ab 的本路径已载有 PR #20 的 PROPOSED P1。P2 由独立研究分支上的 PR #24 跟进，冻结门禁见 §9。
+- **FROZEN v1.0 的恢复版本可从 [557d952](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/blob/557d952c434b986d8d74cb47417835fb039ce757/contracts/risk_execution_interface.md) 恢复。** 发布草案的 main 基底为 `708c6305b5a8bc217fddb3c7bed45d879446e34f`，该提交的接口文件与 #24 获批文件逐字节一致。下行 v1.0 基线短哈希采用 CRLF，恢复点 Git 原始 LF 字节的 SHA-256 为 `abc3e89bbd12b54e01c55d3689a42fe193c106d1d4d4fdb96ca67d584a64b1f1`。
 - **基线：** FROZEN v1.0（提交 8a48a8f；main `3718653`，SHA256 bfee24c7…）；v1.1 初稿（SHA256 0c050017…）。
 - **整合的决议：**
   - Codex 修订提案 `contracts/drafts/planB_v1.1_resolution_codex_20261021.md`（提交 1237ed3）；
