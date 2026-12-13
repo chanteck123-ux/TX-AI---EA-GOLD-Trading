@@ -1,0 +1,234 @@
+{
+  "candidate_scope": "RiskExecution v1.1 §4–4.1, RE-28a/b/c. Component vectors, not native acceptance. All inputs are synthetic.",
+  "contract_expected_blob": "630b5d999b14650fa0467f00c7b0a1ff9345aae9",
+  "field_notes": {
+    "map_json": "Raw JSON object text; preserve duplicate keys and original case.",
+    "expected_map_sha256": "Null for an invalid mapping. A well-formed map still has a hash when account restrictions deny new entries.",
+    "expect_new_entry_gate_open": "Only these local mapping/account checks. Other execution gates remain applicable.",
+    "runtime_evidence_required": "At a denied gate the EA must alert and block new risk, retain protection of confirmed owned positions and never auto-close solely due to this gate. This needs integration evidence."
+  },
+  "cases": [
+    {
+      "id": "baseline",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "expect_new_entry_gate_open": true
+    },
+    {
+      "id": "reordered",
+      "map_json": "{\n  \"S7\": 26082152,\n  \"S6\": 6601,\n  \"S5\": 6501,\n  \"S4\": 6401,\n  \"S3\": 6301,\n  \"S2\": 6201,\n  \"S1\": 6101\n}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "expect_new_entry_gate_open": true
+    },
+    {
+      "id": "changed_positive_value",
+      "map_json": "{\"S1\":6102,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": "b9ce8df8bd92eed127c9c892632c3f0693f8fb4507fb6f5210d1c7acf7d43fa5",
+      "expect_new_entry_gate_open": true
+    },
+    {
+      "id": "duplicate_value",
+      "map_json": "{\"S1\":6201,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": null,
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "missing_S7",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": null,
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "extra_S8",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152,\"S8\":6801}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": null,
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "duplicate_key_same_value",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152,\"S1\":6101}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": null,
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "duplicate_key_different_value",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152,\"S1\":6102}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": null,
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "duplicate_escaped_key",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152,\"\\u00531\":6101}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": null,
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "lowercase_key",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"s7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": null,
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "zero_value",
+      "map_json": "{\"S1\":0,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": null,
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "negative_value",
+      "map_json": "{\"S1\":-6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": null,
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "known_other_instance_uses_S4",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303,
+        6401
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "hedge_disallowed",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": false,
+      "fifo_close": false,
+      "expected_map_sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "fifo_required",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_HEDGING",
+      "hedge_allowed": true,
+      "fifo_close": true,
+      "expected_map_sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "netting",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "RETAIL_NETTING",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "expect_new_entry_gate_open": false
+    },
+    {
+      "id": "exchange",
+      "map_json": "{\"S1\":6101,\"S2\":6201,\"S3\":6301,\"S4\":6401,\"S5\":6501,\"S6\":6601,\"S7\":26082152}",
+      "known_other_instance_magics": [
+        26082102,
+        26082303
+      ],
+      "margin_mode": "EXCHANGE",
+      "hedge_allowed": true,
+      "fifo_close": false,
+      "expected_map_sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "expect_new_entry_gate_open": false
+    }
+  ]
+}
