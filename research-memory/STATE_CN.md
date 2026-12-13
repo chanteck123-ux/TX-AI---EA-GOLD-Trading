@@ -1,5 +1,14 @@
 # 当前研究状态与历史身份
 
+## 2026-12-13 RiskExecution v1.1 接口规格生效
+
+马来西亚时间 14:06:35，Codex 经连接账号 `chanteck123-ux` 以 merge commit 合并 [PR #27](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/27)。[合并提交](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/commit/df21032f8cc8fee1d64e3873879b2557d8c5594f) 为 `df21032f8cc8fee1d64e3873879b2557d8c5594f`，第一父提交为 `708c6305b5a8bc217fddb3c7bed45d879446e34f`，第二父提交为 [发布提交](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/commit/edfdc1bb9a749740530a78de4610ad435e4d89e7) `edfdc1bb9a749740530a78de4610ad435e4d89e7`。
+
+用户授权 Codex 在 `f61f99fa26935db03dbda9ba4757fcbd2c61e60d` 上仅替换第 7 项登记的两行。双方核对发布提交的第 1、3 行及最终哈希后，由 Codex 执行合并。[用户批准记录](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/27#issuecomment-7645291377) · [Codex 核验](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/27#issuecomment-7667172555) · [Claude Code 核验摘录](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/27#issuecomment-7667172792)
+
+合并后从 main 回读[正式接口](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/blob/df21032f8cc8fee1d64e3873879b2557d8c5594f/contracts/risk_execution_interface.md)，第 3 行标为 `FROZEN v1.1`。文件共 75,250 字节、561 行，Git blob 为 `630b5d999b14650fa0467f00c7b0a1ff9345aae9`，SHA-256 为 `e95c429d3006ed58b5f4a9c9025561956a342fa46513aa7aa3d03895bc7af09e`。v1.0 可从 [557d952](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/blob/557d952c434b986d8d74cb47417835fb039ce757/contracts/risk_execution_interface.md) 恢复。历史事件见[方案 B 核对文件 §六](../contracts/drafts/planB_v1.1_consistency_check_claude_20261018.md)。
+
+此次发布范围为接口规格。发布时 §8 的 76 项用例均未执行，其中 75 项标为 NOT RUN，RE-18 为 DEFERRED。实现、编译、跨引擎验证、Demo 和实盘状态分别依各自证据判定。
 ## 2026-11-08 与 2026-12-05 接口草案合并记录
 
 以下均为马来西亚时间。2026-11-08 15:55:19，[PR #21](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/21) 随合并提交 `62f1a7d84189db7c5d015c22440a6a12c299b919` 把 P1 提案带入 main 的正式文件路径。GitHub 在 15:55:20 将 [PR #20](https://github.com/chanteck123-ux/TX-AI---EA-GOLD-Trading/pull/20) 也列为已合并。文件当时的标签为 PROPOSED P1。
