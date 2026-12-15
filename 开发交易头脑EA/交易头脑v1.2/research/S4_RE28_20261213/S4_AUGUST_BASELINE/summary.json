@@ -1,0 +1,33 @@
+{
+  "scope": "2026-08 used S4 development archives only. No RE28 candidate, OOS or fresh engine run.",
+  "lean_run": "S4B4B1_FULLAUGUST_D250_20261014T133218Z_f3df8aa4",
+  "mt5_run": "EE15EE43",
+  "mt5_build": "6380",
+  "lean_manifest_sha256": "1a8e06fa532764dac0faf5514e95ee045f4db1cc8839224347e5c49d628621a5",
+  "mt5_receipt_sha256": "2eda996022e1f8b40a725fe031fe7acd6041c25074e73c0cc98aa47a35aedde8",
+  "deposit_usd": 500,
+  "configured_delay_ms": 250,
+  "server_utc_offset_seconds": [
+    10800
+  ],
+  "mt5_fill_resolution": "seconds from deal HTML, confirmed in complete_trades",
+  "matched_signals": 75,
+  "matched_gate_events": 464,
+  "matched_reservations": 56,
+  "matched_price_volume_fees": 112,
+  "matched_complete_positions_net": 56,
+  "entry_seconds_matched": 55,
+  "exit_seconds_matched": 56,
+  "deadline_matches_mt5_second": 56,
+  "lean_entry_after_deadline_ms": {
+    "min": 14,
+    "max": 398,
+    "mean": 64.98214285714286
+  },
+  "net_usd": 102.03,
+  "commission_usd": -5.14,
+  "lots": 0.67,
+  "lean_closed_net_pf": 1.4643426022846224,
+  "mt5_native_pf": 1.4616115459,
+  "timing_status": "FILL_SECOND_MISMATCH"
+}
