@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "family": "S4_GOLD_M5_VFI",
+  "weight_version": "V12_PF35_20261215",
+  "review_chain": [],
+  "inputs": {
+    "catalog.json": "1591ff1633c5166bd59c6ba719f7ece50d0d4aa9c570476f53e9b2f92fdafb17",
+    "development.json": "8d6b1d5f07c1af8340fb3d8bc28c74bc4655039cc1bfb127b59a71545e7d0333",
+    "observations.json": "90e62de698503bd68d84a358d0f3f4aea0653ecf11ff20c29ee858d3a96610e7",
+    "reviews.json": "de39d4f1e53dc1fdb1534eb04f43c0ff83d30e7c9d696051e00f1e82666ec576",
+    "../candidate.template.json": "e204238f346ddc148dd778d630b14f780f793b46d9caa9a8d651522b11845e31"
+  },
+  "observations": [
+    {
+      "window": "2026-06",
+      "setups": 81,
+      "closed": 50,
+      "observed_net_usd": 66.14,
+      "disagreement": 28,
+      "new_pass_without_outcome": 11,
+      "would_filter_observed_count": 12,
+      "would_filter_observed_net_usd": 5.43,
+      "unreserved_after_gate": 20
+    },
+    {
+      "window": "2026-08",
+      "setups": 93,
+      "closed": 56,
+      "observed_net_usd": 102.03,
+      "disagreement": 22,
+      "new_pass_without_outcome": 11,
+      "would_filter_observed_count": 8,
+      "would_filter_observed_net_usd": 47.34,
+      "unreserved_after_gate": 19
+    }
+  ],
+  "reviewed_batches": 0,
+  "attempts": 0,
+  "consecutive_misses": 0,
+  "state": "PROPOSE_ONLY",
+  "reason": "NO_PAIRED_TRIALS",
+  "proposed_for_review": [
+    "S4_REMOVE_v1",
+    "S4_ZERO_v1",
+    "S4_RANDOM_v1"
+  ],
+  "required_before_runs": [
+    "CHECK_PRIOR_TRIALS",
+    "RECONCILE_ENGINES",
+    "REGISTER_WINDOWS_SEEDS_AND_BUDGET"
+  ],
+  "live_actions": false,
+  "new_tests": 0,
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET"
+}

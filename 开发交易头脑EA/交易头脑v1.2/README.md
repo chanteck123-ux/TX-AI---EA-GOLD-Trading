@@ -8,6 +8,8 @@
 | 查看当前 Codex／Claude 分工 | [协作与交接](docs/COLLABORATION_CN.md) |
 | 看目前做到哪一步 | [当前状态](research/CURRENT.json) · [证据与哈希](research/EVIDENCE_INDEX.json) |
 | 登记下一轮候选 | [统一候选模板](research/candidate.template.json) |
+| 查因子、失败原因和待验证假设 | [因子研究库](research/factors/README_CN.md) · [权重与开发窗口](docs/PLAN_CN.md#82-综合评分与判断) |
+| 查第八套策略 | [S8 HSS 独立研究](research/S8_HSS/README_CN.md) · M5 优先、M15 对照，未进入七策略执行接口 |
 | 看原计划及本次清理 | [路线调整与恢复](docs/CHANGELOG_CN.md) |
 
 ## 实际目录

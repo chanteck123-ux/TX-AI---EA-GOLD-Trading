@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "scope": "S4_VFI_RE28_DEVELOPMENT_ONLY",
+  "source": "b77686214b2c7f286e9560f65134001710d0474e",
+  "ex5_sha256": "d97baf6c44948da10d5ba57ca0d9cb9f9d46dba83ab1c5230b378c5e4df5c148",
+  "evidence_commit": "a15fcd0e232aa1eb5ca73ac1404e4db58562cc6e",
+  "runs": [
+    {
+      "run": "F28_08_JUNE",
+      "ea": "4AB0BFE3",
+      "window": "2026-06",
+      "config": "58B21BE433CE2BF0",
+      "report_sha256": "5c5fb178ad712ed8af3bec656d77950646b0585a05b89b42900cfb4d844fcc08",
+      "set_sha256": "6f565d2e700857c460ad8a92c36488774699ce60bd9617573f4595eb6b618003",
+      "ini_sha256": "aa558b60f0c6c97623f7145d43eb55336d5d592088185fa439d9587ba2565111",
+      "files": {
+        "c7_combo": "315d356269754169240aef78497a7440e8a3b690c3000be4a476069b8b843dfa",
+        "signals": "c172c92f2b897536f4eaed30998fda10fb3d9e43ef65ab63f465b38f41ab7440",
+        "orders_audit": "f2e305381463700ab127717dca43340f013a010b10904cb6b0d54f3e3958815b",
+        "complete_trades": "d4e40386833878ad4facc4716712827b576600e7b4ed44cfe60742357c0269d3",
+        "decision_log": "4a2f9b472657107641f4665c231976d4f826f8f7cba9d04c4c293cf113ffaf4c"
+      },
+      "role": "USED_DEVELOPMENT_DIAGNOSTIC",
+      "platform": "MT5",
+      "delay_ms": 250
+    },
+    {
+      "run": "F28_09_AUG",
+      "ea": "2A12068C",
+      "window": "2026-08",
+      "config": "454A886092B8A28C",
+      "report_sha256": "7914f871d5c66a0e8deb2b769dae35d32d1cf9a9ce75df364fe8a0e94ec9eba1",
+      "set_sha256": "b8c066a73848817d609d0ac3f6944518d74e3e2911e36eae12bde2e31758cdf7",
+      "ini_sha256": "85c3ad4b91d3554dd445e3611c373278ceb0f5b8a3b545fa8aab93addc693929",
+      "files": {
+        "c7_combo": "1163446e6e9b49d604a72991e6579ba8ba9f11bad1346ba0a6853076d0bf7247",
+        "signals": "a8c1056d2c99cc0f280a74c10a5770fb7a336c108ca06f41900870fc405a4433",
+        "orders_audit": "08ec1e08c1569291cf8b8f04b0f0561251149071368e72d8be08d01a01c04e70",
+        "complete_trades": "9ec7f7b6c9db868b75636c26944e7d25c718c7814097a3c7dc65d7d4c926aca8",
+        "decision_log": "de47c2c81fd7a1d475463fa8bdad52710c35f4a70b7d81d7fd126790363911da"
+      },
+      "role": "USED_DEVELOPMENT_DIAGNOSTIC",
+      "platform": "MT5",
+      "delay_ms": 250
+    }
+  ]
+}
