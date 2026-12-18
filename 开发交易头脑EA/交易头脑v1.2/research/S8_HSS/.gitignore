@@ -1,0 +1,5 @@
+bin/
+obj/
+*.csv
+*.log
+*.err

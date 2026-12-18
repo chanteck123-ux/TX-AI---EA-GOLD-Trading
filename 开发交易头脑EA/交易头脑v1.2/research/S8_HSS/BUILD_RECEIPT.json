@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "candidate_id": "S8_HSS_HA_EMA100_TICK_V1",
+  "protocol_commit": "4c407e4f223d1c5d42c3c096b133a9de1791aa66",
+  "protocol_sha256": "6953c9a5314154523f68d4f3f3b0507b9151e2f3038f3d05eb0c6fef047bb0b1",
+  "input_files": "protocol.json#inputs",
+  "scope": "GOLD_CLOSED_BARS_DEVELOPMENT_ONLY",
+  "sdk": "10.0.401",
+  "framework": "net10.0",
+  "configuration": "Release",
+  "build_command": "dotnet build S8Audit.csproj --configuration Release",
+  "run_command": "dotnet bin/Release/net10.0/S8Audit.dll protocol.json <private-input-directory>",
+  "first": {
+    "run_id": "S8-REG01",
+    "errors": 0,
+    "warnings": 0,
+    "source": "Local archive, settings explicitly supplied",
+    "sha256": {
+      "Audit.cs": "c2211f19533d04c2f6f04ded4f65aeae3a2c2c85c01783d0024f1e6715f0e26f",
+      "S8Hss.cs": "0a0ddb41d5678839a3017634ae7c6234fceb405e5b0eebeacfff858668f7861f",
+      "S8Audit.csproj": "79d8b53836240e72f5512199eaa14ba556f3023944eb75ecd37074dd40975161",
+      "bin/Release/net10.0/S8Audit.dll": "efb67d2f7e2f5bad7a8c15939641b0aba172bfcc7020ee040427d770a2011dc1",
+      "bin/Release/net10.0/S8Audit.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+      "bin/Release/net10.0/S8Audit.deps.json": "da66ce997a62fba1545493b0cbb807142c875ad15136869534bfe03c9af7903c",
+      "build-01.log": "487f2ba488859a2dbfe0c42e822e83be2ec024470e122d94333d25f96392042d",
+      "run-01.json": "3926f9c5cc63e8d33b7e462e91bf3b937e354be204b9fe734cc47e1fe27a0fef",
+      "run-01.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "recheck": {
+    "run_id": "S8-REG02",
+    "errors": 0,
+    "warnings": 0,
+    "source": "Repository sources, required N and interval, defaults tested against explicit settings",
+    "sha256": {
+      "Audit.cs": "7273652decdb908ea1b7766e0c1a46c721abfbdbaf126afea9b272c2262c1136",
+      "S8Hss.cs": "8d34f6ccebb88b23c5314e829446c46de9a1410be72b608856f4919f5876bea7",
+      "S8Audit.csproj": "79d8b53836240e72f5512199eaa14ba556f3023944eb75ecd37074dd40975161",
+      "bin/Release/net10.0/S8Audit.dll": "b418201736b498869eba186abc3d75e4eb37f7863af59e0c647628d44a6b131e",
+      "bin/Release/net10.0/S8Audit.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+      "bin/Release/net10.0/S8Audit.deps.json": "da66ce997a62fba1545493b0cbb807142c875ad15136869534bfe03c9af7903c"
+    },
+    "private_sha256": {
+      "build-02.log": "782e23af0b39391b16d095c7c4a6b7c11428c95a2398b2836d0641473cf29576",
+      "run-02.json": "3926f9c5cc63e8d33b7e462e91bf3b937e354be204b9fe734cc47e1fe27a0fef",
+      "run-02.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "stdout_match": "BYTE_IDENTICAL",
+  "published_results_sha256_lf": "8c66932f5ab80578d1753d4742d2e0bac5dc677219c72f983b7b37d29fd7a793",
+  "distinct_timeframe_bar_triggers": 11,
+  "positive_across_overlapping_variants": 24,
+  "cases_crossing_swing_gap": 1,
+  "synthetic_equal_volume_cases": 24,
+  "independent_check": "Separate PowerShell calculation matched structure, clean pullback, doji, three volume counts, directions and color preference",
+  "execution_runs": 0,
+  "trades": null,
+  "score": null,
+  "status": "NO_FILLS_SCORE_TARGETS_UNSET"
+}

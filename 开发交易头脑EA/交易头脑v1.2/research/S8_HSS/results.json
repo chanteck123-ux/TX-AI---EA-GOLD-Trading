@@ -1,0 +1,185 @@
+{
+  "scope": "S8_BAR_PREDICATES_NO_FILLS",
+  "positiveCases": 24,
+  "equalityCases": 24,
+  "output": [
+    {
+      "timeframe": "M5",
+      "month": 6,
+      "rows": 6023,
+      "warmup": 99,
+      "excludedGap": 63,
+      "structure": 1735,
+      "clean": 64,
+      "doji": 5,
+      "variants": [
+        {
+          "N": 1,
+          "longs": 2,
+          "shorts": 0,
+          "signals": 2,
+          "sameColor": 1
+        },
+        {
+          "N": 2,
+          "longs": 1,
+          "shorts": 0,
+          "signals": 1,
+          "sameColor": 1
+        },
+        {
+          "N": 3,
+          "longs": 1,
+          "shorts": 0,
+          "signals": 1,
+          "sameColor": 1
+        }
+      ],
+      "firstFailureN1": {
+        "DOJI_VOLUME_BELOW_PRIOR_MAX": 3,
+        "NO_CONFIRMED_SWING_PAIR": 12,
+        "NO_HIGHER_LOW": 919,
+        "NO_LOWER_HIGH": 1238,
+        "PULLBACK_NOT_CLEAN_T-1": 1561,
+        "PULLBACK_NOT_CLEAN_T-2": 110,
+        "STRUCTURE_BROKEN_BEFORE_TRIGGER": 531,
+        "STRUCTURE_INSIDE_PULLBACK": 378,
+        "STRUCTURE_NOT_BEYOND_EMA": 1048,
+        "TRIGGER_NOT_DOJI": 59
+      }
+    },
+    {
+      "timeframe": "M5",
+      "month": 8,
+      "rows": 5796,
+      "warmup": 99,
+      "excludedGap": 60,
+      "structure": 1759,
+      "clean": 95,
+      "doji": 8,
+      "variants": [
+        {
+          "N": 1,
+          "longs": 3,
+          "shorts": 1,
+          "signals": 4,
+          "sameColor": 0
+        },
+        {
+          "N": 2,
+          "longs": 2,
+          "shorts": 1,
+          "signals": 3,
+          "sameColor": 0
+        },
+        {
+          "N": 3,
+          "longs": 1,
+          "shorts": 1,
+          "signals": 2,
+          "sameColor": 0
+        }
+      ],
+      "firstFailureN1": {
+        "DOJI_VOLUME_BELOW_PRIOR_MAX": 4,
+        "NO_CONFIRMED_SWING_PAIR": 21,
+        "NO_HIGHER_LOW": 1149,
+        "NO_LOWER_HIGH": 973,
+        "PULLBACK_NOT_CLEAN_T-1": 1547,
+        "PULLBACK_NOT_CLEAN_T-2": 117,
+        "STRUCTURE_BROKEN_BEFORE_TRIGGER": 562,
+        "STRUCTURE_INSIDE_PULLBACK": 358,
+        "STRUCTURE_NOT_BEYOND_EMA": 815,
+        "TRIGGER_NOT_DOJI": 87
+      }
+    },
+    {
+      "timeframe": "M15",
+      "month": 6,
+      "rows": 2008,
+      "warmup": 99,
+      "excludedGap": 60,
+      "structure": 489,
+      "clean": 5,
+      "doji": 1,
+      "variants": [
+        {
+          "N": 1,
+          "longs": 0,
+          "shorts": 1,
+          "signals": 1,
+          "sameColor": 1
+        },
+        {
+          "N": 2,
+          "longs": 0,
+          "shorts": 0,
+          "signals": 0,
+          "sameColor": 0
+        },
+        {
+          "N": 3,
+          "longs": 0,
+          "shorts": 0,
+          "signals": 0,
+          "sameColor": 0
+        }
+      ],
+      "firstFailureN1": {
+        "NO_CONFIRMED_SWING_PAIR": 8,
+        "NO_HIGHER_LOW": 296,
+        "NO_LOWER_HIGH": 406,
+        "PULLBACK_NOT_CLEAN_T-1": 449,
+        "PULLBACK_NOT_CLEAN_T-2": 35,
+        "STRUCTURE_BROKEN_BEFORE_TRIGGER": 175,
+        "STRUCTURE_INSIDE_PULLBACK": 122,
+        "STRUCTURE_NOT_BEYOND_EMA": 353,
+        "TRIGGER_NOT_DOJI": 4
+      }
+    },
+    {
+      "timeframe": "M15",
+      "month": 8,
+      "rows": 1932,
+      "warmup": 99,
+      "excludedGap": 57,
+      "structure": 578,
+      "clean": 24,
+      "doji": 4,
+      "variants": [
+        {
+          "N": 1,
+          "longs": 2,
+          "shorts": 2,
+          "signals": 4,
+          "sameColor": 0
+        },
+        {
+          "N": 2,
+          "longs": 1,
+          "shorts": 2,
+          "signals": 3,
+          "sameColor": 0
+        },
+        {
+          "N": 3,
+          "longs": 1,
+          "shorts": 2,
+          "signals": 3,
+          "sameColor": 0
+        }
+      ],
+      "firstFailureN1": {
+        "NO_CONFIRMED_SWING_PAIR": 13,
+        "NO_HIGHER_LOW": 345,
+        "NO_LOWER_HIGH": 247,
+        "PULLBACK_NOT_CLEAN_T-1": 516,
+        "PULLBACK_NOT_CLEAN_T-2": 38,
+        "STRUCTURE_BROKEN_BEFORE_TRIGGER": 186,
+        "STRUCTURE_INSIDE_PULLBACK": 113,
+        "STRUCTURE_NOT_BEYOND_EMA": 294,
+        "TRIGGER_NOT_DOJI": 20
+      }
+    }
+  ]
+}
