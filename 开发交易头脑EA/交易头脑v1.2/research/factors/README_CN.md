@@ -6,6 +6,17 @@
 
 2026-12-16　第一版。现有工具可重算 S4 的双月诊断、读取复核记录、更新待研究清单和按条件暂停。**没有启动常驻服务，没有把自动生成的建议送入交易终端。** 当前分支含 [S8 HSS 独立研究](../S8_HSS/README_CN.md)。不同策略各建研究记录，S8 不混入 S4 的评审账本。
 
+## 一次核对两组原生试验
+
+从 [Invoke-Research.ps1](Invoke-Research.ps1) 启动。以下示例在本目录运行，需要已授权的私有开发档案，PowerShell 7.5 以上和 .NET 10。Lab 为本次恢复目录，ReferenceRoot 为原始 RE28 的 runs 目录，ArchiveRoot 为 S8-verified，OutDir 为单独的输出目录。四个目录须事前指定。脚本逐轮核查输入、成交归属、对照差额与 R4 复测，证据齐全才生成下一步清单。缺报告等候，错误停止。输出保持本批原始研究身份，不能用其它月份替换输入。
+
+```powershell
+./Invoke-Research.ps1 -Lab $lab -ReferenceRoot $reference -ArchiveRoot $s8 -OutDir $out -Workers 4 -Passes 10 -IntervalSeconds 60
+./Test-ResearchQueue.ps1
+```
+
+仅检查仓库内的脱敏结果可运行 [Test-ResearchQueue.ps1](Test-ResearchQueue.ps1)。它还会在隔离副本修改五份输入、检查篡改拒绝和重复运行去重。此工具不调用 MT5、自动修改策略或决定晋级。
+
 ## 从哪两个月开始，之后怎样扩展
 
 [主计划 §5](../../docs/PLAN_CN.md) 给初筛安排两个预先固定的开发区间。S4 选六月和八月是为了复用同条件记录，各自从 500 USD 起算。两段已反复使用。历史上 [I18 同一改动](../evidence/MT5_ITERATION18_SEVEN_20261011_CN.md) 令六月多赚 4.75 USD，八月少赚 56.68 USD。只看一个月会得出相反决定。现有资料没有说明当初为何跳过七月，不推定七月的用途。
