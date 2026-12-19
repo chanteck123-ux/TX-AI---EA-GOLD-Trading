@@ -1,0 +1,211 @@
+{
+  "status": "RECONCILED_S4",
+  "scope": "VF1_DEVELOPMENT_ONLY",
+  "native_sha256": {
+    "VF1_ON_JUNE": "16b3ad53e6f6209fe9bb9d5357afb345589b048337f83b2958eeb5c424d8e21e",
+    "VF1_OFF_JUNE": "cd78fe99b27525416df70cfc87970c22f43ee44a1dcd078d4dc6a57aa635d130",
+    "VF1_ON_AUG": "1ae6b70f55c6fde516715bdac8b1c296cdc539bf06e527efbfdad515313345b2",
+    "VF1_OFF_AUG": "302696dc71eb46a3cbae63d560dfc07e46bfd64f0490f233236d464ed5d96ce4"
+  },
+  "tick_size": 0.01,
+  "contract": 100,
+  "entry_reserve_ticks": 2,
+  "stop_reserve_ticks": 2,
+  "other_reserve_usd_per_lot": 15,
+  "percentile": "nearest_rank_signed_ticks",
+  "runs": {
+    "VF1_ON_JUNE": {
+      "trades": 50,
+      "buys": 16,
+      "sells": 34,
+      "adverse_ticks": {
+        "p10": -40,
+        "p50": 0,
+        "p90": 22,
+        "p95": 39,
+        "p100": 67
+      },
+      "affordable_adverse_ticks": {
+        "p10": 5,
+        "p50": 71,
+        "p90": 454,
+        "p95": 621,
+        "p100": 727
+      },
+      "no_extra_whole_tick": 3,
+      "above_reserve": 21,
+      "above_but_covered": 16,
+      "overruns": 5,
+      "overruns_at_min_lot": 5,
+      "estimated_excess_sum_usd": 0.83460000000000000000,
+      "net_on_overrun_trades_usd": -1.2700000000,
+      "bins": {
+        "favourable": {
+          "fills": 21,
+          "overruns": 0
+        },
+        "flat": {
+          "fills": 5,
+          "overruns": 0
+        },
+        "one_to_two": {
+          "fills": 3,
+          "overruns": 0
+        },
+        "three_to_ten": {
+          "fills": 7,
+          "overruns": 1
+        },
+        "over_ten": {
+          "fills": 14,
+          "overruns": 4
+        }
+      }
+    },
+    "VF1_OFF_JUNE": {
+      "trades": 56,
+      "buys": 19,
+      "sells": 37,
+      "adverse_ticks": {
+        "p10": -40,
+        "p50": -1,
+        "p90": 21,
+        "p95": 39,
+        "p100": 67
+      },
+      "affordable_adverse_ticks": {
+        "p10": 6,
+        "p50": 88,
+        "p90": 534,
+        "p95": 684,
+        "p100": 973
+      },
+      "no_extra_whole_tick": 3,
+      "above_reserve": 19,
+      "above_but_covered": 15,
+      "overruns": 4,
+      "overruns_at_min_lot": 4,
+      "estimated_excess_sum_usd": 0.50500000000000000000,
+      "net_on_overrun_trades_usd": -0.6000000000,
+      "bins": {
+        "favourable": {
+          "fills": 28,
+          "overruns": 0
+        },
+        "flat": {
+          "fills": 6,
+          "overruns": 0
+        },
+        "one_to_two": {
+          "fills": 3,
+          "overruns": 0
+        },
+        "three_to_ten": {
+          "fills": 7,
+          "overruns": 2
+        },
+        "over_ten": {
+          "fills": 12,
+          "overruns": 2
+        }
+      }
+    },
+    "VF1_ON_AUG": {
+      "trades": 56,
+      "buys": 32,
+      "sells": 24,
+      "adverse_ticks": {
+        "p10": -33,
+        "p50": -1,
+        "p90": 12,
+        "p95": 16,
+        "p100": 36
+      },
+      "affordable_adverse_ticks": {
+        "p10": 8,
+        "p50": 151,
+        "p90": 628,
+        "p95": 792,
+        "p100": 1005
+      },
+      "no_extra_whole_tick": 0,
+      "above_reserve": 16,
+      "above_but_covered": 16,
+      "overruns": 0,
+      "overruns_at_min_lot": 0,
+      "estimated_excess_sum_usd": 0.0,
+      "net_on_overrun_trades_usd": 0.0,
+      "bins": {
+        "favourable": {
+          "fills": 28,
+          "overruns": 0
+        },
+        "flat": {
+          "fills": 5,
+          "overruns": 0
+        },
+        "one_to_two": {
+          "fills": 7,
+          "overruns": 0
+        },
+        "three_to_ten": {
+          "fills": 10,
+          "overruns": 0
+        },
+        "over_ten": {
+          "fills": 6,
+          "overruns": 0
+        }
+      }
+    },
+    "VF1_OFF_AUG": {
+      "trades": 65,
+      "buys": 38,
+      "sells": 27,
+      "adverse_ticks": {
+        "p10": -28,
+        "p50": -1,
+        "p90": 12,
+        "p95": 20,
+        "p100": 67
+      },
+      "affordable_adverse_ticks": {
+        "p10": 10,
+        "p50": 194,
+        "p90": 562,
+        "p95": 607,
+        "p100": 869
+      },
+      "no_extra_whole_tick": 1,
+      "above_reserve": 15,
+      "above_but_covered": 13,
+      "overruns": 2,
+      "overruns_at_min_lot": 2,
+      "estimated_excess_sum_usd": 0.43740000000000000000,
+      "net_on_overrun_trades_usd": -0.4000000000,
+      "bins": {
+        "favourable": {
+          "fills": 36,
+          "overruns": 0
+        },
+        "flat": {
+          "fills": 8,
+          "overruns": 0
+        },
+        "one_to_two": {
+          "fills": 6,
+          "overruns": 0
+        },
+        "three_to_ten": {
+          "fills": 8,
+          "overruns": 0
+        },
+        "over_ten": {
+          "fills": 7,
+          "overruns": 2
+        }
+      }
+    }
+  },
+  "promotion": false
+}

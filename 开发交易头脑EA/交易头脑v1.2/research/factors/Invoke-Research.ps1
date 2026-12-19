@@ -43,6 +43,7 @@ for($i=1;$i -le $Passes;$i++){
     if($s4.id -ine (Get-FileHash "$PSScriptRoot/paired/results.json").Hash -or
        $s8.snapshot -ine (Get-FileHash "$tools/../evidence/hss.json").Hash){throw 'Source snapshots changed'}
     Compare-Proof 'match-vfi' (Read-Analysis 'Match-Vfi' @('-RunsRoot',$vf))
+    Compare-Proof 'entry-risk' (Read-Analysis 'Match-Vfi' @('-RunsRoot',$vf,'-EntryRisk'))
     Compare-Proof 'execution-review' (Read-Analysis 'Audit-Executions' @('-RunsRoot',$h8))
     Compare-Proof 'R4-regression' (Read-Analysis 'Check-Regression' @('-Lab',$Lab,'-Revision','R4'))
     $queue=& "$PSScriptRoot/Sync-Research.ps1" -Archive "$OutDir/queue"

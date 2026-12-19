@@ -22,6 +22,8 @@
     "trials": "EIGHT_TESTER/README_CN.md",
     "recovery_evidence": "EIGHT_TESTER/knowledge/R33_CN.md",
     "research_queue": "factors/research-queue.json",
+    "entry_price_audit": "EIGHT_TESTER/knowledge/R35_CN.md",
+    "legacy_port_review": "EIGHT_TESTER/knowledge/R36_CN.md",
     "native_evidence": {
       "s4_vfi_development": 4,
       "s8_development": 12,

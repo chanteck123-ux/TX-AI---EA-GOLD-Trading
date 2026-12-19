@@ -28,6 +28,7 @@ try {
         Copy-Item -LiteralPath "$PSScriptRoot/$file" -Destination "$f/$file"
     }
     $paths='paired/results.json','../EIGHT_TESTER/evidence/hss.json','../EIGHT_TESTER/evidence/execution-review.json','../EIGHT_TESTER/evidence/match-vfi.json','../EIGHT_TESTER/evidence/R4-regression.json'
+    $paths+='../EIGHT_TESTER/evidence/entry-risk.json'
     foreach($path in $paths){Copy-Item -LiteralPath "$PSScriptRoot/$path" -Destination "$f/$path"}
     $tool="$f/Sync-Research.ps1"
     $archive=Join-Path $root 'snapshots'
@@ -41,6 +42,16 @@ try {
     Confirm-Queue (!$q.starts_new_tests -and !$q.live_actions -and !$q.approved -and !$q.permits_promotion -and $null -eq $q.score) 'research only'
     Confirm-Queue ($q.S4.runs -eq 4 -and $q.S4.state -ceq 'HOLD_FOR_RECONCILIATION' -and !$q.S4.review_complete) 'S4 blocked'
     Confirm-Queue ($q.S8.runs -eq 12 -and $q.S8.state -ceq 'HOLD_FOR_DATA' -and $q.S8.no_trade_pairs -eq 7 -and $q.S8.filled_opportunities -eq 2) 'S8 sample'
+    $rows=$q.S4.entry_reserve.Values
+    Confirm-Queue ($q.schema -eq 3 -and $rows.Count -eq 4 -and ($rows|Measure-Object above_reserve -Sum).Sum -eq 71 -and
+        ($rows|Measure-Object covered -Sum).Sum -eq 60 -and ($rows|Measure-Object overruns -Sum).Sum -eq 11 -and
+        ($rows|Measure-Object at_min_lot -Sum).Sum -eq 11) 'budget versus reserve'
+    Confirm-Queue ((($rows|ForEach-Object {Get-Cents $_.net_on_overrun_trades_usd})|Measure-Object -Sum).Sum -eq -227) 'net overrun trades'
+    Confirm-Queue (($rows.p95_adverse_ticks -join ',') -ceq '39,39,16,20') 'adverse percentiles'
+    $m5=$q.S8.fixed_stop_audit.M5
+    $m15=$q.S8.fixed_stop_audit.M15
+    Confirm-Queue ($m5.planned_stop_and_target_ticks -eq 267 -and $m5.filled_stop_ticks -eq 232 -and $m5.filled_target_ticks -eq 302 -and $m5.filled_gross_R -gt 1) 'M5 fill'
+    Confirm-Queue ($m15.planned_stop_and_target_ticks -eq 317 -and $m15.filled_stop_ticks -eq 319 -and $m15.filled_target_ticks -eq 315 -and $m15.filled_gross_R -lt 1) 'M15 fill'
     foreach($month in 'JUNE','AUG'){
         $row=$q.S4.matched_attribution[$month]
         Confirm-Queue ((Get-Cents $row.realized_on_previously_blocked_usd)+(Get-Cents $row.other_realized_change_usd) -eq (Get-Cents $row.net_change_off_usd)) "attribution $month"

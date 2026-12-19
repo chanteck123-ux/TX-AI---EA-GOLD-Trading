@@ -2,6 +2,8 @@
 
 **结论**　原生测试器已验证八个策略标识。S8 首轮十二场开发回测全部完成，S8 暂不晋级。现有候选只允许 S4、S8 的真实信号接入。其余六路关着，S7 的日锁只做准入自测。正式接口仍是 main 的 v1.1。这里没有八策略共同交易成绩、样本外结论或部署许可。
 
+[S4 滑点分布和 S8 实际盈亏比](knowledge/R35_CN.md) · [S7 账本与原七路移植复核](knowledge/R36_CN.md)
+
 [八路接口候选与缺口](INTERFACE_CN.md) · [R4 修复和逐笔回归](knowledge/R33_CN.md) · [原七策略历史核对](knowledge/I18_COMPAT_CN.md) · [S4 配对归因](knowledge/R32_CN.md) · [自动研究清单](../factors/research-queue.json)
 
 **[R5 组合风险上限测试](knowledge/R34_CN.md)** 使用独立入口模拟 2% 的风险额度已用满。对照中可预留的两个机会均被拒绝，预留、发单和成交均为零。R5 仅作诊断，未建立第二路持仓。另见 [Claude Code 静态复核范围](knowledge/CLAUDE_R4_CN.md)。

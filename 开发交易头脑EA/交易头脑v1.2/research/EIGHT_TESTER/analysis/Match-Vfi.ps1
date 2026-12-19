@@ -1,7 +1,8 @@
 #requires -Version 7.5
 # Offline only. Explicitly pinned to four single-entry/single-exit S4 replays.
 [CmdletBinding()]
-param([string]$RunsRoot=(Join-Path $PSScriptRoot '../native/VFI_PAIR_01/PRODUCTION/TB500_S4_RE28/runs'))
+param([string]$RunsRoot=(Join-Path $PSScriptRoot '../native/VFI_PAIR_01/PRODUCTION/TB500_S4_RE28/runs'),
+      [switch]$EntryRisk)
 Set-StrictMode -Version Latest
 $ErrorActionPreference='Stop'
 $code='READ_ERROR'
@@ -71,7 +72,12 @@ function Read-Evidence($id){
  foreach($x in $tab.orders_audit){
   $s=$all[$x.key]
   Confirm-Match ($s -and $s.armed -and $x.strategy_id -ceq 'S4') 'ORDER_LINK'
-  if($x.event -ceq 'RESERVED'){Confirm-Match (!$s.reserved) 'DUPLICATE_ORDER';$s.reserved=$x.time_msc;if($s.last -ne 'MISSING_DECISION'){$s.prior=$s.last}}
+  if($x.event -ceq 'RESERVED'){
+   Confirm-Match (!$s.reserved) 'DUPLICATE_ORDER'
+   $s.reserved=$x.time_msc
+   if($EntryRisk){$s.plan=Read-Fields $x}
+   if($s.last -ne 'MISSING_DECISION'){$s.prior=$s.last}
+  }
   if($x.event -ceq 'ORDER_SENT'){
    $f=Read-Fields $x
    Confirm-Match (!$s.sent -and $s.reserved -and $f.retcode -ceq '10009') 'SEND_LINK'
@@ -79,7 +85,10 @@ function Read-Evidence($id){
   }
  }
  $times=@{};$deals=@{};$over=@{}
- foreach($x in $tab.execution_errors|Where-Object event -CEQ ENTRY_RISK_OVERRUN){$over[$x.key]=$true}
+ foreach($x in $tab.execution_errors|Where-Object event -CEQ ENTRY_RISK_OVERRUN){
+  Confirm-Match (!$over.Contains($x.key)) 'REPEATED_OVERRUN'
+  $over[$x.key]=Read-Fields $x
+ }
  foreach($x in $tab.deal_times){
   $d=Read-Fields $x
   Confirm-Match (!$times.Contains($d.deal_ticket) -and $d.position_match -ceq '1' -and $d.deal_time_msc_status -ceq 'OK') 'CLOCK_LINK'
@@ -106,6 +115,10 @@ function Read-Evidence($id){
   $fee=-((To-Decimal $d.commission)+(To-Decimal $d.fee)+(To-Decimal $d.swap))
   Confirm-Match ((To-Decimal $d.profit)-$fee -eq (To-Decimal $d.net)) 'NET'
   $s.trade=@{net=(To-Decimal $d.net);cost=$fee;lots=(To-Decimal $d.volume);entry=$a.msc;exit=$b.msc;price=$s.sent.price;over=[int]$over.Contains($pos)}
+  if($EntryRisk){
+   $s.trade.initial=To-Decimal $d.initial_r
+   $s.trade.breach=$over[$pos]
+  }
   $total+=$s.trade.net;$cost+=$fee;$lots+=$s.trade.lots
   $over.Remove($pos)
   $deals.Remove($pos+'_0');$deals.Remove($pos+'_1')
@@ -159,6 +172,18 @@ function Compare-Period($m){
  return [ordered]@{matched_setups=$on.rows.Count;on=$on.result;off=$off.result;delta_net_usd=$delta;both_differences=$different;groups=$groups}
 }
 try{
+ if($EntryRisk){
+  . "$PSScriptRoot/Measure-Entry.ps1"
+  $byRun=[ordered]@{}
+  foreach($id in $refs.Keys){
+   $linked=Read-Evidence $id
+   $byRun[$id]=Measure-Entry $linked.rows
+  }
+  [ordered]@{status='RECONCILED_S4';scope='VF1_DEVELOPMENT_ONLY';native_sha256=$refs
+    tick_size=0.01D;contract=100;entry_reserve_ticks=2;stop_reserve_ticks=2;other_reserve_usd_per_lot=15
+    percentile='nearest_rank_signed_ticks';runs=$byRun;promotion=$false}|ConvertTo-Json -Depth 10
+  return
+ }
  $result=[ordered]@{status='RECONCILED';family='S4_GOLD_M5_VFI';scope='VF1_DEVELOPMENT_ONLY';native_sha256=$refs
  interpretation='Realized contributions to OFF minus ON. Unfilled means no booked contribution and unknown counterfactual. Last unfilled reason is last logged transition.'
  score=$null;score_status='SCORE_TARGETS_UNSET';automatic_promotion=$false;months=[ordered]@{}}
