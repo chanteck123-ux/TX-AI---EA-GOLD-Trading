@@ -1,0 +1,15 @@
+InpAllowRealTrading=false
+InpAudit=true
+InpC7Mode=2
+InpPanel=false
+InpS1=false
+InpS2=false
+InpS3=false
+InpS4=true
+InpS5=false
+InpS6=false
+InpUseBreakEven=true
+InpS7=false
+InpS8=false
+InpMagicMapJson={"S1":6101,"S2":6201,"S3":6301,"S4":6401,"S5":6501,"S6":6601,"S7":26082152,"S8":6802}
+InpPolicyMagicMapHash=e4d510e288ba157fa1260b7d71d3d5415075f99e643ca721b27d998d13f42500

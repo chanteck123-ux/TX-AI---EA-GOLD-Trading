@@ -1,0 +1,233 @@
+{
+  "status": "RECONCILED_R1_ONLY",
+  "batch_digest": "235f130a28c917baa6faa6f618510a477405eb200ee5b0bd328322d8704920e8",
+  "runs": 12,
+  "counted_with_replays": {
+    "triggers": 24,
+    "longs": 14,
+    "shorts": 10,
+    "min_lot": 19,
+    "spread_relative": 1,
+    "spread_absolute": 1,
+    "closed": 3
+  },
+  "distinct_by_period_trigger_direction": {
+    "triggers": 11,
+    "longs": 7,
+    "shorts": 4,
+    "min_lot": 7,
+    "spread_relative": 1,
+    "spread_absolute": 1,
+    "closed": 2
+  },
+  "unique_by_timeframe": {
+    "M5": {
+      "unique": {
+        "triggers": 6,
+        "longs": 5,
+        "shorts": 1,
+        "min_lot": 4,
+        "spread_relative": 1,
+        "spread_absolute": 0,
+        "closed": 1
+      },
+      "rejected_min_lot_risks_usd": [
+        5.6600000000,
+        5.8800000000,
+        8.3800000000,
+        10.6000000000
+      ],
+      "capital_at_one_percent_usd": [
+        566.0000000000,
+        588.0000000000,
+        838.0000000000,
+        1060.0000000000
+      ]
+    },
+    "M15": {
+      "unique": {
+        "triggers": 5,
+        "longs": 2,
+        "shorts": 3,
+        "min_lot": 3,
+        "spread_relative": 0,
+        "spread_absolute": 1,
+        "closed": 1
+      },
+      "rejected_min_lot_risks_usd": [
+        8.6300000000,
+        8.9000000000,
+        14.4700000000
+      ],
+      "capital_at_one_percent_usd": [
+        863.0000000000,
+        890.0000000000,
+        1447.0000000000
+      ]
+    }
+  },
+  "rejected_budgets_usd": [
+    4.9663000000,
+    4.9752000000,
+    5.0000000000
+  ],
+  "same_execution_groups": [
+    {
+      "cells": [
+        "T8_R1_M15_N1_AUG"
+      ],
+      "trade": {
+        "lots": 0.0100000000,
+        "budget_usd": 5.0000000000,
+        "planned_risk_usd": 3.36000000000000000000,
+        "initial_risk_usd": 3.36000000000000000000,
+        "first_quote_lag_ms": 59,
+        "reserve_to_fill_ms": 250,
+        "close_bar_to_fill_ms": 309,
+        "adverse_entry_ticks": 2.00000000,
+        "gross_reward_risk_at_fill": 0.987461,
+        "gross_usd": -3.2900000000,
+        "commission_usd": -0.0800000000,
+        "fees_usd": 0.0000000000,
+        "swap_usd": 0.0000000000,
+        "net_usd": -3.3700000000,
+        "explicit_cost_usd_per_matched_lot": 8.0
+      }
+    },
+    {
+      "cells": [
+        "T8_R1_M5_N1_AUG",
+        "T8_R1_M5_N2_AUG"
+      ],
+      "trade": {
+        "lots": 0.0100000000,
+        "budget_usd": 5.0000000000,
+        "planned_risk_usd": 2.86000000000000000000,
+        "initial_risk_usd": 2.49000000000000000000,
+        "first_quote_lag_ms": 26,
+        "reserve_to_fill_ms": 250,
+        "close_bar_to_fill_ms": 276,
+        "adverse_entry_ticks": -35.00000000,
+        "gross_reward_risk_at_fill": 1.301724,
+        "gross_usd": -2.4000000000,
+        "commission_usd": -0.0800000000,
+        "fees_usd": 0.0000000000,
+        "swap_usd": 0.0000000000,
+        "net_usd": -2.4800000000,
+        "explicit_cost_usd_per_matched_lot": 8.0
+      }
+    }
+  ],
+  "cells": {
+    "T8_R1_M5_N1_JUNE": {
+      "triggers": 2,
+      "longs": 2,
+      "shorts": 0,
+      "min_lot": 2,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 0
+    },
+    "T8_R1_M5_N2_JUNE": {
+      "triggers": 1,
+      "longs": 1,
+      "shorts": 0,
+      "min_lot": 1,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 0
+    },
+    "T8_R1_M5_N3_JUNE": {
+      "triggers": 1,
+      "longs": 1,
+      "shorts": 0,
+      "min_lot": 1,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 0
+    },
+    "T8_R1_M5_N1_AUG": {
+      "triggers": 4,
+      "longs": 3,
+      "shorts": 1,
+      "min_lot": 2,
+      "spread_relative": 1,
+      "spread_absolute": 0,
+      "closed": 1
+    },
+    "T8_R1_M5_N2_AUG": {
+      "triggers": 3,
+      "longs": 2,
+      "shorts": 1,
+      "min_lot": 2,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 1
+    },
+    "T8_R1_M5_N3_AUG": {
+      "triggers": 2,
+      "longs": 1,
+      "shorts": 1,
+      "min_lot": 2,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 0
+    },
+    "T8_R1_M15_N1_JUNE": {
+      "triggers": 1,
+      "longs": 0,
+      "shorts": 1,
+      "min_lot": 0,
+      "spread_relative": 0,
+      "spread_absolute": 1,
+      "closed": 0
+    },
+    "T8_R1_M15_N2_JUNE": {
+      "triggers": 0,
+      "longs": 0,
+      "shorts": 0,
+      "min_lot": 0,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 0
+    },
+    "T8_R1_M15_N3_JUNE": {
+      "triggers": 0,
+      "longs": 0,
+      "shorts": 0,
+      "min_lot": 0,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 0
+    },
+    "T8_R1_M15_N1_AUG": {
+      "triggers": 4,
+      "longs": 2,
+      "shorts": 2,
+      "min_lot": 3,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 1
+    },
+    "T8_R1_M15_N2_AUG": {
+      "triggers": 3,
+      "longs": 1,
+      "shorts": 2,
+      "min_lot": 3,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 0
+    },
+    "T8_R1_M15_N3_AUG": {
+      "triggers": 3,
+      "longs": 1,
+      "shorts": 2,
+      "min_lot": 3,
+      "spread_relative": 0,
+      "spread_absolute": 0,
+      "closed": 0
+    }
+  },
+  "score": null,
+  "score_reason": "SCORE_TARGETS_UNSET"
+}

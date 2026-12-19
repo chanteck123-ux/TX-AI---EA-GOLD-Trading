@@ -1,0 +1,11 @@
+{
+  "frozen_source_files": {
+    "RE28_MagicGuard.mqh": "cbc642cf6ce542f9a3744b315236f11deff1ab32f07a29600d893d812bb7580c",
+    "RE28_TestInjection.mqh": "189e8a6c1b5e5698a780b7ce87c3ebfd083f0720f41a2f99e0d74ae7151578f2",
+    "RE28_Vectors.mqh": "dffce1cdae77096f1e5618acf9df4c314b5192d5991a8fe81b340d7d0428e0db",
+    "S4ClosedBar.mqh": "44c44a6d2e1f557f72d1b21d447034083cca7e752e30bbc8ee0372fab9a7f778",
+    "TB500_S4_RE28_Core.mqh": "e7354e3ff3ed729bb434cc9dd5c6b9b203aa2d4dedbb2e64e7b07d704a37c2e3",
+    "TB500_S4_RE28_Test.mq5": "630b72abb79bd1014032667e5992da62825d1e5b6fa9cd6ff7c2235a822b0047",
+    "TB500_S4_RE28.mq5": "d69acbebf1f9241d5e62d3d6aeb9e380627acbbb1a5b7a813fa6507fcb60fd55"
+  }
+}

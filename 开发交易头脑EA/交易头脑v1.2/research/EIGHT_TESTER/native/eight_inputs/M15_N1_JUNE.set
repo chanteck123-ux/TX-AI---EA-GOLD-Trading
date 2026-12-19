@@ -1,0 +1,16 @@
+InpAllowRealTrading=false
+InpAudit=true
+InpPanel=false
+InpS1=false
+InpS2=false
+InpS3=false
+InpS4=false
+InpS5=false
+InpS6=false
+InpS7=false
+InpS8=true
+InpS8Minutes=15
+InpS8Lookback=1
+InpS8Month=1780272000
+InpRiskS8=1.0
+InpC7Mode=2

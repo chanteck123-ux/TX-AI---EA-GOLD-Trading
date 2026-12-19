@@ -1,0 +1,12 @@
+{
+ "id":"TB8_FIX_03",
+ "parent":"ac0ab6dfc609c7eb34fab2aac61691a063e6a62a",
+ "purpose":"Engineering replication only, no ranking. Retain all 12 original R1 trials including zero trades.",
+ "delta":"Once per new bar. Distinguish month start from failed fetch. Catch-up for audit only. Single portfolio snapshot including partial reservations. Keep prior audit schema.",
+ "nominal_conditions":"study.json, same SET & dates as R1, only binary and run label change",
+ "repair_cells":[1,2,4,7,8],
+ "reason":"Cover both intervals and timeframes, all R1 fills, an absolute spread block and minimum volume blocks.",
+ "require":"Trigger and scan parity vs C#, no copy failures, no backfill orders, matching original economics and decisions",
+ "engineering":["R3 SMOKE S8","R3 S4 alone, VFI on, 2 percent unchanged, June and August, compare to VF1_ON","R3 S4 on, missing S8 in 7-key map on 1-day smoke, expect closed","R3 S4 on, map and hash tampered on 1-day smoke, expect closed"],
+ "limits":"study budget 6 repairs and 12 engineering including R1 smoke. No deployment, migration or mixed trading."
+}
