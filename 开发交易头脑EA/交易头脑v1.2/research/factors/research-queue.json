@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "role": "USED_DEVELOPMENT_DIAGNOSTIC_ONLY",
+  "evidence": {
+    "paired/results.json": "166e1d0a70fb7459bf10cc7b90854bccbc943d8a77d0506d0152bf1616882da0",
+    "../EIGHT_TESTER/evidence/hss.json": "f15945aa44c953d7ee9cec66cfc0d6c13290abbd8d1f703c12d4a00db9f32c1c",
+    "../EIGHT_TESTER/evidence/execution-review.json": "a4e3230e1ae7acc698be1df2b49da7c9a95285eee2e017efe33fac6edc4469a6",
+    "../EIGHT_TESTER/evidence/match-vfi.json": "299f83c3185cc016e88845bac4dde9905c7ea430706bda889a9e8c9198c7b4ed",
+    "../EIGHT_TESTER/evidence/R4-regression.json": "d20ae2395272c64ce583a9b50c22165eba402db3e0b0e70e49637b3390284c4f"
+  },
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "weights": "V12_PF35_20261215",
+  "S4": {
+    "candidate": "S4_REMOVE_v1",
+    "runs": 4,
+    "result": "NO_IMPROVEMENT",
+    "state": "HOLD_FOR_RECONCILIATION",
+    "review_complete": false,
+    "matched_attribution": {
+      "JUNE": {
+        "matched": 81,
+        "net_change_off_usd": 2.15,
+        "newly_traded_after_removal": 9,
+        "realized_on_previously_blocked_usd": 10.54,
+        "other_realized_change_usd": -8.39,
+        "common_trade_entry_time_differences": 10
+      },
+      "AUG": {
+        "matched": 93,
+        "net_change_off_usd": -102.72,
+        "newly_traded_after_removal": 14,
+        "realized_on_previously_blocked_usd": -77.12,
+        "other_realized_change_usd": -25.6,
+        "common_trade_entry_time_differences": 14
+      }
+    },
+    "next": [
+      "RETAIN_CONTROL_JUNE",
+      "RETAIN_CONTROL_AUG",
+      "MEASURE_RESERVE_VS_ADVERSE_ENTRY_DISTRIBUTION",
+      "CHECK_EMERGENCY_RECOVERY_BEFORE_ANY_NEW_VARIANT"
+    ]
+  },
+  "S8": {
+    "candidate": "S8_HSS_TICK_VOLUME_LOOKBACK",
+    "runs": 12,
+    "result": "COMPLETE_HOLD_FOR_REVIEW",
+    "state": "HOLD_FOR_DATA",
+    "distinct_triggers": 11,
+    "filled_opportunities": 2,
+    "below_gross_one_R_at_fill": 1,
+    "no_trade_pairs": 7,
+    "next": [
+      "COLLECT_MINIMUM_LOT_RISK_AT_ALL_TRIGGERS_WITHOUT_CHANGING_RISK",
+      "COMPARE_PLANNED_AND_FILLED_R_AT_FIXED_STOP",
+      "REQUIRE_NEW_DEVELOPMENT_OPPORTUNITIES_BEFORE_WINDOW_SELECTION"
+    ]
+  },
+  "starts_new_tests": false,
+  "approved": false,
+  "live_actions": false,
+  "permits_promotion": false
+}

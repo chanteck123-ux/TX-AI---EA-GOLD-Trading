@@ -4,6 +4,7 @@
 
 | 现在要做什么 | 打开这里 |
 | --- | --- |
+| 看八策略接口和真实 Tick 进度 | [R4 回归和接口缺口](research/EIGHT_TESTER/README_CN.md) · [因子研究清单](research/factors/research-queue.json) |
 | 看完整新计划 | [开发计划](docs/PLAN_CN.md) |
 | 查看当前 Codex／Claude 分工 | [协作与交接](docs/COLLABORATION_CN.md) |
 | 看目前做到哪一步 | [当前状态](research/CURRENT.json) · [证据与哈希](research/EVIDENCE_INDEX.json) |

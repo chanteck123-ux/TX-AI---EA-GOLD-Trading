@@ -1,0 +1,88 @@
+#requires -Version 7.5
+# One offline reconciliation after the S4 and S8 evidence collectors publish a snapshot.
+[CmdletBinding()]
+param([string]$Archive)
+Set-StrictMode -Version Latest
+$ErrorActionPreference='Stop'
+$receipts=[ordered]@{}
+function Get-FrozenEvidence([string]$relative,[string]$expected) {
+    $path=Join-Path $PSScriptRoot $relative
+    $data=[IO.File]::ReadAllBytes($path)
+    $hash=[Convert]::ToHexStringLower([Security.Cryptography.SHA256]::HashData($data))
+    if($expected -cne $hash){throw "Missing or revised evidence requires a new policy: $relative"}
+    $receipts[$relative]=$hash
+    [Text.Encoding]::UTF8.GetString($data)|ConvertFrom-Json -AsHashtable
+}
+$on=Get-FrozenEvidence 'paired/results.json' '166e1d0a70fb7459bf10cc7b90854bccbc943d8a77d0506d0152bf1616882da0'
+$hss=Get-FrozenEvidence '../EIGHT_TESTER/evidence/hss.json' 'f15945aa44c953d7ee9cec66cfc0d6c13290abbd8d1f703c12d4a00db9f32c1c'
+$exec=Get-FrozenEvidence '../EIGHT_TESTER/evidence/execution-review.json' 'a4e3230e1ae7acc698be1df2b49da7c9a95285eee2e017efe33fac6edc4469a6'
+$joint=Get-FrozenEvidence '../EIGHT_TESTER/evidence/match-vfi.json' '299f83c3185cc016e88845bac4dde9905c7ea430706bda889a9e8c9198c7b4ed'
+$rd=Get-FrozenEvidence '../EIGHT_TESTER/evidence/R4-regression.json' 'd20ae2395272c64ce583a9b50c22165eba402db3e0b0e70e49637b3390284c4f'
+$discovery=(& "$PSScriptRoot/Review-Factors.ps1")|ConvertFrom-Json -AsHashtable
+if($discovery.reviewed_batches -or $discovery.weight_version -cne $on.weight_version -or
+   $on.completed -ne 4 -or $on.reviewed -or $on.active_trading -or $on.automatic_promotion -or
+   $hss.completed -ne 12 -or $hss.invalid.Count -or $hss.active_trading -or $hss.automatic_promotion -or
+   $exec.status -cne 'RECONCILED_R1_ONLY' -or $exec.runs -ne $hss.completed){throw 'Decision state or review chain has changed'}
+if($joint.status -cne 'RECONCILED' -or $rd.version -cne 'R4' -or $rd.missing.Count){throw 'Regression or opportunity evidence incomplete'}
+foreach($item in $rd.runs.Values){
+    if(($item.Contains('all_streams_equal') -and !$item.all_streams_equal) -or
+       ($item.Contains('fetch_errors') -and ($item.fetch_errors -or $item.catchup))){throw 'Reconcile execution drift before continuing'}
+}
+$attribution=[ordered]@{}
+$s4Tasks=[Collections.Generic.List[string]]::new()
+foreach($month in 'JUNE','AUG'){
+    $delta=$on.months[$month].off_minus_on
+    $matched=$joint.months[$month]
+    foreach($arm in 'ON','OFF'){
+        $name="VF1_$($arm)_$month"
+        if($on.runs[$name].evidence.manifest_sha256 -ine $joint.native_sha256[$name]){throw 'Mismatched paired run'}
+    }
+    $control=$rd.runs["T8_R4_S4_$month"]
+    if($control.reference_receipt -ine $joint.native_sha256["VF1_ON_$month"] -or
+        $control.trades -ne $matched.on.trades -or $matched.delta_net_usd -ne $delta.net_usd){throw 'Cross-run mismatch'}
+    $blocked=$matched.groups.OFF_ONLY_VFI_BLOCK
+    $attribution[$month]=[ordered]@{
+        matched=$matched.matched_setups;net_change_off_usd=$matched.delta_net_usd
+        newly_traded_after_removal=$blocked.n;realized_on_previously_blocked_usd=$blocked.off_minus_on
+        other_realized_change_usd=[math]::Round(($matched.delta_net_usd-$blocked.off_minus_on),2)
+        common_trade_entry_time_differences=$matched.both_differences.entry_msc
+    }
+    if($delta.net_usd -lt 0 -or $delta.equity_dd_usd -gt 0 -or $delta.equity_relative_pct -gt 0) {
+        $s4Tasks.Add("RETAIN_CONTROL_$month")
+    }
+}
+if($on.safety_review -match '/ENTRY_RISK_OVERRUN$'){$s4Tasks.Add('MEASURE_RESERVE_VS_ADVERSE_ENTRY_DISTRIBUTION')}
+if($on.safety_review -match '/EMERGENCY_EQUITY_STOP$'){$s4Tasks.Add('CHECK_EMERGENCY_RECOVERY_BEFORE_ANY_NEW_VARIANT')}
+$s8Tasks=[Collections.Generic.List[string]]::new()
+$d=$exec.distinct_by_period_trigger_direction
+if($d.triggers -ne $hss.unique_trigger_count -or $d.closed -ne $hss.unique_reserved_setups -or
+   $d.triggers -ne $d.min_lot+$d.spread_absolute+$d.spread_relative+$d.closed){throw 'Distinct funnel drift'}
+if($d.min_lot -gt $d.closed){$s8Tasks.Add('COLLECT_MINIMUM_LOT_RISK_AT_ALL_TRIGGERS_WITHOUT_CHANGING_RISK')}
+$below=@($exec.same_execution_groups | Where-Object {$_.trade.gross_reward_risk_at_fill -lt 1})
+if($below.Count){$s8Tasks.Add('COMPARE_PLANNED_AND_FILLED_R_AT_FIXED_STOP')}
+$noTrade=@($hss.pairs|Where-Object assessment -ceq 'NO_TRADE_IN_ONE_OR_BOTH').Count
+if($noTrade){$s8Tasks.Add('REQUIRE_NEW_DEVELOPMENT_OPPORTUNITIES_BEFORE_WINDOW_SELECTION')}
+$result=[ordered]@{
+    schema=2; role='USED_DEVELOPMENT_DIAGNOSTIC_ONLY'; evidence=$receipts
+    score=$null; score_status='SCORE_TARGETS_UNSET'; weights=$on.weight_version
+    S4=[ordered]@{candidate='S4_REMOVE_v1';runs=$on.completed;result=$on.economic_rule;state=$on.result
+        review_complete=$false;matched_attribution=$attribution;next=$s4Tasks.ToArray()}
+    S8=[ordered]@{candidate=$hss.family;runs=$hss.completed;result=$hss.state;state='HOLD_FOR_DATA'
+        distinct_triggers=$d.triggers;filled_opportunities=$d.closed;below_gross_one_R_at_fill=$below.Count
+        no_trade_pairs=$noTrade;next=$s8Tasks.ToArray()}
+    starts_new_tests=$false;approved=$false;live_actions=$false;permits_promotion=$false
+}
+$json=($result|ConvertTo-Json -Depth 8).Replace([string][char]13,'')+[char]10
+if($Archive){
+    $bytes=[Text.Encoding]::UTF8.GetBytes($json)
+    $key=[Convert]::ToHexStringLower([Security.Cryptography.SHA256]::HashData($bytes))
+    $root=[IO.Directory]::CreateDirectory($ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Archive)).FullName
+    $dest=Join-Path $root "$key.json"
+    if(!(Test-Path -LiteralPath $dest)){
+        $tmp=Join-Path $root ([guid]::NewGuid().ToString('N')+'.partial')
+        [IO.File]::WriteAllBytes($tmp,$bytes)
+        [IO.File]::Move($tmp,$dest,$false)
+    }
+    if((Get-FileHash -LiteralPath $dest).Hash -ine $key){throw 'Archived data mismatch'}
+}
+$json.TrimEnd()

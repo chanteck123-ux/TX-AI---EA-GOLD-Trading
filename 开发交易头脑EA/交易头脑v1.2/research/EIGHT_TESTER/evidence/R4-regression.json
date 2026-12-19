@@ -1,0 +1,426 @@
+{
+  "version": "R4",
+  "scope": "TESTER_ONLY_ENGINEERING",
+  "runs": {
+    "T8_R4_BASE": {
+      "receipt": "BF47FEEF1B8FD23ECFCC0FD2ACEF30C45127678792C2D2BB1D50A34E2A33B6B6",
+      "html": "11D647DF5EDCB245BE935A2FB859889D7D78A34E310904BA1E8222FC0E746218",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "OPEN",
+      "reason": "RE28_OPEN",
+      "passed": 0,
+      "refused": 0,
+      "reservations": 0,
+      "first_bar": 1,
+      "fetch_errors": 0,
+      "catchup": 0
+    },
+    "T8_R4_LEGACY": {
+      "receipt": "246E30C682870BA0EA53C3A7A7A79CAFF1AAA5CA2BC5F820582602A896DFA363",
+      "html": "F97A3077FFEF27EBE86D2238B8C1753D4A82D014BFCE0230797A4388DCB2440E",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "CLOSED",
+      "reason": "RE28_MAGIC_MAP_INVALID",
+      "passed": 0,
+      "refused": 18254,
+      "reservations": 0
+    },
+    "T8_R4_DOUBLE": {
+      "receipt": "4C6476682C730491145D891D004E485EFA08CCFFA8ABF04BDD0E9C8EC850DBF3",
+      "html": "671382AA7A3368B6BB8EC81DD374701473B888A13CFEFFB6A1D2744FB3731BEA",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "CLOSED",
+      "reason": "RE28_POLICY_MAGIC_MAP_MISMATCH",
+      "passed": 0,
+      "refused": 18254,
+      "reservations": 0
+    },
+    "T8_R4_M5_N1_JUNE": {
+      "receipt": "4B0AC9E9DC9A998FA8167131205B121444F88870B2B5ABD35BF21E203486F76C",
+      "html": "52D76FB6B4F4319EA64388884F87794E59DE66615381D35A4886AD6420336473",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "OPEN",
+      "reason": "RE28_OPEN",
+      "passed": 2,
+      "refused": 0,
+      "reservations": 0,
+      "first_bar": 1,
+      "fetch_errors": 0,
+      "catchup": 0,
+      "matches": 2,
+      "reference": "T8_R1_M5_N1_JUNE",
+      "reference_receipt": "8E93EB229E53C720CDE43ABB7611BDD0B0CE24E2E57770A0EE23D7CA407FAC18",
+      "streams": {
+        "deals": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "deal_times": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "complete_trades": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "orders_audit": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "execution_errors": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "decision_log": {
+          "count": 2,
+          "base_count": 2,
+          "equal": true
+        }
+      },
+      "net_usd": 0.0,
+      "equity_dd_usd": 0.0,
+      "equity_relative_pct": 0.0,
+      "native_pf": null,
+      "trades": 0,
+      "explicit_net_cost_usd": 0.0,
+      "explicit_net_cost_usd_per_lot": null,
+      "all_streams_equal": true
+    },
+    "T8_R4_M5_N1_AUG": {
+      "receipt": "A191393F4E9529CD13CE3994F58CFACF39CFDD8C1C58770BC747584136E91019",
+      "html": "F87D2DF412F346A3B6A5AE87A25190C1048871A026B323D93C98880BEA17601F",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "OPEN",
+      "reason": "RE28_OPEN",
+      "passed": 4,
+      "refused": 0,
+      "reservations": 1,
+      "first_bar": 1,
+      "fetch_errors": 0,
+      "catchup": 0,
+      "matches": 4,
+      "reference": "T8_R1_M5_N1_AUG",
+      "reference_receipt": "6FF10E31C38AA2532577ED442D42F80100ADAB9B42187CB132199CDE72C394FE",
+      "streams": {
+        "deals": {
+          "count": 2,
+          "base_count": 2,
+          "equal": true
+        },
+        "deal_times": {
+          "count": 2,
+          "base_count": 2,
+          "equal": true
+        },
+        "complete_trades": {
+          "count": 1,
+          "base_count": 1,
+          "equal": true
+        },
+        "orders_audit": {
+          "count": 3,
+          "base_count": 3,
+          "equal": true
+        },
+        "execution_errors": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "decision_log": {
+          "count": 3,
+          "base_count": 3,
+          "equal": true
+        }
+      },
+      "net_usd": -2.48,
+      "equity_dd_usd": 2.48,
+      "equity_relative_pct": 0.496,
+      "native_pf": 0.0,
+      "trades": 1,
+      "explicit_net_cost_usd": 0.08,
+      "explicit_net_cost_usd_per_lot": 8.0,
+      "all_streams_equal": true
+    },
+    "T8_R4_M5_N2_AUG": {
+      "receipt": "027333DD9398127EF21C8E42C944B5D2A4982BE3E0258950A8D9DD4844FDEB43",
+      "html": "00594F69F804105912073A5C363586DFBD5507FBF02B8A73E4E94A50B0AD4835",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "OPEN",
+      "reason": "RE28_OPEN",
+      "passed": 3,
+      "refused": 0,
+      "reservations": 1,
+      "first_bar": 1,
+      "fetch_errors": 0,
+      "catchup": 0,
+      "matches": 3,
+      "reference": "T8_R1_M5_N2_AUG",
+      "reference_receipt": "B89118E8CA252187B721584F8668D8C9EF7AF486FB1CEF51BDDCDD5B2A69EF40",
+      "streams": {
+        "deals": {
+          "count": 2,
+          "base_count": 2,
+          "equal": true
+        },
+        "deal_times": {
+          "count": 2,
+          "base_count": 2,
+          "equal": true
+        },
+        "complete_trades": {
+          "count": 1,
+          "base_count": 1,
+          "equal": true
+        },
+        "orders_audit": {
+          "count": 3,
+          "base_count": 3,
+          "equal": true
+        },
+        "execution_errors": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "decision_log": {
+          "count": 2,
+          "base_count": 2,
+          "equal": true
+        }
+      },
+      "net_usd": -2.48,
+      "equity_dd_usd": 2.48,
+      "equity_relative_pct": 0.496,
+      "native_pf": 0.0,
+      "trades": 1,
+      "explicit_net_cost_usd": 0.08,
+      "explicit_net_cost_usd_per_lot": 8.0,
+      "all_streams_equal": true
+    },
+    "T8_R4_M15_N1_JUNE": {
+      "receipt": "161607E79290AE4BC9F9CC6E5CB8238574824EF7F37F25F697BEB0C97A3EACF3",
+      "html": "8474545810B281A2466E358C9593CE1B05FAA2448DFB888D331E299542D1CECA",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "OPEN",
+      "reason": "RE28_OPEN",
+      "passed": 1,
+      "refused": 0,
+      "reservations": 0,
+      "first_bar": 1,
+      "fetch_errors": 0,
+      "catchup": 0,
+      "matches": 1,
+      "reference": "T8_R1_M15_N1_JUNE",
+      "reference_receipt": "544B024112D64C3BF4834C65FCED1CFCD8AE06483ED28F5A3A057A92FB9D396A",
+      "streams": {
+        "deals": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "deal_times": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "complete_trades": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "orders_audit": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "execution_errors": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "decision_log": {
+          "count": 1,
+          "base_count": 1,
+          "equal": true
+        }
+      },
+      "net_usd": 0.0,
+      "equity_dd_usd": 0.0,
+      "equity_relative_pct": 0.0,
+      "native_pf": null,
+      "trades": 0,
+      "explicit_net_cost_usd": 0.0,
+      "explicit_net_cost_usd_per_lot": null,
+      "all_streams_equal": true
+    },
+    "T8_R4_M15_N1_AUG": {
+      "receipt": "1ACFBA61E3B60699FB286BAB586BFD9E47D29403379F9608C7BB93846AED4D1F",
+      "html": "3ACAFF4A768A1D3D7135F9AAC8DE9ED0F3680A6E7E6B8E0D302EBF19B2FF1428",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "OPEN",
+      "reason": "RE28_OPEN",
+      "passed": 4,
+      "refused": 0,
+      "reservations": 1,
+      "first_bar": 1,
+      "fetch_errors": 0,
+      "catchup": 0,
+      "matches": 4,
+      "reference": "T8_R1_M15_N1_AUG",
+      "reference_receipt": "E581F05FFB3EBC1B287F233226DFEC81AD202255826A023ADE9EE416D9D9B898",
+      "streams": {
+        "deals": {
+          "count": 2,
+          "base_count": 2,
+          "equal": true
+        },
+        "deal_times": {
+          "count": 2,
+          "base_count": 2,
+          "equal": true
+        },
+        "complete_trades": {
+          "count": 1,
+          "base_count": 1,
+          "equal": true
+        },
+        "orders_audit": {
+          "count": 3,
+          "base_count": 3,
+          "equal": true
+        },
+        "execution_errors": {
+          "count": 0,
+          "base_count": 0,
+          "equal": true
+        },
+        "decision_log": {
+          "count": 3,
+          "base_count": 3,
+          "equal": true
+        }
+      },
+      "net_usd": -3.37,
+      "equity_dd_usd": 5.71,
+      "equity_relative_pct": 1.136680336,
+      "native_pf": 0.0,
+      "trades": 1,
+      "explicit_net_cost_usd": 0.08,
+      "explicit_net_cost_usd_per_lot": 8.0,
+      "all_streams_equal": true
+    },
+    "T8_R4_S4_JUNE": {
+      "receipt": "5BE68CEED721D48B9C178B339135C13D86AED7F672664B1BD2A7E60C13F6FAF6",
+      "html": "B16E832DB885D24784498017635541973DE3E827FC8CF2E582CC0EAD15B0D209",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "OPEN",
+      "reason": "RE28_OPEN",
+      "passed": 127913,
+      "refused": 0,
+      "reservations": 50,
+      "reference": "VF1_ON_JUNE",
+      "reference_receipt": "16B3AD53E6F6209FE9BB9D5357AFB345589B048337F83B2958EEB5C424D8E21E",
+      "streams": {
+        "deals": {
+          "count": 100,
+          "base_count": 100,
+          "equal": true
+        },
+        "deal_times": {
+          "count": 100,
+          "base_count": 100,
+          "equal": true
+        },
+        "complete_trades": {
+          "count": 50,
+          "base_count": 50,
+          "equal": true
+        },
+        "orders_audit": {
+          "count": 150,
+          "base_count": 150,
+          "equal": true
+        },
+        "execution_errors": {
+          "count": 8,
+          "base_count": 8,
+          "equal": true
+        },
+        "decision_log": {
+          "count": 482,
+          "base_count": 482,
+          "equal": true
+        }
+      },
+      "net_usd": 66.14,
+      "equity_dd_usd": 41.47,
+      "equity_relative_pct": 7.4082675337,
+      "native_pf": 1.3239298658,
+      "trades": 50,
+      "explicit_net_cost_usd": 4.3,
+      "explicit_net_cost_usd_per_lot": 7.81818182,
+      "all_streams_equal": true
+    },
+    "T8_R4_S4_AUG": {
+      "receipt": "3090CFF358B2B299BB5412D0D89D3EDAF02DFFE1125BE720EFD1D2599FB8E72C",
+      "html": "AEBAD23E5E6497B8009FE92F97AE957C51B39E3D4AED5FF31E3BFEC1D2AA81AC",
+      "ex5": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
+      "gate": "OPEN",
+      "reason": "RE28_OPEN",
+      "passed": 106507,
+      "refused": 0,
+      "reservations": 56,
+      "reference": "VF1_ON_AUG",
+      "reference_receipt": "1AE6B70F55C6FDE516715BDAC8B1C296CDC539BF06E527EFBFDAD515313345B2",
+      "streams": {
+        "deals": {
+          "count": 112,
+          "base_count": 112,
+          "equal": true
+        },
+        "deal_times": {
+          "count": 112,
+          "base_count": 112,
+          "equal": true
+        },
+        "complete_trades": {
+          "count": 56,
+          "base_count": 56,
+          "equal": true
+        },
+        "orders_audit": {
+          "count": 168,
+          "base_count": 168,
+          "equal": true
+        },
+        "execution_errors": {
+          "count": 2,
+          "base_count": 2,
+          "equal": true
+        },
+        "decision_log": {
+          "count": 464,
+          "base_count": 464,
+          "equal": true
+        }
+      },
+      "net_usd": 102.03,
+      "equity_dd_usd": 33.22,
+      "equity_relative_pct": 5.5903205117,
+      "native_pf": 1.4616115459,
+      "trades": 56,
+      "explicit_net_cost_usd": 5.14,
+      "explicit_net_cost_usd_per_lot": 7.67164179,
+      "all_streams_equal": true
+    }
+  },
+  "missing": [],
+  "score": null,
+  "approved": false
+}
