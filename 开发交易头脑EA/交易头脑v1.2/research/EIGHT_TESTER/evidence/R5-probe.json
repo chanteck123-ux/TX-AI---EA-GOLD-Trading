@@ -1,0 +1,40 @@
+{
+  "id": "T8_R5_LIMIT",
+  "type": "SYNTHETIC_OCCUPANCY_ADAPTER_ONLY",
+  "status": "REJECTED_AS_EXPECTED",
+  "input_sha256": "DFFDDEB53BE769D6F2A7A25440F1251AED4B262D4B9AADB97A0466F63B4419A4",
+  "policy_sha256": "9e202d87a07be1973af86f38b53fa5ca031647c02c5fbe16fc8990832e8aaef5",
+  "source": "61edd47335d8fd97312737a82b4b20064fb7d5da",
+  "headers_same_as_r4": 6,
+  "compile_log": "383ac27dc63d3e8b190471f78f0b55aefb9b142580809cd173bae86e50b3034e",
+  "ex5": "58f0af4395e6da813039dc896b6d264a0e76d6871e2d01e4c98faf473ec4a65d",
+  "receipt": "1911bb35fc5007d848120d79b98af2941fb5f81365a6a7bdabea9aad64f34ab9",
+  "control_receipt": "5be68ceed721d48b9c178b339135c13d86aed7f672664b1bd2a7e60c13f6faf6",
+  "control_first_day_reserved": 2,
+  "control_keys_also_rejected": 2,
+  "same_setup_and_millisecond_amount_checks": [
+    {
+      "control_planned_risk_usd": 9.0800000000,
+      "probe_equity_usd": 500,
+      "reported_add_percent": 1.8160
+    },
+    {
+      "control_planned_risk_usd": 7.7800000000,
+      "probe_equity_usd": 500,
+      "reported_add_percent": 1.5560
+    }
+  ],
+  "map_gate": "OPEN",
+  "s4_armed": 4,
+  "logged_total_risk": 1353,
+  "distinct_total_risk": 2,
+  "assumed_used_pct": 2,
+  "reservations": 0,
+  "sent": 0,
+  "trades": 0,
+  "net_usd": 0,
+  "equity_dd_usd": 0,
+  "real_second_position": false,
+  "concurrent_strategy_verification": false,
+  "promotion": false
+}

@@ -25,15 +25,17 @@
     "native_evidence": {
       "s4_vfi_development": 4,
       "s8_development": 12,
-      "engineering_attempts": 11,
+      "engineering_attempts": 12,
       "s8_repair_replays": 5,
-      "archived_native_receipts": 32,
+      "archived_native_receipts": 33,
       "failed_engineering_diagnostic": "T8_R3_BASE",
       "failed_compile_no_tester": "R2",
       "recovery_build": "R4",
       "recovery_ex5_sha256": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
       "source_commit_local": "5b7197ccdceadec9dc1f0b0021eec0cba6c81c85",
-      "private_recovery_zip_sha256": "2725e4d275d693423d4fd2b6bd67fd8b5789a1fc430e48bbbbc5932742bfb644"
+      "synthetic_probe": "EIGHT_TESTER/knowledge/R34_CN.md",
+      "private_recovery_zip_sha256": "8f1ded53fe353403b0f390725d4cfe68854db0bebafbd442eb48fab7c91cf56b",
+      "private_r4_recovery_zip_sha256": "2725e4d275d693423d4fd2b6bd67fd8b5789a1fc430e48bbbbc5932742bfb644"
     },
     "score": null,
     "score_status": "SCORE_TARGETS_UNSET",

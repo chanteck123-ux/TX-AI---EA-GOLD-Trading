@@ -1,5 +1,6 @@
 *.ps1 text eol=lf
 *.mqh text eol=lf
+*.mq5 text eol=lf
 *.set -text whitespace=cr-at-eol
 *.json -text
 *.md text eol=lf

@@ -4,6 +4,8 @@
 
 [八路接口候选与缺口](INTERFACE_CN.md) · [R4 修复和逐笔回归](knowledge/R33_CN.md) · [原七策略历史核对](knowledge/I18_COMPAT_CN.md) · [S4 配对归因](knowledge/R32_CN.md) · [自动研究清单](../factors/research-queue.json)
 
+**[R5 组合风险上限测试](knowledge/R34_CN.md)** 使用独立入口模拟 2% 的风险额度已用满。对照中可预留的两个机会均被拒绝，预留、发单和成交均为零。R5 仅作诊断，未建立第二路持仓。另见 [Claude Code 静态复核范围](knowledge/CLAUDE_R4_CN.md)。
+
 最新恢复点为 R4，编译 0 错误 0 警告。S8 只对事前登记的五场做了修复回归，S4 回归两个月。以下十二场仍按 R1 报告。R4 的 [组装脚本](native/Assemble-R4.ps1) 依赖授权的本地冻结源。在单独目录准备 native 文件夹及 sources/b77686214b2c7f286e9560f65134001710d0474e 后运行。原样恢复 R1、R3、R4 共 21 个源文件，逐文件哈希已对上。
 
 ## S8 的 12 场结果
