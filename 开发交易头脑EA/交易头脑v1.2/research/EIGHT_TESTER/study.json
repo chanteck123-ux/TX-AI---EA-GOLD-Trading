@@ -1,0 +1,98 @@
+{
+  "id": "TB8_TESTER_01",
+  "scope": "RESEARCH_TESTER_ONLY",
+  "parent": "f2e0e27bea510e56d73c622defeb5ff3b87d81fc",
+  "released_interface": "v1.1 unchanged",
+  "candidate": "v1.2",
+  "policy_name": "S8_HSS_HA_EMA100_TICK_V1_NATIVE",
+  "baseline": "b77686214b2c7f286e9560f65134001710d0474e",
+  "magic_map": {
+    "S1": 6101,
+    "S2": 6201,
+    "S3": 6301,
+    "S4": 6401,
+    "S5": 6501,
+    "S6": 6601,
+    "S7": 26082152,
+    "S8": 6801
+  },
+  "map_header": "TB_MAGIC_MAP_V2",
+  "map_sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+  "bytes": 84,
+  "slots": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "known_conflicts": [
+    26082102,
+    26082303
+  ],
+  "s7": {
+    "new_risk": false,
+    "lock": "6 wins OR 6 losses by server day; S7 only",
+    "independent_magic": 26082152
+  },
+  "s8": {
+    "research_identity_only": true,
+    "ownership": "USER_SUPPLIED_OWNERSHIP_UNCONFIRMED",
+    "trigger": "registered protocol + latest crosscheck, first available tick of following bar",
+    "signal": "HA closed bars; EMA100 first raw close; strict pivots 2/2; opposite wickless 2; doji <=10%; Tick volume >= highest prior N; one tick SL buffer; 1:1 at order quote",
+    "tick": 0.01,
+    "epsilon_in_ticks": 0.000001,
+    "risk_pct": 1,
+    "take_profit_gross_r": 1,
+    "filter_order": [
+      "M5",
+      "M15"
+    ],
+    "N": [
+      1,
+      2,
+      3
+    ],
+    "active_signals": [
+      "S8"
+    ],
+    "exit": "protective SL/TP and shared emergency controls; no BE/trail/partial research overlay"
+  },
+  "time": {
+    "months": [
+      "2026.06.01/2026.07.01",
+      "2026.08.01/2026.09.01"
+    ],
+    "role": "USED_DEVELOPMENT_ONLY",
+    "clock": "server",
+    "execution_delay_request_ms": 250
+  },
+  "control": "12 cells. Compare matching closed trigger time, direction and SL against C# before interpreting fills. Independently trace rejected intents and stop if mismatch before ranking. No automatic promotion.",
+  "mt5": {
+    "symbol": "GOLD",
+    "chart": "M5",
+    "model": 4,
+    "deposit": 500,
+    "currency": "USD",
+    "leverage": 1000,
+    "portfolio_pct": 2,
+    "equity_risk_pct": 3,
+    "daily_loss_pct": 3,
+    "emergency_dd_pct": 10,
+    "margin_pct": 25,
+    "spread_price": 0.5,
+    "spread_to_sl_fraction": 0.15,
+    "slippage_ticks": 2
+  },
+  "run_budget": {
+    "development": 12,
+    "engineering": 12,
+    "repairs": 6
+  },
+  "score": "SCORE_TARGETS_UNSET",
+  "trading_mode": "TESTER_ONLY_NO_MERGE_NO_LIVE",
+  "status": "RESEARCH_ONLY_NOT_A_RELEASE"
+}

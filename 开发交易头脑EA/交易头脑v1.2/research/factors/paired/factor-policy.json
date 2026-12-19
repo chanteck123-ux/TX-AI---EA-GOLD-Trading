@@ -1,0 +1,25 @@
+{
+  "id": "S4_VFI_PAIR_01",
+  "role": "USED_DEVELOPMENT_ONLY",
+  "hypothesis": "Does removing the S4 VFI directional confirmation improve cost-adjusted MT5 performance at unchanged initial risk? No other active signal filter changes.",
+  "control": "InpC7Mode=2",
+  "variant": "InpC7Mode=0",
+  "fixed": "S4 only, GOLD M5, volume tick VFI 130/5, BE=1.25R, source defaults + registered settings. Model 4, 500 USD, leverage 1000, 250ms, June and August 2026 server months individually.",
+  "primary": "MT5 net USD delta vs same-month VFI-on; require no increase in maximal equity DD USD or relative pct, no interruption, no safety regression and no reduction in net in either month, at least one strict net improvement. Diagnostic only. Compare counts, PF and explicit costs separately. Otherwise retain original for further research; missing evidence means inconclusive.",
+  "source": "b77686214b2c7f286e9560f65134001710d0474e",
+  "ex5": "d97baf6c44948da10d5ba57ca0d9cb9f9d46dba83ab1c5230b378c5e4df5c148",
+  "basis": "F28_08_JUNE and F28_09_AUG same exact release and platform; also rerun control to test drift.",
+  "order": [
+    "OFF_JUNE",
+    "OFF_AUG",
+    "ON_JUNE",
+    "ON_AUG"
+  ],
+  "budget": {
+    "nominal": 4,
+    "recoveries": 2,
+    "timeout_minutes_per_run": 40
+  },
+  "scoring": "V12_PF35_20261215 N/A SCORE_TARGETS_UNSET",
+  "no_live": true
+}
