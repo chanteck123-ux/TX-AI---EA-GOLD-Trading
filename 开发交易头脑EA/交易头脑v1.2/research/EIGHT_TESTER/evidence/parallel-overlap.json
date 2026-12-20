@@ -1,0 +1,529 @@
+{
+  "scope": "ARCHIVED_SEPARATE_RUNS_TEMPORAL_OVERLAY_ONLY",
+  "status": "RECONCILED_OFFLINE",
+  "i18_manifest_sha256": "a86b891e2a468f192cb9c1bf416e5e5a1c1c6646cb91c45e9861f8a53e8fa1dd",
+  "r1_batch_sha256": "235f130a28c917baa6faa6f618510a477405eb200ee5b0bd328322d8704920e8",
+  "study_sha256": "784632eec52efb7e268f1c13b2ca03bda0d46f7c828b5e6b4ea051ad317ccaf5",
+  "timing": "Server seconds. Marker = logged ARMED for S1-S6/S8, Accepted=YES for S7 only. Quote timestamps are not fill times.",
+  "pair_definition": "Different-route pairs sharing an end-of-second snapshot [entry_sec,exit_sec). Boundary contact only is reported separately.",
+  "snapshot": "At the end of each distinct entry second. Shared means at least two routes. No inference of intrasecond order.",
+  "gross_gap": "Sum of absolute fill-to-original-stop differences times lots times 100. No netting, cost reserve, later stops or shared equity.",
+  "risk_crosscheck": "I18 S1-S6 and R1 S8 use planned unstressed stop gap plus 19 USD per lot and fill-to-original-stop gap plus 17 USD per lot. S7 uses ENTRY_DEAL_SL before recentering.",
+  "reference_use": "500 USD times 2% fixed stress screen. Planned sum at tied reservations only. Gross initial gap at shared entry-second snapshots only. Neither demonstrates a real breach.",
+  "static_reference_usd": 10.0,
+  "comparison": "S8 M5 and M15 with N=1,2,3 separately over the matching I18 month. Replays are not independent. No aggregate performance.",
+  "missing": [
+    "shared account equity and margin",
+    "live risk at each decision",
+    "order of events within one second",
+    "unresolved orders, partial fills, pending releases and restart handling",
+    "S7 pre-trade millisecond and durable setup identity"
+  ],
+  "months": {
+    "JUNE": {
+      "i18": {
+        "report_ticks_per_replay": 23679824,
+        "routes": {
+          "S1": {
+            "marker": "ARMED",
+            "observations": 100,
+            "completed": 27
+          },
+          "S2": {
+            "marker": "ARMED",
+            "observations": 1,
+            "completed": 1
+          },
+          "S3": {
+            "marker": "ARMED",
+            "observations": 25,
+            "completed": 4
+          },
+          "S4": {
+            "marker": "ARMED",
+            "observations": 70,
+            "completed": 50
+          },
+          "S5": {
+            "marker": "ARMED",
+            "observations": 10,
+            "completed": 7
+          },
+          "S6": {
+            "marker": "ARMED",
+            "observations": 24,
+            "completed": 15
+          },
+          "S7": {
+            "marker": "ACCEPTED",
+            "observations": 38,
+            "completed": 38
+          }
+        },
+        "positions": 142,
+        "s7_review_InitialSL_vs_ENTRY_DEAL_SL": {
+          "tighter_sl_and_tp_changed": 17,
+          "loosening_prevented_tp_only": 16,
+          "already_effective": 5,
+          "max_original_minus_review_usd": 0.7500
+        },
+        "same_server_second_markers": {
+          "groups": 8,
+          "mixed_direction": 0,
+          "peak_routes_in_group": 2,
+          "by_route_set": {
+            "S1+S4": 8
+          }
+        },
+        "same_quote_msc_armed_s1_s6": {
+          "groups": 8,
+          "mixed_direction": 0,
+          "peak_routes_in_group": 2,
+          "by_route_set": {
+            "S1+S4": 8
+          },
+          "later_reserved_in_own_replay": {
+            "none": 0,
+            "some": 8,
+            "all": 0
+          }
+        },
+        "same_quote_msc_reserved_s1_s6": {
+          "groups": 0,
+          "mixed_direction": 0,
+          "peak_routes_in_group": 0,
+          "by_route_set": {},
+          "static_planned_sum_over_reference": 0,
+          "peak_static_planned_sum_usd": null,
+          "peak_static_planned_sum_usd_by_route_set": {}
+        },
+        "same_entry_second": {
+          "groups": 0,
+          "mixed_direction": 0,
+          "peak_routes_in_group": 0,
+          "by_route_set": {}
+        },
+        "occupancy": {
+          "cross_route_pairs": 11,
+          "opposite_pairs": 3,
+          "edge_only_cross_pairs": 0,
+          "within_route_pairs": 5,
+          "by_pair": {
+            "S5+S7": {
+              "overlap": 1,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S1+S4": {
+              "overlap": 2,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S4+S7": {
+              "overlap": 3,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S1+S5": {
+              "overlap": 1,
+              "opposite": 1,
+              "edge_only": 0
+            },
+            "S2+S7": {
+              "overlap": 1,
+              "opposite": 1,
+              "edge_only": 0
+            },
+            "S1+S6": {
+              "overlap": 2,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S3+S7": {
+              "overlap": 1,
+              "opposite": 1,
+              "edge_only": 0
+            }
+          },
+          "positions_opened_and_closed_same_second": 7,
+          "peak_positions": 3,
+          "peak_routes": 2,
+          "entry_seconds_shared": 10,
+          "shared_seconds_mixed_direction": 3,
+          "shared_seconds_with_both_S4_slots": 1,
+          "shared_peak_gross_lots": 0.03,
+          "shared_peak_original_stop_gap_usd": 15.77,
+          "shared_seconds_over_static_reference": 5
+        }
+      },
+      "s8_separate_overlays": {
+        "M5_N1": {
+          "s8_arms": 2,
+          "s8_closed": 0,
+          "arms_same_marker_sec": 1,
+          "arms_same_armed_msc_s1_s6": 1,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {
+            "S3/same/NO_RESERVATION/MIN_LOT_OVER_RISK": 1
+          },
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M5_N2": {
+          "s8_arms": 1,
+          "s8_closed": 0,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M5_N3": {
+          "s8_arms": 1,
+          "s8_closed": 0,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M15_N1": {
+          "s8_arms": 1,
+          "s8_closed": 0,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M15_N2": {
+          "s8_arms": 0,
+          "s8_closed": 0,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M15_N3": {
+          "s8_arms": 0,
+          "s8_closed": 0,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        }
+      }
+    },
+    "AUG": {
+      "i18": {
+        "report_ticks_per_replay": 20513403,
+        "routes": {
+          "S1": {
+            "marker": "ARMED",
+            "observations": 99,
+            "completed": 45
+          },
+          "S2": {
+            "marker": "ARMED",
+            "observations": 2,
+            "completed": 2
+          },
+          "S3": {
+            "marker": "ARMED",
+            "observations": 12,
+            "completed": 6
+          },
+          "S4": {
+            "marker": "ARMED",
+            "observations": 75,
+            "completed": 56
+          },
+          "S5": {
+            "marker": "ARMED",
+            "observations": 14,
+            "completed": 11
+          },
+          "S6": {
+            "marker": "ARMED",
+            "observations": 19,
+            "completed": 10
+          },
+          "S7": {
+            "marker": "ACCEPTED",
+            "observations": 38,
+            "completed": 38
+          }
+        },
+        "positions": 168,
+        "s7_review_InitialSL_vs_ENTRY_DEAL_SL": {
+          "tighter_sl_and_tp_changed": 19,
+          "loosening_prevented_tp_only": 16,
+          "already_effective": 3,
+          "max_original_minus_review_usd": 1.9700
+        },
+        "same_server_second_markers": {
+          "groups": 8,
+          "mixed_direction": 0,
+          "peak_routes_in_group": 2,
+          "by_route_set": {
+            "S1+S4": 2,
+            "S1+S3": 1,
+            "S4+S6": 1,
+            "S6+S7": 1,
+            "S3+S4": 2,
+            "S1+S6": 1
+          }
+        },
+        "same_quote_msc_armed_s1_s6": {
+          "groups": 7,
+          "mixed_direction": 0,
+          "peak_routes_in_group": 2,
+          "by_route_set": {
+            "S1+S4": 2,
+            "S1+S3": 1,
+            "S4+S6": 1,
+            "S3+S4": 2,
+            "S1+S6": 1
+          },
+          "later_reserved_in_own_replay": {
+            "none": 2,
+            "some": 2,
+            "all": 3
+          }
+        },
+        "same_quote_msc_reserved_s1_s6": {
+          "groups": 2,
+          "mixed_direction": 0,
+          "peak_routes_in_group": 2,
+          "by_route_set": {
+            "S1+S4": 1,
+            "S1+S6": 1
+          },
+          "static_planned_sum_over_reference": 1,
+          "peak_static_planned_sum_usd": 10.32,
+          "peak_static_planned_sum_usd_by_route_set": {
+            "S1+S4": 10.32,
+            "S1+S6": 6.14
+          }
+        },
+        "same_entry_second": {
+          "groups": 2,
+          "mixed_direction": 0,
+          "peak_routes_in_group": 2,
+          "by_route_set": {
+            "S1+S4": 1,
+            "S1+S6": 1
+          }
+        },
+        "occupancy": {
+          "cross_route_pairs": 20,
+          "opposite_pairs": 0,
+          "edge_only_cross_pairs": 0,
+          "within_route_pairs": 11,
+          "by_pair": {
+            "S4+S7": {
+              "overlap": 3,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S1+S4": {
+              "overlap": 6,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S1+S6": {
+              "overlap": 3,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S3+S6": {
+              "overlap": 1,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S1+S3": {
+              "overlap": 2,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S3+S4": {
+              "overlap": 1,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S4+S6": {
+              "overlap": 2,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S1+S2": {
+              "overlap": 1,
+              "opposite": 0,
+              "edge_only": 0
+            },
+            "S1+S7": {
+              "overlap": 1,
+              "opposite": 0,
+              "edge_only": 0
+            }
+          },
+          "positions_opened_and_closed_same_second": 2,
+          "peak_positions": 3,
+          "peak_routes": 3,
+          "entry_seconds_shared": 17,
+          "shared_seconds_mixed_direction": 0,
+          "shared_seconds_with_both_S4_slots": 1,
+          "shared_peak_gross_lots": 0.04,
+          "shared_peak_original_stop_gap_usd": 26.59,
+          "shared_seconds_over_static_reference": 12
+        }
+      },
+      "s8_separate_overlays": {
+        "M5_N1": {
+          "s8_arms": 4,
+          "s8_closed": 1,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M5_N2": {
+          "s8_arms": 3,
+          "s8_closed": 1,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M5_N3": {
+          "s8_arms": 2,
+          "s8_closed": 0,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M15_N1": {
+          "s8_arms": 4,
+          "s8_closed": 1,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M15_N2": {
+          "s8_arms": 3,
+          "s8_closed": 0,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        },
+        "M15_N3": {
+          "s8_arms": 3,
+          "s8_closed": 0,
+          "arms_same_marker_sec": 0,
+          "arms_same_armed_msc_s1_s6": 0,
+          "arms_inside_position": 0,
+          "inside_opposing_position": 0,
+          "simultaneous_by_route_direction_i18_outcome_s8_outcome": {},
+          "active_routes": [],
+          "arms_touching_entry_or_exit_sec": 0,
+          "reserved_same_msc_s1_s6": 0,
+          "entry_same_sec": 0,
+          "overlapping_pairs": 0,
+          "opposite_pairs": 0,
+          "edge_only_pairs": 0
+        }
+      }
+    }
+  },
+  "new_backtests": 0,
+  "combined_runtime_verified": false,
+  "admission_decisions_inferred": false,
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET"
+}
