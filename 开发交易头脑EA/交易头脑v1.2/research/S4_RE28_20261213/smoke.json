@@ -1,0 +1,11 @@
+{
+  "name": "RE28_S4_20260601_D250",
+  "from_date": "2026.06.01",
+  "to_date": "2026.06.02",
+  "model": 4,
+  "deposit": 500.0,
+  "currency": "USD",
+  "symbol": "GOLD",
+  "leverage": 1000,
+  "execution_delay_ms": 250
+}

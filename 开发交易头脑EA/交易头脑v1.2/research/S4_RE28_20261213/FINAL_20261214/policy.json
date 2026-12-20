@@ -1,0 +1,171 @@
+{
+  "candidate_id": "S4_RE28_FINAL_20261214",
+  "registered_local_date": "2026-12-14",
+  "interface_commit": "df21032f8cc8fee1d64e3873879b2557d8c5594f",
+  "contract_blob": "630b5d999b14650fa0467f00c7b0a1ff9345aae9",
+  "scope": "MT5 Tester only, S4 development regression and RE-28 component tests. Unimplemented interface areas are excluded from acceptance.",
+  "hypothesis": "A separate Claude final revision moves audit readiness after lock acquisition, resets readiness at init and adds end-of-run diagnostics. Verify clean startup and shutdown for all paths, unchanged account guard, order protection and exact S4 execution regression. No performance tuning.",
+  "account_mode": "ACCOUNT_MARGIN_MODE_RETAIL_HEDGING",
+  "required_account_flags": {
+    "hedge_allowed": true,
+    "fifo_close": false
+  },
+  "magic_map": {
+    "S1": 6101,
+    "S2": 6201,
+    "S3": 6301,
+    "S4": 6401,
+    "S5": 6501,
+    "S6": 6601,
+    "S7": 26082152
+  },
+  "magic_map_hash": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+  "known_other_instance_magics": [
+    26082102,
+    26082303
+  ],
+  "s7_identity_magics": [
+    26082152
+  ],
+  "max_active_slots": {
+    "S1": 1,
+    "S2": 1,
+    "S3": 1,
+    "S4": 2,
+    "S5": 1,
+    "S6": 1,
+    "S7": 1
+  },
+  "enabled": [
+    "S4"
+  ],
+  "strategy_daily_count_lock": {
+    "strategy_id": "S7",
+    "win_limit": 6,
+    "loss_limit": 6,
+    "day_boundary": "SERVER_00_00"
+  },
+  "initial_capital_account_ccy": 500,
+  "currency": "USD",
+  "leverage": 1000,
+  "symbol": "GOLD",
+  "period": "M5",
+  "data_range": {
+    "end_exclusive": true,
+    "SMOKE": [
+      "2026.06.01",
+      "2026.06.02"
+    ],
+    "JUNE": [
+      "2026.06.01",
+      "2026.07.01"
+    ],
+    "AUG": [
+      "2026.08.01",
+      "2026.09.01"
+    ]
+  },
+  "tick_model": 4,
+  "execution_delay": 250,
+  "execution_delay_unit": "ms",
+  "costs": {
+    "round_turn_usd_per_lot": 10,
+    "hold_usd_per_lot": 5,
+    "slippage_reserve_ticks": 2,
+    "calibrated": false,
+    "fee_accounting": "Net already includes booked fees. Pair loaded entry and exit volumes in USD per round-turn standard lot. No extra spread or slippage deduction."
+  },
+  "score_anchors": {
+    "status": "SCORE_TARGETS_UNSET",
+    "score": "N/A",
+    "weights": {
+      "net_profit_usd": 35,
+      "equity_drawdown": 25,
+      "pf": 20,
+      "completed_trades": 10,
+      "round_trip_cost": 10
+    }
+  },
+  "risk": {
+    "s4_pct": 2,
+    "portfolio_pct": 2,
+    "equity_pct": 3,
+    "margin_pct": 25,
+    "daily_stop_pct": 3,
+    "emergency_drawdown_pct": 10,
+    "break_even_r": 1.25,
+    "atr_trail": false,
+    "partial_exit": false
+  },
+  "max_entry_delay_seconds": 300,
+  "max_price_deviation_price": "0.25 * S4 signal ATR, adverse deviation in GOLD price units",
+  "order_deviation_mt5_points": 20,
+  "post_fill_risk_tolerance_pct": 0,
+  "post_fill_risk_action": "Reduce to lawful size or fully exit if minimum constraints bind",
+  "minimum_sl_step_price": 0.02,
+  "min_margin_level_after_entry_pct": 400,
+  "emergency_unprotected_position_policy": "Restore known lawful initial SL or request exit, owned position only",
+  "partial_fill_remainder_policy": "Do not resubmit. Keep risk reserved until reconciliation.",
+  "heartbeat_interval_seconds": 2,
+  "heartbeat_stale_alert_seconds": 10,
+  "approval_ttl_seconds": 0,
+  "inflight_timeout_seconds": 60,
+  "max_retry_count": 0,
+  "clock_tolerance_seconds": 60,
+  "scope_notes": "Inherited single EA evaluates immediately (no reusable approval). One tick is 0.01 for the control. Two ticks is the protective update trigger. Diagnostic timeout values are observer criteria only; never grant ownership, release exposure or retry on timeout. Other v1.1 features including leases, restart and S7 limits are outside this component test.",
+  "recovery": "Stop on incomplete owner identity or inconsistent history, retain evidence, reconcile existing positions before new entries. Reuse the native driver and verify restored configuration.",
+  "experiment_budget": {
+    "max_native_launch_attempts_including_failures": 12,
+    "primary": 11,
+    "contingency": 1,
+    "contingency_uses": "One technical recovery only. Do not reuse any previous batch result. No parameter selection."
+  },
+  "cases": [
+    "02_BASE first-day control",
+    "03_BAD duplicate value",
+    "04_VECTOR all 17 fixed vectors",
+    "05_HEDGE deny hedge after owned position",
+    "06_FIFO require FIFO after owned position",
+    "07_COLLISION known other instance S4 after owned position",
+    "10_MISSING missing S7",
+    "11_EXTRA extra S8",
+    "12_DUPKEY duplicate S1 same value",
+    "08_JUNE full S4 regression",
+    "09_AUG full S4 regression"
+  ],
+  "reference": {
+    "baseline_source": "798e194825479505d863b652c47bd120aeb08e5f193bb53fb9b7e7b6fa6ff626",
+    "JUNE_native_result": "e01c5ebc25bf78a5d851afddfa82866feaa90f9abbe470aa66fa8ff78d553a4c",
+    "AUG_native_result": "2eda996022e1f8b40a725fe031fe7acd6041c25074e73c0cc98aa47a35aedde8",
+    "vectors": "11f0a1a6f02c1badf493693404a542030a8a31149e62f2bcb8ac07a2ce1e272f"
+  },
+  "verification": [
+    "Confirm EX5 and source identities, same build, real-tick and cost configuration, complete audit.",
+    "Record actual account and policy. Policy mismatch invalidates performance. Injection results are diagnostic only.",
+    "For an active lock require warning plus no new reservations or orders. Existing exposure needs observed, confirmed protection and reconciliation; absence of a setup is not a rejection.",
+    "Compare signals, full paired orders and deals, booked cost per matched lot, native equity drawdown amount and maximum relative percentage separately. Keep all differences and unobserved cases.",
+    "Require one INIT_SUMMARY and one RUN_DIAG_SUMMARY, no unready audit or write failure, all journal and marker snapshots archived before the next local launch.",
+    "Pair deal times to exact historical setups. Compare native inputs, audit events, complete trades, costs and drawdown against the sealed CoreParity baselines."
+  ],
+  "source_commit_local": "b77686214b2c7f286e9560f65134001710d0474e",
+  "parent_source_local": "f0de9e369f5904c16c4269e3cb9ccde08396e7b5",
+  "parent_policy_sha256": "9f43c6efc0afee707dd6916fc2c197455f5a26c1994412f5f0424e5adb15ee71",
+  "frozen_source_files": {
+    "RE28_MagicGuard.mqh": "cbc642cf6ce542f9a3744b315236f11deff1ab32f07a29600d893d812bb7580c",
+    "RE28_TestInjection.mqh": "189e8a6c1b5e5698a780b7ce87c3ebfd083f0720f41a2f99e0d74ae7151578f2",
+    "RE28_Vectors.mqh": "dffce1cdae77096f1e5618acf9df4c314b5192d5991a8fe81b340d7d0428e0db",
+    "S4ClosedBar.mqh": "44c44a6d2e1f557f72d1b21d447034083cca7e752e30bbc8ee0372fab9a7f778",
+    "TB500_S4_RE28_Core.mqh": "e7354e3ff3ed729bb434cc9dd5c6b9b203aa2d4dedbb2e64e7b07d704a37c2e3",
+    "TB500_S4_RE28_Test.mq5": "630b72abb79bd1014032667e5992da62825d1e5b6fa9cd6ff7c2235a822b0047",
+    "TB500_S4_RE28.mq5": "d69acbebf1f9241d5e62d3d6aeb9e380627acbbb1a5b7a813fa6507fcb60fd55"
+  },
+  "frozen_test_inputs": {
+    "bad_magic.set": "5cc829d93a447b5eb0dc37f3c56ed2896138e0e68fc7c73a48e6c5582d748790",
+    "collision.set": "18f46eb428c296582a857bb46bf02db2444aaf790f4400620b2dddc2d6e5adb9",
+    "dupkey.set": "ef8de72395b01211779c14159b8c9edb5e78b71fd7608c4b3936022780d95a6a",
+    "extra.set": "e321c6d0d20339bc73ffee488ff4026814174997c6bbb28051708b35aa2c403b",
+    "fifo.set": "b7bf66856843e61df34a59d1be9974efe37e100267d652652d45631d0d49516a",
+    "hedge.set": "97245144e3179f0a6b34fc82805c510ff30ec1feff25d72bdf76cfd0a622e579",
+    "missing.set": "41a5a9df5c9419a9a253ada1cb76fd3902ecc2bc9b7461a5a985d1a7606338ca"
+  }
+}

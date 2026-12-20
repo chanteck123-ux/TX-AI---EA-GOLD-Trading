@@ -1,0 +1,144 @@
+{
+  "candidate_id": "S4_RE28_20261213",
+  "registered_local_date": "2026-12-13",
+  "interface_commit": "df21032f8cc8fee1d64e3873879b2557d8c5594f",
+  "contract_blob": "630b5d999b14650fa0467f00c7b0a1ff9345aae9",
+  "scope": "MT5 Tester only, S4 development regression and RE-28 component tests. Unimplemented interface areas are excluded from acceptance.",
+  "hypothesis": "The new eligibility checks must preserve baseline S4 signals and deals on an eligible account, reject new risk under conflicts or incompatible modes and still manage an already owned position.",
+  "account_mode": "ACCOUNT_MARGIN_MODE_RETAIL_HEDGING",
+  "required_account_flags": {
+    "hedge_allowed": true,
+    "fifo_close": false
+  },
+  "magic_map": {
+    "S1": 6101,
+    "S2": 6201,
+    "S3": 6301,
+    "S4": 6401,
+    "S5": 6501,
+    "S6": 6601,
+    "S7": 26082152
+  },
+  "magic_map_hash": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+  "known_other_instance_magics": [
+    26082102,
+    26082303
+  ],
+  "s7_identity_magics": [
+    26082152
+  ],
+  "max_active_slots": {
+    "S1": 1,
+    "S2": 1,
+    "S3": 1,
+    "S4": 2,
+    "S5": 1,
+    "S6": 1,
+    "S7": 1
+  },
+  "enabled": [
+    "S4"
+  ],
+  "strategy_daily_count_lock": {
+    "strategy_id": "S7",
+    "win_limit": 6,
+    "loss_limit": 6,
+    "day_boundary": "SERVER_00_00"
+  },
+  "initial_capital_account_ccy": 500,
+  "currency": "USD",
+  "leverage": 1000,
+  "symbol": "GOLD",
+  "period": "M5",
+  "data_range": {
+    "end_exclusive": true,
+    "SMOKE": [
+      "2026.06.01",
+      "2026.06.02"
+    ],
+    "JUNE": [
+      "2026.06.01",
+      "2026.07.01"
+    ],
+    "AUG": [
+      "2026.08.01",
+      "2026.09.01"
+    ]
+  },
+  "tick_model": 4,
+  "execution_delay": 250,
+  "execution_delay_unit": "ms",
+  "costs": {
+    "round_turn_usd_per_lot": 10,
+    "hold_usd_per_lot": 5,
+    "slippage_reserve_ticks": 2,
+    "calibrated": false,
+    "fee_accounting": "Net already includes booked fees. Pair loaded entry and exit volumes in USD per round-turn standard lot. No extra spread or slippage deduction."
+  },
+  "score_anchors": {
+    "status": "SCORE_TARGETS_UNSET",
+    "score": "N/A",
+    "weights": {
+      "net_profit_usd": 35,
+      "equity_drawdown": 25,
+      "pf": 20,
+      "completed_trades": 10,
+      "round_trip_cost": 10
+    }
+  },
+  "risk": {
+    "s4_pct": 2,
+    "portfolio_pct": 2,
+    "equity_pct": 3,
+    "margin_pct": 25,
+    "daily_stop_pct": 3,
+    "emergency_drawdown_pct": 10,
+    "break_even_r": 1.25,
+    "atr_trail": false,
+    "partial_exit": false
+  },
+  "max_entry_delay_seconds": 300,
+  "max_price_deviation_price": "0.25 * S4 signal ATR, adverse deviation in GOLD price units",
+  "order_deviation_mt5_points": 20,
+  "post_fill_risk_tolerance_pct": 0,
+  "post_fill_risk_action": "Reduce to lawful size or fully exit if minimum constraints bind",
+  "minimum_sl_step_price": 0.02,
+  "min_margin_level_after_entry_pct": 400,
+  "emergency_unprotected_position_policy": "Restore known lawful initial SL or request exit, owned position only",
+  "partial_fill_remainder_policy": "Do not resubmit. Keep risk reserved until reconciliation.",
+  "heartbeat_interval_seconds": 2,
+  "heartbeat_stale_alert_seconds": 10,
+  "approval_ttl_seconds": 0,
+  "inflight_timeout_seconds": 60,
+  "max_retry_count": 0,
+  "clock_tolerance_seconds": 60,
+  "scope_notes": "Inherited single EA evaluates immediately (no reusable approval). One tick is 0.01 for the control. Two ticks is the protective update trigger. Diagnostic timeout values are observer criteria only; never grant ownership, release exposure or retry on timeout. Other v1.1 features including leases, restart and S7 limits are outside this component test.",
+  "recovery": "Stop on incomplete owner identity or inconsistent history, retain evidence, reconcile existing positions before new entries. Reuse the native driver and verify restored configuration.",
+  "experiment_budget": {
+    "max_native_launch_attempts_including_failures": 12,
+    "primary": 7,
+    "contingency": 5,
+    "contingency_uses": "Additional invalid map coverage, replays of corrected builds or technical failures only. No performance tuning."
+  },
+  "cases": [
+    "Production first-day control",
+    "Production invalid magic map on startup",
+    "17 frozen vectors in Tester",
+    "Deny hedge after position opened",
+    "Require FIFO after position opened",
+    "Production June regression",
+    "Production August regression"
+  ],
+  "reference": {
+    "baseline_source": "798e194825479505d863b652c47bd120aeb08e5f193bb53fb9b7e7b6fa6ff626",
+    "JUNE_native_result": "e01c5ebc25bf78a5d851afddfa82866feaa90f9abbe470aa66fa8ff78d553a4c",
+    "AUG_native_result": "2eda996022e1f8b40a725fe031fe7acd6041c25074e73c0cc98aa47a35aedde8",
+    "vectors": "11f0a1a6f02c1badf493693404a542030a8a31149e62f2bcb8ac07a2ce1e272f"
+  },
+  "verification": [
+    "Confirm EX5 and source identities, same build, real-tick and cost configuration, complete audit.",
+    "Record actual account and policy. Policy mismatch invalidates performance. Injection results are diagnostic only.",
+    "For an active lock require warning plus no new reservations or orders. Existing exposure needs observed, confirmed protection and reconciliation; absence of a setup is not a rejection.",
+    "Compare signals, full paired orders and deals, booked cost per matched lot, native equity drawdown amount and maximum relative percentage separately. Keep all differences and unobserved cases."
+  ]
+}
