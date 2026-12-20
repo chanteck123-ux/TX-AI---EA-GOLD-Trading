@@ -1,0 +1,44 @@
+{
+  "id": "R41_BASE",
+  "scope": "S7_TESTER_ONLY",
+  "role": "I18_SPREAD20_UNCHANGED_CONTROL",
+  "candidate": {
+    "expert": "TB_S7_R41_BASE",
+    "source_sha256": "41f443dd4ee26c495354f3955d7931be92e3b09c1e70458fbbf1a446baef4f2f"
+  },
+  "budget": {
+    "compile": 1,
+    "native": 2,
+    "optimization": 0
+  },
+  "symbol": "GOLD",
+  "period": "M5",
+  "currency": "USD",
+  "leverage": 1000,
+  "model": 4,
+  "months": {
+    "JUNE": {
+      "from_date": "2026.06.01",
+      "to_date": "2026.07.01",
+      "deposit": 500,
+      "execution_delay_ms": 250
+    },
+    "AUG": {
+      "from_date": "2026.08.01",
+      "to_date": "2026.09.01",
+      "deposit": 500,
+      "execution_delay_ms": 250
+    }
+  },
+  "settings": "Default original I18 source, SPREAD20, 2% configured. SET overrides only audit filenames and label. No unattended retries.",
+  "hypothesis": "Re-establish unchanged S7 on native build 6410 before testing a setup-based history ledger. Compare complete entries/exits and fees, delays, stops and native metrics. Report any drift against build 6230 separately.",
+  "local_driver": "Run-S7Study.ps1",
+  "runner": "CCD95A9AFCCB9D509D1DE851B18CBCABA1628F058208DCAD15D682D468672293",
+  "driver_origin": "44be3dc9b79d1be7bdb23f257338d16a3ea0c6d9f0ffba8075fe258f690376f2",
+  "compiler": "197DC3A0BF13409832EFC229530C9D834E8259C75EA31ADBDF989901FB704B01",
+  "terminal": "FD9BBF7214ED3583C49AF6816F243FF68245C1754E054B7A3DFB7B82E544CD82",
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "oos": false,
+  "live": false
+}

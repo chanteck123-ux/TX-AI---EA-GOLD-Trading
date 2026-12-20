@@ -1,0 +1,89 @@
+{
+  "status": "RECONSTRUCTED_I18_S7_SINGLE_PAIR_ONLY",
+  "role": "USED_DEVELOPMENT",
+  "source_sha256": "41f443dd4ee26c495354f3955d7931be92e3b09c1e70458fbbf1a446baef4f2f",
+  "manifest_sha256": "a86b891e2a468f192cb9c1bf416e5e5a1c1c6646cb91c45e9861f8a53e8fa1dd",
+  "required_ledger_audit_lf_sha256": "417255ae5dbe26e19d4a539e83b7a3831af8fe5637a4e86bb154336e566dbe42",
+  "identity_format": "S7|GOLD|BUY_or_SELL|ZoneID|M5_bar_open_server_seconds",
+  "identity_origin": "RECONSTRUCTED_FROM_CLOSED_BAR_AND_ACCEPTED_SIGNAL",
+  "magic_source": "SIGNAL_AND_TRADE_REVIEW",
+  "order_or_deal_comment_used": false,
+  "server_deal_magic_verified": false,
+  "formal_setup_identity_persisted": false,
+  "independent_fee_field_verified": false,
+  "restart_tested": false,
+  "native_lock_tested": false,
+  "promotion": false,
+  "months": {
+    "JUNE": {
+      "source_sha256": {
+        "signals": "bb8f6aaa6dc03a071e9bfd6bdf747791543bf8f48683dcf3b309632be2cb1c1f",
+        "review": "115e16b09f7a8683bd704e0f4af227257012069aa5e792ae56e2b2bf58fb04de",
+        "report": "570f1abeec8f5de4ade412edd254159eca7be3be7df74fadacb594c479622407",
+        "journal_2": "221d6179d8918b781980034ddf67535fd05056ba27b26f5a8468b016156efdb2",
+        "journal_3": "b6c89c8d226ecf7821b17c5e095f87eaa6c9cb99cc882caab50e542cf5505371"
+      },
+      "distinct_signal_zones": 358,
+      "rejected_zones_without_preparation": 320,
+      "closed_m5_trigger_keys": 38,
+      "accepted_requests": 38,
+      "distinct_linked_positions": 38,
+      "linked_entry_deals": 38,
+      "linked_exit_deals": 38,
+      "observed_position_number_equal_entry_order": 38,
+      "callback_different_from_entry_second": 0,
+      "max_displayed_entry_second_gap": 0,
+      "overnight_positions": 0,
+      "partial_fills_observed": 0,
+      "signal_keys_sha256": "71ac9b032b1d1d8e4d5b318cba59b5b95295b192b4589ec16947ef7e280c8bcb",
+      "linked_chain_sha256": "85118b5c66f9af74f102671d12ca9274c1dffdf1b28ff86277735bfd8d55384e",
+      "entry_commission_usd": -1.52,
+      "exit_commission_usd": -1.52,
+      "complete_net_usd": -22.60,
+      "wins": 14,
+      "losses": 24,
+      "zero": 0,
+      "counterfactual_exit_leg_only": {
+        "sum_usd": -21.08,
+        "wrong_classes": 5,
+        "positive_to_net_loss": 5,
+        "positive_to_net_zero": 0
+      }
+    },
+    "AUG": {
+      "source_sha256": {
+        "signals": "e6ca14fca4988c60d69a901b2bb3217a60646fdae6be16ad3d1639171b92fa0a",
+        "review": "eb87d8d5643aa0b386d6ac9ce47ff5ab9d9ac1471342210348d688d209b522f9",
+        "report": "f4e27a594a58011db2ad7594447a57ee571414ecea2e33d6bd93d773ae6a9a81",
+        "journal_2": "558704f0fd2b1e25b189c0c3b78085a1a1dfe2d9ad8f12ef617b81ff67c32491",
+        "journal_3": "b8908615811077f09371ac8a826983fdbf74b6c809773888cc6ee8d8d9f66801"
+      },
+      "distinct_signal_zones": 334,
+      "rejected_zones_without_preparation": 296,
+      "closed_m5_trigger_keys": 38,
+      "accepted_requests": 38,
+      "distinct_linked_positions": 38,
+      "linked_entry_deals": 38,
+      "linked_exit_deals": 38,
+      "observed_position_number_equal_entry_order": 38,
+      "callback_different_from_entry_second": 1,
+      "max_displayed_entry_second_gap": 1,
+      "overnight_positions": 0,
+      "partial_fills_observed": 0,
+      "signal_keys_sha256": "5a0ad29cc1e909a62aee0e0c2bc222b33e9ff9dc833ab100aa0ca1058fbbf5ae",
+      "linked_chain_sha256": "179572d1d8d0f16749b8545a028b63ba711127395451c95239b9d5664a19d634",
+      "entry_commission_usd": -1.79,
+      "exit_commission_usd": -1.79,
+      "complete_net_usd": 68.49,
+      "wins": 24,
+      "losses": 13,
+      "zero": 1,
+      "counterfactual_exit_leg_only": {
+        "sum_usd": 70.28,
+        "wrong_classes": 1,
+        "positive_to_net_loss": 0,
+        "positive_to_net_zero": 1
+      }
+    }
+  }
+}
