@@ -2,7 +2,7 @@
 # Offline only. Explicitly pinned to four single-entry/single-exit S4 replays.
 [CmdletBinding()]
 param([string]$RunsRoot=(Join-Path $PSScriptRoot '../native/VFI_PAIR_01/PRODUCTION/TB500_S4_RE28/runs'),
-      [switch]$EntryRisk)
+      [switch]$EntryRisk,[switch]$FunctionsOnly)
 Set-StrictMode -Version Latest
 $ErrorActionPreference='Stop'
 $code='READ_ERROR'
@@ -23,14 +23,16 @@ function Read-Fields($record){
 }
 function To-Decimal([string]$val){ [decimal]::Parse($val,[cultureinfo]::InvariantCulture) }
 function Add-Event($bag,$key){if(!$bag.Contains($key)){$bag[$key]=0};$bag[$key]++}
-function Read-Evidence($id){
- $dir=Join-Path $RunsRoot $id
+function Read-Evidence($id,$StudyRun=$null){
+ $dir=if($StudyRun){$StudyRun.dir}else{Join-Path $RunsRoot $id}
+ $digest=if($StudyRun){$StudyRun.digest}else{$refs[$id]}
+ $binary=if($StudyRun){$StudyRun.binary}else{'d97baf6c44948da10d5ba57ca0d9cb9f9d46dba83ab1c5230b378c5e4df5c148'}
  $file=Join-Path $dir 'native_result.json'
- Confirm-Match ((Get-FileHash -LiteralPath $file).Hash -ieq $refs[$id]) 'NATIVE_DIGEST'
+ Confirm-Match ((Get-FileHash -LiteralPath $file).Hash -ieq $digest) 'NATIVE_DIGEST'
  $r=Get-Content -LiteralPath $file -Raw|ConvertFrom-Json -AsHashtable
  Confirm-Match ($r.status -ceq 'COMPLETE' -and $r.configs_restored -and $r.data_quality_verified -and
   $r.model -eq 4 -and $r.scenario.execution_delay_ms -eq 250 -and $r.scenario.deposit -eq 500 -and
-  $r.ex5_sha256 -ieq 'd97baf6c44948da10d5ba57ca0d9cb9f9d46dba83ab1c5230b378c5e4df5c148') 'BATCH_DRIFT'
+  $r.ex5_sha256 -ieq $binary) 'BATCH_DRIFT'
  $tab=@{}
  foreach($n in 'c7_combo','signals','complete_trades','decision_log','orders_audit','deals','deal_times','tester_statistics','execution_errors'){
   $name="audit/$($r.run_id)_$n.csv"
@@ -39,7 +41,7 @@ function Read-Evidence($id){
   $tab[$n]=@(Import-Csv -LiteralPath $path)
   Confirm-Match (@($tab[$n]|Where-Object run_id -CNE $r.run_id).Count -eq 0) 'AUDIT_ID'
  }
- $on=$id -like 'VF1_ON_*'
+ $on=$null -ne $StudyRun -or $id -like 'VF1_ON_*'
  $all=[ordered]@{}
  foreach($x in $tab.c7_combo|Where-Object event -CEQ C7_SETUP){
   $d=Read-Fields $x
@@ -171,6 +173,7 @@ function Compare-Period($m){
  Confirm-Match ($delta -eq ($off.result.net-$on.result.net)) 'ATTRIBUTION_TOTAL'
  return [ordered]@{matched_setups=$on.rows.Count;on=$on.result;off=$off.result;delta_net_usd=$delta;both_differences=$different;groups=$groups}
 }
+if($FunctionsOnly){return}
 try{
  if($EntryRisk){
   . "$PSScriptRoot/Measure-Entry.ps1"

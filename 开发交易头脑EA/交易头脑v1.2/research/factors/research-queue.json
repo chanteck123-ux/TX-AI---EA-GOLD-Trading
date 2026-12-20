@@ -1,5 +1,5 @@
 {
-  "schema": 3,
+  "schema": 4,
   "role": "USED_DEVELOPMENT_DIAGNOSTIC_ONLY",
   "evidence": {
     "paired/results.json": "166e1d0a70fb7459bf10cc7b90854bccbc943d8a77d0506d0152bf1616882da0",
@@ -7,7 +7,8 @@
     "../EIGHT_TESTER/evidence/execution-review.json": "a4e3230e1ae7acc698be1df2b49da7c9a95285eee2e017efe33fac6edc4469a6",
     "../EIGHT_TESTER/evidence/match-vfi.json": "299f83c3185cc016e88845bac4dde9905c7ea430706bda889a9e8c9198c7b4ed",
     "../EIGHT_TESTER/evidence/entry-risk.json": "c295f541027f99ec07fd173bc74e3ad9e7f0a281b9d6608e601b1f60f63aefad",
-    "../EIGHT_TESTER/evidence/R4-regression.json": "d20ae2395272c64ce583a9b50c22165eba402db3e0b0e70e49637b3390284c4f"
+    "../EIGHT_TESTER/evidence/R4-regression.json": "d20ae2395272c64ce583a9b50c22165eba402db3e0b0e70e49637b3390284c4f",
+    "../EIGHT_TESTER/evidence/reserve-results.json": "1a626bb454aa010618829d24be08f7568ab2f78cf65cc65ea71f7e605ee8020c"
   },
   "score": null,
   "score_status": "SCORE_TARGETS_UNSET",
@@ -70,11 +71,66 @@
         "net_on_overrun_trades_usd": -0.4
       }
     },
+    "reserve_comparison": {
+      "status": "RETAIN_R4_HOLD_R7",
+      "runs": 4,
+      "matched": 174,
+      "control_overruns": 5,
+      "candidate_overruns": 6,
+      "months": {
+        "JUNE": {
+          "common": 48,
+          "only_control": 2,
+          "only_candidate": 1,
+          "retimed": 7,
+          "resized": 0,
+          "delta": {
+            "net_usd": 26.37,
+            "equity_dd_usd": -2.24,
+            "equity_relative_pct": -0.21115885,
+            "native_pf": 0.19707712,
+            "trades": -1.0,
+            "matched_lots": -0.01,
+            "explicit_net_cost_usd": -0.08,
+            "explicit_net_cost_usd_per_lot": -0.00336701,
+            "overruns": 1
+          }
+        },
+        "AUG": {
+          "common": 56,
+          "only_control": 0,
+          "only_candidate": 0,
+          "retimed": 2,
+          "resized": 0,
+          "delta": {
+            "net_usd": -0.21,
+            "equity_dd_usd": 0.0,
+            "equity_relative_pct": 0.0015509,
+            "native_pf": -0.0009501,
+            "trades": 0.0,
+            "matched_lots": 0.0,
+            "explicit_net_cost_usd": 0.0,
+            "explicit_net_cost_usd_per_lot": 0.0,
+            "overruns": 0
+          }
+        }
+      },
+      "next": [
+        "TRACE_POSITION_CLOSURE_DURING_PROTECTION_REQUEST",
+        "RECONCILE_RESIDUAL_FILL_OVERRUNS_AT_FIXED_RISK",
+        "ATTRIBUTE_ENTRY_TIMING_AND_BUDGET_PATH_BEFORE_NEW_ARM",
+        "RETAIN_R4_NO_PARAMETER_ROLLOUT"
+      ],
+      "promotion": false
+    },
     "next": [
       "RETAIN_CONTROL_JUNE",
       "RETAIN_CONTROL_AUG",
-      "DESIGN_FIXED_RISK_RESERVE_CONTROL_BEFORE_TESTING",
-      "CHECK_EMERGENCY_RECOVERY_BEFORE_ANY_NEW_VARIANT"
+      "TRACE_POSITION_CLOSURE_DURING_PROTECTION_REQUEST",
+      "RECONCILE_RESIDUAL_FILL_OVERRUNS_AT_FIXED_RISK",
+      "ATTRIBUTE_ENTRY_TIMING_AND_BUDGET_PATH_BEFORE_NEW_ARM",
+      "RETAIN_R4_NO_PARAMETER_ROLLOUT",
+      "OFF_CONTROL_HALTED_TO_END_RESTART_UNVERIFIED"
     ]
   },
   "S8": {

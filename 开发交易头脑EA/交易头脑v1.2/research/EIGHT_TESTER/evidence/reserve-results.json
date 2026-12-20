@@ -1,0 +1,920 @@
+{
+  "id": "S4_ENTRY_RESERVE_01",
+  "scope": "TESTER_ONLY_USED_DEVELOPMENT",
+  "policy": "304134634aab739ec5d581f665dae74e9f920ae0db7d1ac9baaff8914bff59b0",
+  "status": "RECONCILED",
+  "baseline": "R4",
+  "months": {
+    "JUNE": {
+      "control": {
+        "id": "T8_R6_S4_JUNE",
+        "entry_ticks": 2,
+        "equal_to_r4_counts": {
+          "c7_combo": 81,
+          "orders_audit": 150,
+          "deals": 100,
+          "deal_times": 100,
+          "complete_trades": 50,
+          "execution_errors": 8,
+          "decision_log": 482
+        },
+        "entry": {
+          "trades": 50,
+          "buys": 16,
+          "sells": 34,
+          "adverse_ticks": {
+            "p10": -40,
+            "p50": 0,
+            "p90": 22,
+            "p95": 39,
+            "p100": 67
+          },
+          "affordable_adverse_ticks": {
+            "p10": 5,
+            "p50": 71,
+            "p90": 454,
+            "p95": 621,
+            "p100": 727
+          },
+          "no_extra_whole_tick": 3,
+          "above_reserve": 21,
+          "above_but_covered": 16,
+          "overruns": 5,
+          "overruns_at_min_lot": 5,
+          "estimated_excess_sum_usd": 0.83460000000000000000,
+          "net_on_overrun_trades_usd": -1.2700000000,
+          "bins": {
+            "favourable": {
+              "fills": 21,
+              "overruns": 0
+            },
+            "flat": {
+              "fills": 5,
+              "overruns": 0
+            },
+            "one_to_two": {
+              "fills": 3,
+              "overruns": 0
+            },
+            "three_to_ten": {
+              "fills": 7,
+              "overruns": 1
+            },
+            "over_ten": {
+              "fills": 14,
+              "overruns": 4
+            }
+          }
+        },
+        "protection": {
+          "consistent": true,
+          "daily_locks": 3,
+          "daily_resets": 3,
+          "resets_with_later_entry": 3,
+          "day_locked_at_end": false,
+          "emergency_locks": 0,
+          "emergency_censored_at_end": false,
+          "emergency_closes": 0,
+          "emergency_trigger_server": null,
+          "new_risk_events_during_locks": 0,
+          "overrun_closes": 5,
+          "protection_requests": 24,
+          "protection_confirmed": 24,
+          "closed_without_modification_confirmation": 0,
+          "matched_closes": 50
+        },
+        "net_usd": 66.14,
+        "equity_dd_usd": 41.47,
+        "equity_relative_pct": 7.4082675337,
+        "native_pf": 1.3239298658,
+        "matched_net_pf": 1.32555621,
+        "trades": 50,
+        "matched_lots": 0.55,
+        "win_pct": 48.0,
+        "max_loss_streak": 5,
+        "net_payoff_ratio": 1.43601923,
+        "net_expectancy": 1.3228,
+        "explicit_net_cost_usd": 4.3,
+        "explicit_net_cost_usd_per_lot": 7.81818182,
+        "native_sharpe_html": 15.02,
+        "native_recovery": 1.5948878707,
+        "equity_recovery": 1.59488787,
+        "quality": {
+          "model": 4,
+          "build": 6410,
+          "reported_ticks": 23679824,
+          "verified": true,
+          "report_and_journal_counts_match": true,
+          "journal_real_tick_mode": true,
+          "no_reported_tick_fallback": true,
+          "coverage_independently_verified": false,
+          "unverified_checks": []
+        },
+        "evidence": {
+          "receipt": "VERIFIED_RECEIPT_MATCH",
+          "configs_restored": true,
+          "verified_artifact_count": 31,
+          "manifest_sha256": "a1c0f8ac8a9231766a883681ba6b6d54d8bcce78fcbf402ca3e04d14e5109f47",
+          "report_sha256": "c150d2cbf723632400157d48ad5f9e6fb3e47da1e207799d09120063af449aaf",
+          "source_sha256": "29aa22c65c14db6eb2d946488f0e677b64f2357546961e605c46120eeae443c0",
+          "ex5_sha256": "90b02939ea48183dc6a3145f04d5925e4976bfac7d6391a7e6ff07c392640503",
+          "compile_log_sha256": "77a381150ca8c88a27de747bda0ff27afccb51e60c45f607fd893645c9b06e75",
+          "set_sha256": "1207c3718d20663b38f840d6d453dca76394c690fed9b44da79674da0e71a9ab",
+          "ini_sha256": "1842c11027ecd496a97ccaeabc5b7bfdab8172bfee9d48b7851471189d4fdb1b"
+        }
+      },
+      "candidate": {
+        "id": "T8_R7_S4_JUNE",
+        "entry_ticks": 4,
+        "equal_to_r4_counts": {
+          "c7_combo": 81
+        },
+        "entry": {
+          "trades": 49,
+          "buys": 15,
+          "sells": 34,
+          "adverse_ticks": {
+            "p10": -37,
+            "p50": 0,
+            "p90": 25,
+            "p95": 39,
+            "p100": 67
+          },
+          "affordable_adverse_ticks": {
+            "p10": 5,
+            "p50": 101,
+            "p90": 495,
+            "p95": 616,
+            "p100": 726
+          },
+          "no_extra_whole_tick": 1,
+          "above_reserve": 21,
+          "above_but_covered": 15,
+          "overruns": 6,
+          "overruns_at_min_lot": 6,
+          "estimated_excess_sum_usd": 0.61760000000000000000,
+          "net_on_overrun_trades_usd": -1.7300000000,
+          "bins": {
+            "favourable": {
+              "fills": 22,
+              "overruns": 0
+            },
+            "flat": {
+              "fills": 4,
+              "overruns": 0
+            },
+            "one_to_two": {
+              "fills": 2,
+              "overruns": 0
+            },
+            "three_to_ten": {
+              "fills": 5,
+              "overruns": 0
+            },
+            "over_ten": {
+              "fills": 16,
+              "overruns": 6
+            }
+          }
+        },
+        "protection": {
+          "consistent": true,
+          "daily_locks": 2,
+          "daily_resets": 2,
+          "resets_with_later_entry": 2,
+          "day_locked_at_end": false,
+          "emergency_locks": 0,
+          "emergency_censored_at_end": false,
+          "emergency_closes": 0,
+          "emergency_trigger_server": null,
+          "new_risk_events_during_locks": 0,
+          "overrun_closes": 6,
+          "protection_requests": 24,
+          "protection_confirmed": 24,
+          "closed_without_modification_confirmation": 0,
+          "matched_closes": 49
+        },
+        "net_usd": 92.51,
+        "equity_dd_usd": 39.23,
+        "equity_relative_pct": 7.1971086813,
+        "native_pf": 1.5210069836,
+        "matched_net_pf": 1.52389852,
+        "trades": 49,
+        "matched_lots": 0.54,
+        "win_pct": 46.93877551,
+        "max_loss_streak": 5,
+        "net_payoff_ratio": 1.72266789,
+        "net_expectancy": 1.88795918,
+        "explicit_net_cost_usd": 4.22,
+        "explicit_net_cost_usd_per_lot": 7.81481481,
+        "native_sharpe_html": 23.3,
+        "native_recovery": 2.3581442773,
+        "equity_recovery": 2.35814428,
+        "quality": {
+          "model": 4,
+          "build": 6410,
+          "reported_ticks": 23679824,
+          "verified": true,
+          "report_and_journal_counts_match": true,
+          "journal_real_tick_mode": true,
+          "no_reported_tick_fallback": true,
+          "coverage_independently_verified": false,
+          "unverified_checks": []
+        },
+        "evidence": {
+          "receipt": "VERIFIED_RECEIPT_MATCH",
+          "configs_restored": true,
+          "verified_artifact_count": 31,
+          "manifest_sha256": "6d5ad7facc302886d533f9c5e8eb9bab646fbe77f132d9a188da1e07ba11d678",
+          "report_sha256": "f85526821ccbec2e874a1936acddc2d8b4c87a73572b879fcf0dbef80c4388df",
+          "source_sha256": "43ac85038a5768cfd56cfaa0ff364bb6c91e4a7b6e093e6e5af68738ee1fe1bb",
+          "ex5_sha256": "276b6cbbbbc534674e5fe788d6de0ae60736d407fccad83baab8b6be0e3c47f1",
+          "compile_log_sha256": "4a1f48a8f5bd0f881b04da323865c4f5f9f0c7fc6bf24a7343d474d0aa388f40",
+          "set_sha256": "015e8886c17db942bdd18de37371cb762a25699d69b955c9a65b84670948c03f",
+          "ini_sha256": "fed80290b99d62357909f299a1cec8d7155128ab493198a8e331b7b4c09e7184"
+        }
+      },
+      "pair": {
+        "matched": 81,
+        "common_trades": 48,
+        "changed_time": 7,
+        "changed_lots": 0,
+        "changed_fill_price": 7,
+        "groups": {
+          "VFI_BLOCK": {
+            "opportunities": 11,
+            "net_change_usd": 0.0,
+            "net2": 0.0,
+            "net4": 0.0,
+            "reject2": {
+              "VFI_BLOCK": 11
+            },
+            "reject4": {
+              "VFI_BLOCK": 11
+            }
+          },
+          "BOTH": {
+            "opportunities": 48,
+            "net_change_usd": 11.7400000000,
+            "net2": 88.0200000000,
+            "net4": 99.7600000000,
+            "reject2": {},
+            "reject4": {}
+          },
+          "NEITHER": {
+            "opportunities": 19,
+            "net_change_usd": 0.0,
+            "net2": 0.0,
+            "net4": 0.0,
+            "reject2": {
+              "MIN_LOT_OVER_RISK": 10,
+              "ENTRY_PRICE_DEVIATION": 3,
+              "STRUCTURE_SL_CROSSED": 1,
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 5
+            },
+            "reject4": {
+              "MIN_LOT_OVER_RISK": 10,
+              "ENTRY_PRICE_DEVIATION": 3,
+              "STRUCTURE_SL_CROSSED": 1,
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 5
+            }
+          },
+          "ONLY_2": {
+            "opportunities": 2,
+            "net_change_usd": 21.8800000000,
+            "net2": -21.8800000000,
+            "net4": 0.0,
+            "reject2": {},
+            "reject4": {
+              "MIN_LOT_OVER_RISK": 1,
+              "STRATEGY_COOLDOWN": 1
+            }
+          },
+          "ONLY_4": {
+            "opportunities": 1,
+            "net_change_usd": -7.2500000000,
+            "net2": 0.0,
+            "net4": -7.2500000000,
+            "reject2": {
+              "ENTRY_PRICE_DEVIATION": 1
+            },
+            "reject4": {}
+          }
+        },
+        "common_overrun_status": {
+          "both": 3,
+          "only_2": 2,
+          "only_4": 3,
+          "neither": 40,
+          "retimed_new_overrun": 2,
+          "retimed_removed_overrun": 2
+        },
+        "four_minus_two": {
+          "net_usd": 26.37,
+          "equity_dd_usd": -2.24,
+          "equity_relative_pct": -0.21115885,
+          "native_pf": 0.19707712,
+          "trades": -1.0,
+          "matched_lots": -0.01,
+          "explicit_net_cost_usd": -0.08,
+          "explicit_net_cost_usd_per_lot": -0.00336701,
+          "overruns": 1
+        },
+        "changed_or_one_sided": [
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 1052,
+              "adverse_ticks": 8,
+              "remaining_usd": 0.0056000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 1,
+              "net_usd": -0.2400000000
+            },
+            "arm4": {
+              "stop_ticks": 1034,
+              "adverse_ticks": 15,
+              "remaining_usd": 0.1656000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -10.6400000000
+            },
+            "entry_shift_ms": 5232,
+            "delta_net_usd": -10.4000000000
+          },
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 1061,
+              "adverse_ticks": -4,
+              "remaining_usd": 0.0536000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -10.7700000000
+            },
+            "arm4": {
+              "stop_ticks": 1043,
+              "adverse_ticks": -11,
+              "remaining_usd": 0.0056000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -10.5200000000
+            },
+            "entry_shift_ms": 2513,
+            "delta_net_usd": 0.2500000000
+          },
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 1058,
+              "adverse_ticks": 2,
+              "remaining_usd": 0.1548000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -10.8700000000
+            },
+            "arm4": {
+              "stop_ticks": 1034,
+              "adverse_ticks": -17,
+              "remaining_usd": 0.1718000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -10.4400000000
+            },
+            "entry_shift_ms": 902,
+            "delta_net_usd": 0.4300000000
+          },
+          {
+            "group": "ONLY_2",
+            "arm2": {
+              "stop_ticks": 1074,
+              "adverse_ticks": 3,
+              "remaining_usd": 0.0572000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -10.9600000000
+            },
+            "arm4": {
+              "last_logged_reason": "MIN_LOT_OVER_RISK"
+            },
+            "delta_net_usd": 10.9600000000
+          },
+          {
+            "group": "ONLY_4",
+            "arm2": {
+              "last_logged_reason": "ENTRY_PRICE_DEVIATION"
+            },
+            "arm4": {
+              "stop_ticks": 728,
+              "adverse_ticks": -12,
+              "remaining_usd": 3.3028000000,
+              "lots": 0.0100000000,
+              "prior_reason": null,
+              "overrun": 0,
+              "net_usd": -7.2500000000
+            },
+            "delta_net_usd": -7.2500000000
+          },
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 1059,
+              "adverse_ticks": 17,
+              "remaining_usd": 0.1576000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": 16.3000000000
+            },
+            "arm4": {
+              "stop_ticks": 1059,
+              "adverse_ticks": 17,
+              "remaining_usd": 0.0174000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 1,
+              "net_usd": -0.1800000000
+            },
+            "entry_shift_ms": 0,
+            "delta_net_usd": -16.4800000000
+          },
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 1095,
+              "adverse_ticks": -41,
+              "remaining_usd": 0.1236000000,
+              "lots": 0.0100000000,
+              "prior_reason": null,
+              "overrun": 0,
+              "net_usd": -10.7700000000
+            },
+            "arm4": {
+              "stop_ticks": 1054,
+              "adverse_ticks": 15,
+              "remaining_usd": 0.0638000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 1,
+              "net_usd": -0.2900000000
+            },
+            "entry_shift_ms": 201,
+            "delta_net_usd": 10.4800000000
+          },
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 1074,
+              "adverse_ticks": -24,
+              "remaining_usd": 0.1182000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -10.6900000000
+            },
+            "arm4": {
+              "stop_ticks": 1050,
+              "adverse_ticks": -33,
+              "remaining_usd": 0.0980000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -10.3600000000
+            },
+            "entry_shift_ms": 209,
+            "delta_net_usd": 0.3300000000
+          },
+          {
+            "group": "ONLY_2",
+            "arm2": {
+              "stop_ticks": 1064,
+              "adverse_ticks": 0,
+              "remaining_usd": 0.0044000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -10.9200000000
+            },
+            "arm4": {
+              "last_logged_reason": "STRATEGY_COOLDOWN"
+            },
+            "delta_net_usd": 10.9200000000
+          },
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 1096,
+              "adverse_ticks": 17,
+              "remaining_usd": 0.0188000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 1,
+              "net_usd": 0.0600000000
+            },
+            "arm4": {
+              "stop_ticks": 1064,
+              "adverse_ticks": -23,
+              "remaining_usd": 0.3036000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": 16.1500000000
+            },
+            "entry_shift_ms": 2212,
+            "delta_net_usd": 16.0900000000
+          },
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 1111,
+              "adverse_ticks": -4,
+              "remaining_usd": 0.2470000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": -11.2100000000
+            },
+            "arm4": {
+              "stop_ticks": 1156,
+              "adverse_ticks": 24,
+              "remaining_usd": 0.0836000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 1,
+              "net_usd": -0.1700000000
+            },
+            "entry_shift_ms": -1911,
+            "delta_net_usd": 11.0400000000
+          }
+        ]
+      }
+    },
+    "AUG": {
+      "control": {
+        "id": "T8_R6_S4_AUG",
+        "entry_ticks": 2,
+        "equal_to_r4_counts": {
+          "c7_combo": 93,
+          "orders_audit": 168,
+          "deals": 112,
+          "deal_times": 112,
+          "complete_trades": 56,
+          "execution_errors": 2,
+          "decision_log": 464
+        },
+        "entry": {
+          "trades": 56,
+          "buys": 32,
+          "sells": 24,
+          "adverse_ticks": {
+            "p10": -33,
+            "p50": -1,
+            "p90": 12,
+            "p95": 16,
+            "p100": 36
+          },
+          "affordable_adverse_ticks": {
+            "p10": 8,
+            "p50": 151,
+            "p90": 628,
+            "p95": 792,
+            "p100": 1005
+          },
+          "no_extra_whole_tick": 0,
+          "above_reserve": 16,
+          "above_but_covered": 16,
+          "overruns": 0,
+          "overruns_at_min_lot": 0,
+          "estimated_excess_sum_usd": 0.0,
+          "net_on_overrun_trades_usd": 0.0,
+          "bins": {
+            "favourable": {
+              "fills": 28,
+              "overruns": 0
+            },
+            "flat": {
+              "fills": 5,
+              "overruns": 0
+            },
+            "one_to_two": {
+              "fills": 7,
+              "overruns": 0
+            },
+            "three_to_ten": {
+              "fills": 10,
+              "overruns": 0
+            },
+            "over_ten": {
+              "fills": 6,
+              "overruns": 0
+            }
+          }
+        },
+        "protection": {
+          "consistent": true,
+          "daily_locks": 2,
+          "daily_resets": 2,
+          "resets_with_later_entry": 2,
+          "day_locked_at_end": false,
+          "emergency_locks": 0,
+          "emergency_censored_at_end": false,
+          "emergency_closes": 0,
+          "emergency_trigger_server": null,
+          "new_risk_events_during_locks": 0,
+          "overrun_closes": 0,
+          "protection_requests": 29,
+          "protection_confirmed": 28,
+          "closed_without_modification_confirmation": 1,
+          "matched_closes": 56
+        },
+        "net_usd": 102.03,
+        "equity_dd_usd": 33.22,
+        "equity_relative_pct": 5.5903205117,
+        "native_pf": 1.4616115459,
+        "matched_net_pf": 1.4643426,
+        "trades": 56,
+        "matched_lots": 0.67,
+        "win_pct": 50.0,
+        "max_loss_streak": 3,
+        "net_payoff_ratio": 1.4643426,
+        "net_expectancy": 1.82196429,
+        "explicit_net_cost_usd": 5.14,
+        "explicit_net_cost_usd_per_lot": 7.67164179,
+        "native_sharpe_html": 18.13,
+        "native_recovery": 3.0713425647,
+        "equity_recovery": 3.07134256,
+        "quality": {
+          "model": 4,
+          "build": 6410,
+          "reported_ticks": 20513403,
+          "verified": true,
+          "report_and_journal_counts_match": true,
+          "journal_real_tick_mode": true,
+          "no_reported_tick_fallback": true,
+          "coverage_independently_verified": false,
+          "unverified_checks": []
+        },
+        "evidence": {
+          "receipt": "VERIFIED_RECEIPT_MATCH",
+          "configs_restored": true,
+          "verified_artifact_count": 31,
+          "manifest_sha256": "b1e0e5cbe411f075c5468ab69493dbaaf223afe7d4f7129eb44f9f525580d235",
+          "report_sha256": "36fcfad5b648cf9b2a618e1ce579e51d88fe955824939ea7c2b5b560a191cb85",
+          "source_sha256": "29aa22c65c14db6eb2d946488f0e677b64f2357546961e605c46120eeae443c0",
+          "ex5_sha256": "90b02939ea48183dc6a3145f04d5925e4976bfac7d6391a7e6ff07c392640503",
+          "compile_log_sha256": "77a381150ca8c88a27de747bda0ff27afccb51e60c45f607fd893645c9b06e75",
+          "set_sha256": "397805acbcc9ce7f731216b04072bfb2e8a93b8efb82f28a6d7f1aa7b96edf42",
+          "ini_sha256": "d1e764150dbfeeaa85de0d65dfbe22b8baa7d83ebb80d68fb79ee91e2768c476"
+        }
+      },
+      "candidate": {
+        "id": "T8_R7_S4_AUG",
+        "entry_ticks": 4,
+        "equal_to_r4_counts": {
+          "c7_combo": 93
+        },
+        "entry": {
+          "trades": 56,
+          "buys": 32,
+          "sells": 24,
+          "adverse_ticks": {
+            "p10": -33,
+            "p50": -1,
+            "p90": 12,
+            "p95": 16,
+            "p100": 36
+          },
+          "affordable_adverse_ticks": {
+            "p10": 10,
+            "p50": 150,
+            "p90": 628,
+            "p95": 799,
+            "p100": 1005
+          },
+          "no_extra_whole_tick": 1,
+          "above_reserve": 15,
+          "above_but_covered": 15,
+          "overruns": 0,
+          "overruns_at_min_lot": 0,
+          "estimated_excess_sum_usd": 0.0,
+          "net_on_overrun_trades_usd": 0.0,
+          "bins": {
+            "favourable": {
+              "fills": 28,
+              "overruns": 0
+            },
+            "flat": {
+              "fills": 5,
+              "overruns": 0
+            },
+            "one_to_two": {
+              "fills": 7,
+              "overruns": 0
+            },
+            "three_to_ten": {
+              "fills": 10,
+              "overruns": 0
+            },
+            "over_ten": {
+              "fills": 6,
+              "overruns": 0
+            }
+          }
+        },
+        "protection": {
+          "consistent": true,
+          "daily_locks": 2,
+          "daily_resets": 2,
+          "resets_with_later_entry": 2,
+          "day_locked_at_end": false,
+          "emergency_locks": 0,
+          "emergency_censored_at_end": false,
+          "emergency_closes": 0,
+          "emergency_trigger_server": null,
+          "new_risk_events_during_locks": 0,
+          "overrun_closes": 0,
+          "protection_requests": 29,
+          "protection_confirmed": 28,
+          "closed_without_modification_confirmation": 1,
+          "matched_closes": 56
+        },
+        "net_usd": 101.82,
+        "equity_dd_usd": 33.22,
+        "equity_relative_pct": 5.591871413,
+        "native_pf": 1.4606614487,
+        "matched_net_pf": 1.46338688,
+        "trades": 56,
+        "matched_lots": 0.67,
+        "win_pct": 50.0,
+        "max_loss_streak": 3,
+        "net_payoff_ratio": 1.46338688,
+        "net_expectancy": 1.81821429,
+        "explicit_net_cost_usd": 5.14,
+        "explicit_net_cost_usd_per_lot": 7.67164179,
+        "native_sharpe_html": 18.11,
+        "native_recovery": 3.0650210716,
+        "equity_recovery": 3.06502107,
+        "quality": {
+          "model": 4,
+          "build": 6410,
+          "reported_ticks": 20513403,
+          "verified": true,
+          "report_and_journal_counts_match": true,
+          "journal_real_tick_mode": true,
+          "no_reported_tick_fallback": true,
+          "coverage_independently_verified": false,
+          "unverified_checks": []
+        },
+        "evidence": {
+          "receipt": "VERIFIED_RECEIPT_MATCH",
+          "configs_restored": true,
+          "verified_artifact_count": 31,
+          "manifest_sha256": "ff08a61da3488cdfa4e1a4c52839ae99293d97addfee44fcff1f1d50da905c25",
+          "report_sha256": "a2744b36c34e7056f20e148e4ddb062ef55b851b1faf0bdf43dd234c788cbd04",
+          "source_sha256": "43ac85038a5768cfd56cfaa0ff364bb6c91e4a7b6e093e6e5af68738ee1fe1bb",
+          "ex5_sha256": "276b6cbbbbc534674e5fe788d6de0ae60736d407fccad83baab8b6be0e3c47f1",
+          "compile_log_sha256": "4a1f48a8f5bd0f881b04da323865c4f5f9f0c7fc6bf24a7343d474d0aa388f40",
+          "set_sha256": "64f32bce036f7d3ab22b67730f892660d2acf9be8437feee73d8d5b65bd432c5",
+          "ini_sha256": "44536ea6bdbfab61a7797c2f4b14312764640a6302345eb1fdc0cca9819c8ade"
+        }
+      },
+      "pair": {
+        "matched": 93,
+        "common_trades": 56,
+        "changed_time": 2,
+        "changed_lots": 0,
+        "changed_fill_price": 2,
+        "groups": {
+          "BOTH": {
+            "opportunities": 56,
+            "net_change_usd": -0.2100000000,
+            "net2": 102.0300000000,
+            "net4": 101.8200000000,
+            "reject2": {},
+            "reject4": {}
+          },
+          "VFI_BLOCK": {
+            "opportunities": 18,
+            "net_change_usd": 0.0,
+            "net2": 0.0,
+            "net4": 0.0,
+            "reject2": {
+              "VFI_BLOCK": 18
+            },
+            "reject4": {
+              "VFI_BLOCK": 18
+            }
+          },
+          "NEITHER": {
+            "opportunities": 19,
+            "net_change_usd": 0.0,
+            "net2": 0.0,
+            "net4": 0.0,
+            "reject2": {
+              "ENTRY_PRICE_DEVIATION": 12,
+              "MIN_LOT_OVER_RISK": 2,
+              "DAILY_EQUITY_STOP": 1,
+              "STRUCTURE_SL_CROSSED": 1,
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 3
+            },
+            "reject4": {
+              "ENTRY_PRICE_DEVIATION": 12,
+              "MIN_LOT_OVER_RISK": 2,
+              "DAILY_EQUITY_STOP": 1,
+              "STRUCTURE_SL_CROSSED": 1,
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 3
+            }
+          }
+        },
+        "common_overrun_status": {
+          "both": 0,
+          "only_2": 0,
+          "only_4": 0,
+          "neither": 56,
+          "retimed_new_overrun": 0,
+          "retimed_removed_overrun": 0
+        },
+        "four_minus_two": {
+          "net_usd": -0.21,
+          "equity_dd_usd": 0.00,
+          "equity_relative_pct": 0.00155090,
+          "native_pf": -0.00095010,
+          "trades": 0.0,
+          "matched_lots": 0.00,
+          "explicit_net_cost_usd": 0.00,
+          "explicit_net_cost_usd_per_lot": 0.00000000,
+          "overruns": 0
+        },
+        "changed_or_one_sided": [
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 215,
+              "adverse_ticks": 0,
+              "remaining_usd": 7.9030000000,
+              "lots": 0.0100000000,
+              "prior_reason": "ORDER_BLOCKED_BY_PORTFOLIO_RISK",
+              "overrun": 0,
+              "net_usd": 3.2200000000
+            },
+            "arm4": {
+              "stop_ticks": 208,
+              "adverse_ticks": 1,
+              "remaining_usd": 7.9530000000,
+              "lots": 0.0100000000,
+              "prior_reason": "ORDER_BLOCKED_BY_PORTFOLIO_RISK",
+              "overrun": 0,
+              "net_usd": 3.0600000000
+            },
+            "entry_shift_ms": 535,
+            "delta_net_usd": -0.1600000000
+          },
+          {
+            "group": "BOTH",
+            "arm2": {
+              "stop_ticks": 1127,
+              "adverse_ticks": 2,
+              "remaining_usd": 0.0142000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": 16.8700000000
+            },
+            "arm4": {
+              "stop_ticks": 1120,
+              "adverse_ticks": 0,
+              "remaining_usd": 0.0610000000,
+              "lots": 0.0100000000,
+              "prior_reason": "MIN_LOT_OVER_RISK",
+              "overrun": 0,
+              "net_usd": 16.8200000000
+            },
+            "entry_shift_ms": 402,
+            "delta_net_usd": -0.0500000000
+          }
+        ]
+      }
+    }
+  },
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "approved": false,
+  "new_oos": false,
+  "live": false,
+  "flags": [
+    "JUNE_MORE_OVERRUNS",
+    "AUG_LOWER_NET",
+    "AUG_WORSE_EQUITY_DD",
+    "AUG_LOWER_PF",
+    "AUG_REVIEW_UNCONFIRMED_PROTECTION",
+    "NO_OVERALL_OVERRUN_REDUCTION"
+  ],
+  "decision": "RETAIN_R4_HOLD_R7"
+}

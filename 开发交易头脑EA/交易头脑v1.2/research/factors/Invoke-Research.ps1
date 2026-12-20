@@ -6,6 +6,7 @@ param(
     [Parameter(Mandatory)][string]$ReferenceRoot,
     [Parameter(Mandatory)][string]$ArchiveRoot,
     [Parameter(Mandatory)][string]$OutDir,
+    [string]$I18Package,
     [ValidateRange(1,6)][int]$Workers=3,
     [ValidateRange(1,1440)][int]$Passes=1,
     [ValidateRange(1,3600)][int]$IntervalSeconds=60
@@ -46,9 +47,15 @@ for($i=1;$i -le $Passes;$i++){
     Compare-Proof 'entry-risk' (Read-Analysis 'Match-Vfi' @('-RunsRoot',$vf,'-EntryRisk'))
     Compare-Proof 'execution-review' (Read-Analysis 'Audit-Executions' @('-RunsRoot',$h8))
     Compare-Proof 'R4-regression' (Read-Analysis 'Check-Regression' @('-Lab',$Lab,'-Revision','R4'))
+    Compare-Proof 'reserve-results' (Read-Analysis 'Audit-Reserve' @('-Lab',$Lab))
+    Compare-Proof 'S7-scope' (Read-Analysis 'Audit-S7Scope' @('-Lab',$Lab))
+    if($I18Package){
+        Compare-Proof 'S7-ledger' (Read-Analysis 'Audit-S7Ledger' @('-Package',$I18Package))
+    }
     $queue=& "$PSScriptRoot/Sync-Research.ps1" -Archive "$OutDir/queue"
     $q=$queue|ConvertFrom-Json
-    [ordered]@{pass=$i;state='REPLAY_VERIFIED';S4=$s4.completed;S8=$s8.completed;S4_next=$q.S4.state;S8_next=$q.S8.state;
+    [ordered]@{pass=$i;state='REPLAY_VERIFIED';S4=$s4.completed;S4_reserve=$q.S4.reserve_comparison.runs;
+        S7_history_checked=[bool]$I18Package;S7_admission_rechecked=$true;S8=$s8.completed;S4_next=$q.S4.state;S8_next=$q.S8.state;
         setups=$q.S8.distinct_triggers;filled=$q.S8.filled_opportunities;approval=$false;new_orders=0}|ConvertTo-Json -Compress
     break
 }

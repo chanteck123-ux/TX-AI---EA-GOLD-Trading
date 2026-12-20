@@ -1,6 +1,6 @@
 {
   "latest_research_snapshot": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "scope": "RESEARCH_BRANCH_ONLY",
     "main_observed": "df21032f8cc8fee1d64e3873879b2557d8c5594f",
     "published_contract": "v1.1",
@@ -29,22 +29,33 @@
       "s8_development": 12,
       "engineering_attempts": 12,
       "s8_repair_replays": 5,
-      "archived_native_receipts": 33,
+      "archived_native_receipts": 38,
       "failed_engineering_diagnostic": "T8_R3_BASE",
       "failed_compile_no_tester": "R2",
       "recovery_build": "R4",
       "recovery_ex5_sha256": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
       "source_commit_local": "5b7197ccdceadec9dc1f0b0021eec0cba6c81c85",
       "synthetic_probe": "EIGHT_TESTER/knowledge/R34_CN.md",
-      "private_recovery_zip_sha256": "8f1ded53fe353403b0f390725d4cfe68854db0bebafbd442eb48fab7c91cf56b",
-      "private_r4_recovery_zip_sha256": "2725e4d275d693423d4fd2b6bd67fd8b5789a1fc430e48bbbbc5932742bfb644"
+      "private_recovery_zip_sha256": "7aba62b3050527a808ccfcba2ae682f769b0e4de2893fb91fca2dacb73316799",
+      "private_r4_recovery_zip_sha256": "2725e4d275d693423d4fd2b6bd67fd8b5789a1fc430e48bbbbc5932742bfb644",
+      "s4_entry_reserve_development": 4,
+      "s7_scope_engineering": 1,
+      "s7_scope_synthetic_assertions": 96,
+      "private_r5_recovery_zip_sha256": "8f1ded53fe353403b0f390725d4cfe68854db0bebafbd442eb48fab7c91cf56b",
+      "reserve_decision": "RETAIN_R4_HOLD_R7",
+      "s7_scope_candidate": "R8_SYNTHETIC_ONLY_REAL_S7_DISABLED",
+      "full_replay": "REPLAY_VERIFIED_4_VFI_4_RESERVE_12_HSS_I18_S7_AND_SCOPE",
+      "queue_sha256": "5f060f04e31c75d134af7b0f8911257c736ca7a6d5b9739b5468e1dd2cf915fc"
     },
     "score": null,
     "score_status": "SCORE_TARGETS_UNSET",
     "sample_role": "USED_DEVELOPMENT_ONLY",
     "new_oos": false,
     "demo": false,
-    "live": false
+    "live": false,
+    "s4_reserve_control": "EIGHT_TESTER/knowledge/R37_CN.md",
+    "s7_history": "EIGHT_TESTER/knowledge/R38_CN.md",
+    "s7_admission": "EIGHT_TESTER/knowledge/R39_CN.md"
   },
   "plan_b_20261205": {
     "evidence": "PLANB_STARTUP_20261202/README_CN.md",

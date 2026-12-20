@@ -61,8 +61,11 @@ foreach($month in 'JUNE','AUG'){
         $s4Tasks.Add("RETAIN_CONTROL_$month")
     }
 }
-if($on.safety_review -match '/ENTRY_RISK_OVERRUN$'){$s4Tasks.Add('DESIGN_FIXED_RISK_RESERVE_CONTROL_BEFORE_TESTING')}
-if($on.safety_review -match '/EMERGENCY_EQUITY_STOP$'){$s4Tasks.Add('CHECK_EMERGENCY_RECOVERY_BEFORE_ANY_NEW_VARIANT')}
+. "$PSScriptRoot/Review-Reserve.ps1"
+$trial=Get-FrozenEvidence '../EIGHT_TESTER/evidence/reserve-results.json' '1a626bb454aa010618829d24be08f7568ab2f78cf65cc65ea71f7e605ee8020c'
+$review=Get-ReserveDecision $trial
+foreach($item in $review.next){$s4Tasks.Add($item)}
+if($on.safety_review -match '/EMERGENCY_EQUITY_STOP$'){$s4Tasks.Add('OFF_CONTROL_HALTED_TO_END_RESTART_UNVERIFIED')}
 $s8Tasks=[Collections.Generic.List[string]]::new()
 $d=$exec.distinct_by_period_trigger_direction
 if($d.triggers -ne $hss.unique_trigger_count -or $d.closed -ne $hss.unique_reserved_setups -or
@@ -97,10 +100,10 @@ if($below.Count){$s8Tasks.Add('REVIEW_S8_SUB_ONE_R_FILL_WITHOUT_MOVING_INITIAL_S
 $noTrade=@($hss.pairs|Where-Object assessment -ceq 'NO_TRADE_IN_ONE_OR_BOTH').Count
 if($noTrade){$s8Tasks.Add('REQUIRE_NEW_DEVELOPMENT_OPPORTUNITIES_BEFORE_WINDOW_SELECTION')}
 $result=[ordered]@{
-    schema=3; role='USED_DEVELOPMENT_DIAGNOSTIC_ONLY'; evidence=$receipts
+    schema=4; role='USED_DEVELOPMENT_DIAGNOSTIC_ONLY'; evidence=$receipts
     score=$null; score_status='SCORE_TARGETS_UNSET'; weights=$on.weight_version
     S4=[ordered]@{candidate='S4_REMOVE_v1';runs=$on.completed;result=$on.economic_rule;state=$on.result
-        review_complete=$false;matched_attribution=$attribution;entry_reserve=$entry;next=$s4Tasks.ToArray()}
+        review_complete=$false;matched_attribution=$attribution;entry_reserve=$entry;reserve_comparison=$review;next=$s4Tasks.ToArray()}
     S8=[ordered]@{candidate=$hss.family;runs=$hss.completed;result=$hss.state;state='HOLD_FOR_DATA'
         distinct_triggers=$d.triggers;filled_opportunities=$d.closed;below_gross_one_R_at_fill=$below.Count
         no_trade_pairs=$noTrade;fixed_stop_audit=$reward;next=$s8Tasks.ToArray()}

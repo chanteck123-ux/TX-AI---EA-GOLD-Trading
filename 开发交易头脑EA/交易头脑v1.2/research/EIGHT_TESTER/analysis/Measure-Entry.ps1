@@ -1,7 +1,7 @@
 #requires -Version 7.5
 # Dot-sourced by Match-Vfi only after selecting the frozen four-run study.
 # Input is per-setup order, fill, close and overrun data. No alternative fills are simulated.
-function Measure-Entry($rows){
+function Measure-Entry($rows,[ValidateSet(2,4)][int]$EntryTicks=2){
     $ticks=[Collections.Generic.List[int]]::new()
     $capacity=[Collections.Generic.List[int]]::new()
     $above=0;$count=0;$short=0;$closeNet=0D;$excess=0D;$allMin=0;$thin=0
@@ -26,18 +26,18 @@ function Measure-Entry($rows){
             $lots -ge 0.01D -and $lots%0.01D -eq 0 -and $lots -eq (To-Decimal $p.volume) -and
             $lots -eq (To-Decimal $s.sent.volume) -and $delta%1D -eq 0 -and $distance%1D -eq 0) 'RISK_PRICE_LOTS'
         $actual=($distance+$delta+17D)*$lots
-        Confirm-Match ($budget -ge $planned -and $planned -eq ($distance+19D)*$lots -and
-            $t.initial -eq $actual -and $actual -eq $planned+($delta-2D)*$lots) 'RISK_AMOUNT'
+        Confirm-Match ($budget -ge $planned -and $planned -eq ($distance+17D+$EntryTicks)*$lots -and
+            $t.initial -eq $actual -and $actual -eq $planned+($delta-$EntryTicks)*$lots) 'RISK_AMOUNT'
         # Largest whole adverse tick still inside budget, at unchanged lot size.
-        $room=[int][decimal]::Floor(($budget-$planned)/$lots)+2
+        $room=[int][decimal]::Floor(($budget-$planned)/$lots)+$EntryTicks
         Confirm-Match (($delta -gt $room) -eq ($t.over -eq 1) -and
                        ($actual -gt $budget) -eq ($t.over -eq 1)) 'RISK_BREACH'
         $group=if($delta -lt 0){'favourable'}elseif(!$delta){'flat'}elseif($delta -le 2){'one_to_two'}elseif($delta -le 10){'three_to_ten'}else{'over_ten'}
         $bins[$group].fills++
         $ticks.Add([int]$delta);$capacity.Add($room)
-        if($room -eq 2){$thin++}
+        if($room -eq $EntryTicks){$thin++}
         if($side -lt 0){$short++}
-        if($delta -gt 2){$above++}
+        if($delta -gt $EntryTicks){$above++}
         if($t.over){
             Confirm-Match ((To-Decimal $t.breach.actual_risk) -eq $actual -and
                            (To-Decimal $t.breach.budget) -eq $budget) 'RISK_EVENT'

@@ -6,18 +6,20 @@
 
 2026-12-16　第一版。现有工具可重算 S4 的双月诊断、读取复核记录、更新待研究清单和按条件暂停。**没有启动常驻服务，没有把自动生成的建议送入交易终端。** 当前分支含 [S8 HSS 独立研究](../S8_HSS/README_CN.md)。不同策略各建研究记录，S8 不混入 S4 的评审账本。
 
+清单 v4 加入 [S4 独立入场预留对照](../EIGHT_TESTER/knowledge/R37_CN.md)。[复核脚本](Review-Reserve.ps1) 检查相同机会、成本和保护情况，自动标记不满足事前条件的候选。当前保留 R4。S7 的 [合成准入](../EIGHT_TESTER/knowledge/R39_CN.md) 同步重核。可传入 I18Package 额外核对旧 S7 交易，返回字段 S7_history_checked 单列该项。脚本不编译、不发单、不启动常驻服务。
+
 清单 v3 新增 [S4 入场风险分布与 S8 成交后毛盈亏比](../EIGHT_TESTER/knowledge/R35_CN.md)。S4 逐笔分开统计滑点超过预留与成交后预计风险超过预算，S8 固定原始止损和目标价复核。两项均只使用已登记开发回放。
 
 ## 一次核对两组原生试验
 
-从 [Invoke-Research.ps1](Invoke-Research.ps1) 启动。以下示例在本目录运行，需要已授权的私有开发档案，PowerShell 7.5 以上和 .NET 10。Lab 为本次恢复目录，ReferenceRoot 为原始 RE28 的 runs 目录，ArchiveRoot 为 S8-verified，OutDir 为单独的输出目录。四个目录须事前指定。脚本逐轮核查输入、成交归属、对照差额与 R4 复测，证据齐全才生成下一步清单。缺报告等候，错误停止。输出保持本批原始研究身份，不能用其它月份替换输入。
+从 [Invoke-Research.ps1](Invoke-Research.ps1) 启动。以下示例在本目录运行，需要已授权的私有开发档案，PowerShell 7.5 以上和 .NET 10。Lab 为本次恢复目录，ReferenceRoot 为原始 RE28 的 runs 目录，ArchiveRoot 为 S8-verified，OutDir 为单独的输出目录。四个目录须事前指定。示例中的 $i18 指向 I18 解压根目录，省略 -I18Package 时跳过旧版原始账本复算。脚本逐轮核查输入、成交归属、对照差额与 R4 复测，证据齐全才生成下一步清单。缺报告等候，错误停止。输出保持本批原始研究身份，不能用其它月份替换输入。
 
 ```powershell
-./Invoke-Research.ps1 -Lab $lab -ReferenceRoot $reference -ArchiveRoot $s8 -OutDir $out -Workers 4 -Passes 10 -IntervalSeconds 60
+./Invoke-Research.ps1 -Lab $lab -ReferenceRoot $reference -ArchiveRoot $s8 -OutDir $out -I18Package $i18 -Workers 4 -Passes 10 -IntervalSeconds 60
 ./Test-ResearchQueue.ps1
 ```
 
-仅检查仓库内的脱敏结果可运行 [Test-ResearchQueue.ps1](Test-ResearchQueue.ps1)。它还会在隔离副本修改六份输入、检查篡改拒绝和重复运行去重。此工具不调用 MT5、自动修改策略或决定晋级。
+仅检查仓库内的脱敏结果可运行 [Test-ResearchQueue.ps1](Test-ResearchQueue.ps1)。它还会在隔离副本修改七份输入、检查篡改拒绝和重复运行去重。此工具不调用 MT5、自动修改策略或决定晋级。
 
 ## 从哪两个月开始，之后怎样扩展
 

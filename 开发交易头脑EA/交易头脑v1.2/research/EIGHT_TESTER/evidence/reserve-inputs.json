@@ -1,0 +1,18 @@
+{
+  "T8_R6_S4_JUNE": {
+    "native": "a1c0f8ac8a9231766a883681ba6b6d54d8bcce78fcbf402ca3e04d14e5109f47",
+    "state": "b850d3baf82238980f27828da1fad3b8c475bf8add3548fd3872979aee96cb69"
+  },
+  "T8_R6_S4_AUG": {
+    "native": "b1e0e5cbe411f075c5468ab69493dbaaf223afe7d4f7129eb44f9f525580d235",
+    "state": "3875a5227e939be1ec4f778deb481223c6d6041de474a7d28b4671f81a9d1810"
+  },
+  "T8_R7_S4_JUNE": {
+    "native": "6d5ad7facc302886d533f9c5e8eb9bab646fbe77f132d9a188da1e07ba11d678",
+    "state": "3ac0d52d8fc0a00e4cadd420e8ba74c50f4510116f5b318b277b87bed107c09f"
+  },
+  "T8_R7_S4_AUG": {
+    "native": "ff08a61da3488cdfa4e1a4c52839ae99293d97addfee44fcff1f1d50da905c25",
+    "state": "76957baa5d48617e6269201521b10372c86a4fdd460712bf143b13bb737b78a4"
+  }
+}
