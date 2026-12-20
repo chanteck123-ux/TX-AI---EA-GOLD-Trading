@@ -1,0 +1,53 @@
+{
+  "study": "S7_ADMISSION_SCOPE_01",
+  "author": "Claude Code",
+  "base": "5b7197ccdceadec9dc1f0b0021eec0cba6c81c85",
+  "base_bridge_sha256": "3f5d5b69bd6c5784d17f026492caa0e4ce88b2b300bc21eaa095ca14b05c7068",
+  "changes": [
+    {
+      "line": 58,
+      "op": "after",
+      "code": "bool s7Ready;   // S7 服务器日账已核对就绪；ZeroMemory 后为 false"
+    },
+    {
+      "line": 66,
+      "op": "replace",
+      "code": "int bad=(!MathIsValidNumber(b.used) || b.used<0.0) ? 1 : 0;   // 全局：共享占用不可用或为负；S7 日账计数只由 S7 自身判定"
+    },
+    {
+      "line": 76,
+      "op": "replace",
+      "code": "else if(sid==TB8_S7 && (!b.s7Ready || b.s7Win<0 || b.s7Loss<0)) why=\"DAILY_LEDGER_UNRESOLVED\";   // 只暂停 S7；未就绪或负数优先于日锁\nelse if(sid==TB8_S7 && (b.s7Win>=6 || b.s7Loss>=6)) why=\"STRATEGY_DAILY_LOCK\";                   // 服务器日 6 盈或 6 亏：只锁 S7 新增"
+    },
+    {
+      "line": 99,
+      "op": "replace",
+      "code": "// 真实构建：ZeroMemory 使 s7Ready=false、s7Win/s7Loss=0，本 EA 不产生 S7 意图；S7 先得 ROUTE_CLOSED，误开也只得 DAILY_LEDGER_UNRESOLVED"
+    },
+    {
+      "line": 136,
+      "op": "after",
+      "code": "// 合成八路扫描：S7 期望 want7，其余 7 路期望 wantx；只读传入的合成配置与账本，不下单\nbool Tb8Sweep(const Tb8Cfg &c,const Tb8Book &b,const string want7,const string wantx,const string tag)\n{\nfor(int route=0; route<TB8_KEYS; route++)\nif(!Tb8Exp(c,b,route,c.magic[route],1.0,(route==TB8_S7 ? want7 : wantx),tag+\"_R\"+IntegerToString(route))) return false;\nreturn true;\n}"
+    },
+    {
+      "line": 144,
+      "op": "after",
+      "code": "e.s7Ready=true;   // 合成账本：S7 日账视为已核对；真实 Tb8BookBuild 恒为 false"
+    },
+    {
+      "line": 192,
+      "op": "replace",
+      "code": "if(!Tb8Exp(t,b,TB8_S7,m7,1.0,\"STRATEGY_DAILY_LOCK\",\"S7_W6\") || !Tb8Exp(t,b,TB8_SID,m8,1.0,\"\",\"S7_W6_S8_FREE\")) return false;"
+    },
+    {
+      "line": 195,
+      "op": "replace",
+      "code": "if(!Tb8Exp(t,b,TB8_S7,m7,1.0,\"STRATEGY_DAILY_LOCK\",\"S7_L6\")) return false;"
+    },
+    {
+      "line": 199,
+      "op": "after",
+      "code": "// R39 S7 作用域：未就绪或负数得 DAILY_LEDGER_UNRESOLVED 且优先于日锁；已就绪 6 盈或 6 亏得 STRATEGY_DAILY_LOCK；其余 7 路一律通过\nb=e; b.s7Ready=false;                 if(!Tb8Sweep(t,b,\"DAILY_LEDGER_UNRESOLVED\",\"\",\"S7_UNREADY\")) return false;\nb=e; b.s7Win=-1;                      if(!Tb8Sweep(t,b,\"DAILY_LEDGER_UNRESOLVED\",\"\",\"S7_NEG_WIN\")) return false;\nb=e; b.s7Loss=-1;                     if(!Tb8Sweep(t,b,\"DAILY_LEDGER_UNRESOLVED\",\"\",\"S7_NEG_LOSS\")) return false;\nb=e; b.s7Ready=false; b.s7Win=6;      if(!Tb8Sweep(t,b,\"DAILY_LEDGER_UNRESOLVED\",\"\",\"S7_UNREADY_W6\")) return false;\nb=e; b.s7Ready=false; b.s7Loss=6;     if(!Tb8Sweep(t,b,\"DAILY_LEDGER_UNRESOLVED\",\"\",\"S7_UNREADY_L6\")) return false;\nb=e; b.s7Win=6; b.s7Loss=-1;          if(!Tb8Sweep(t,b,\"DAILY_LEDGER_UNRESOLVED\",\"\",\"S7_NEGL_W6\")) return false;\nb=e; b.s7Win=5; b.s7Loss=5;           if(!Tb8Sweep(t,b,\"\",\"\",\"S7_READY_W5L5\")) return false;\nb=e; b.s7Win=6;                       if(!Tb8Sweep(t,b,\"STRATEGY_DAILY_LOCK\",\"\",\"S7_LOCK_W6\")) return false;\nb=e; b.s7Loss=6;                      if(!Tb8Sweep(t,b,\"STRATEGY_DAILY_LOCK\",\"\",\"S7_LOCK_L6\")) return false;\n// 共享占用与组合异常仍对 8 路全部生效，S7 未就绪时也一样\nb=e; b.s7Ready=false; b.used=-1.0;    if(!Tb8Sweep(t,b,\"BOOK_INVALID\",\"BOOK_INVALID\",\"SHARED_USED\")) return false;\nb=e; b.act[TB8_S7]=-1;                if(!Tb8Sweep(t,b,\"BOOK_INVALID\",\"BOOK_INVALID\",\"SHARED_ACT7\")) return false;\nb=e; b.s7Ready=false; b.anomaly=true; if(!Tb8Sweep(t,b,\"ANOMALY_NEW_BLOCKED\",\"ANOMALY_NEW_BLOCKED\",\"SHARED_ANOM\")) return false;\nPrint(\"S7_SCOPE_SELFTEST_OK\");"
+    }
+  ]
+}
