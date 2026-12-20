@@ -1,0 +1,16 @@
+InpAllowRealTrading=false
+InpAudit=true
+InpC7Mode=2
+InpPanel=false
+InpS1=false
+InpS2=false
+InpS3=false
+InpS4=true
+InpS5=false
+InpS6=false
+InpUseBreakEven=true
+InpS7=false
+InpS8=false
+InpS4HeadroomPct=0
+InpSlippageReserveTicks=2
+InpResetEmergencyLock=false

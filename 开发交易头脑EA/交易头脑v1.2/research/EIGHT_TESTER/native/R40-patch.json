@@ -1,0 +1,54 @@
+{
+  "study": "S4_HEADROOM_01",
+  "base": "5b7197ccdceadec9dc1f0b0021eec0cba6c81c85",
+  "base_core_sha256": "75a8bfc3676e07975ad635478d09838f328d3976eec377a7899ef887490afaa7",
+  "author": "Claude Code",
+  "scope": "TESTER_ONLY",
+  "changes": [
+    {
+      "line": 62,
+      "op": "after",
+      "code": "input int InpS4HeadroomPct=0; // R40 仅 Tester：S4 计算仓量时保留的可动用额度百分比，只登记 0（等价对照）或 10"
+    },
+    {
+      "line": 258,
+      "op": "replace",
+      "code": "parameter_dump+=\"|S4HeadroomPct=\"+IntegerToString(InpS4HeadroomPct)+\"|\"+EightConfig();"
+    },
+    {
+      "line": 3101,
+      "op": "after",
+      "code": "double r40use=(s.sid==3&&InpS4HeadroomPct>0)?available*(100-InpS4HeadroomPct)/100.0:available; // R40：只用于计算仓量；硬上限仍按 budget 与组合剩余\nif(unit>r40use){why=\"ENTRY_HEADROOM\";string r40hk=\"headroom.\"+Setup(s);if(!StateHas(r40hk)){Audit(\"opportunity_audit\",s.sid,\"ENTRY_HEADROOM\",Setup(s),\"minimum_lot_risk=\"+Num(unit)+\";usable=\"+Num(r40use)+\";available=\"+Num(available)+\";budget=\"+Num(budget)+\";headroom_pct=\"+IntegerToString(InpS4HeadroomPct));StatePut(r40hk,1);}return false;}"
+    },
+    {
+      "line": 3102,
+      "op": "replace",
+      "code": "double volume=FloorVolume(r40use/(unit/minvol));volume=MathMin(volume,FloorVolume(SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MAX)));"
+    },
+    {
+      "line": 3107,
+      "op": "after",
+      "code": "if(s.sid==3&&InpS4HeadroomPct>0)budget=MathMin(budget,available); // R40：10 档成交重验硬预算取当时可用硬额度，不取 90%"
+    },
+    {
+      "line": 3148,
+      "op": "after",
+      "code": "double r40sl0=PositionGetDouble(POSITION_SL); // R40 仅审计：与 tp、entry 同一次选中读取的原 SL"
+    },
+    {
+      "line": 3162,
+      "op": "replace",
+      "code": "MqlTick r40tk0={},r40tk1={};bool r40q0=SymbolInfoTick(_Symbol,r40tk0);ulong r40ms0=GetTickCount64();ResetLastError();\nMqlTradeResult result={};bool ok=OrderSend(req,result);\nint r40err=GetLastError();ulong r40ms1=GetTickCount64();bool r40q1=SymbolInfoTick(_Symbol,r40tk1); // 本地报价时间与本机耗时，均不是服务器生效时间；不改全局 quote\nbool r40same=PositionSelectByTicket(ticket)&&Id((ulong)PositionGetInteger(POSITION_IDENTIFIER))==Id(books[index].id);double r40sl1=(r40same?PositionGetDouble(POSITION_SL):0.0);\nstring r40d=\";kind=\"+IntegerToString(kind)+\";dir=\"+IntegerToString(dir)+\";position_id=\"+Id(books[index].id)+\";old_sl=\"+Num(r40sl0)+\";old_tp=\"+Num(tp)\n   +\";send_last_error=\"+IntegerToString(r40err)+\";send_local_ms=\"+IntegerToString((long)(r40ms1-r40ms0))\n   +\";quote_before_ok=\"+IntegerToString(r40q0)+\";t_before_msc=\"+(r40q0?IntegerToString(r40tk0.time_msc):\"NA\")+\";bid_before=\"+(r40q0?Num(r40tk0.bid):\"NA\")+\";ask_before=\"+(r40q0?Num(r40tk0.ask):\"NA\")\n   +\";quote_after_ok=\"+IntegerToString(r40q1)+\";t_after_msc=\"+(r40q1?IntegerToString(r40tk1.time_msc):\"NA\")+\";bid_after=\"+(r40q1?Num(r40tk1.bid):\"NA\")+\";ask_after=\"+(r40q1?Num(r40tk1.ask):\"NA\")\n   +\";same_position_after=\"+IntegerToString(r40same)+\";sl_after=\"+(r40same?Num(r40sl1):\"NA\")+\";time_basis=TICK_MSC_LOCAL_MS_NOT_SERVER_EFFECT\";"
+    },
+    {
+      "line": 3163,
+      "op": "replace",
+      "code": "Audit(\"position_events\",sid,tag+\"_REQUESTED\",Id(books[index].id),\"ticket=\"+Id(ticket)+\";retcode=\"+IntegerToString(result.retcode)+\";request_id=\"+IntegerToString(result.request_id)+\";send_return=\"+IntegerToString(ok)+\";volume=\"+Num(volume)+\";sl=\"+Num(sl)+r40d);RE28NoteManagement(sid,books[index].id,ticket,kind,tag,result.retcode); // RE28 R12: protection evidence while new risk is denied"
+    },
+    {
+      "line": 3332,
+      "op": "after",
+      "code": "if(InpS4HeadroomPct!=0&&InpS4HeadroomPct!=10)return INIT_PARAMETERS_INCORRECT;"
+    }
+  ]
+}
