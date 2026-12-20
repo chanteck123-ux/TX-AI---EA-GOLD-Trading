@@ -1,0 +1,245 @@
+{
+  "scope": "I18_ARCHIVE_ONLY",
+  "status": "MATCHED_STATIC_ROUTES_AND_ARCHIVED_ROWS",
+  "manifest_sha256": "a86b891e2a468f192cb9c1bf416e5e5a1c1c6646cb91c45e9861f8a53e8fa1dd",
+  "frozen_map_v2": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+  "routes": [
+    {
+      "sid": "S1",
+      "candidate": "TB500_S1_TRIGGER_M5_SL_R2",
+      "magic": 6101,
+      "slots": 1,
+      "basis": "STRATEGY_ID_WITH_SOURCE_AND_SET",
+      "source_sha256": "05d1efc953ae8ef24779e738e4cde7b37095bede5217576cb301c8185f85eb67",
+      "ex5_sha256": "3a4bc73c5c4d2e9350090a5566672451724856c5033e808ce472d06502da7175",
+      "original_risk_pct": 1,
+      "s1_to_s6_be_trigger_r": 1.0,
+      "runs": [
+        {
+          "month": "JUNE",
+          "receipt_sha256": "c4bb9d77f58c0265f1be9a513e6195140d8f91ba20c10da39408c8f4d182cf09",
+          "positions": 27,
+          "deal_rows": 54,
+          "historical_net_usd": 49.4200000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 1,
+          "s7_threshold_days": null
+        },
+        {
+          "month": "AUG",
+          "receipt_sha256": "a5a0c12dd2dc583b0596d861ea77031aa11d7b888ae802c6334c8d15be800b80",
+          "positions": 45,
+          "deal_rows": 90,
+          "historical_net_usd": 45.2400000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 1,
+          "s7_threshold_days": null
+        }
+      ]
+    },
+    {
+      "sid": "S2",
+      "candidate": "TB500_S2_PROGRESS_RISK2_BE1_I11",
+      "magic": 6201,
+      "slots": 1,
+      "basis": "STRATEGY_ID_WITH_SOURCE_AND_SET",
+      "source_sha256": "734d447ead4b90b092be2c397784ae7b3d3e0d9cdea839d877f73f834d815eab",
+      "ex5_sha256": "f25d3592bce56dc1eb1ad1d13d4f9fa04ef7b97664a07aef7f3b6ec76a6bd672",
+      "original_risk_pct": 2,
+      "s1_to_s6_be_trigger_r": 1.0,
+      "runs": [
+        {
+          "month": "JUNE",
+          "receipt_sha256": "2d57935d218cf2ad9d81981441d184e1dba7b6d15c36f0bfc87c8d2597680d4d",
+          "positions": 1,
+          "deal_rows": 2,
+          "historical_net_usd": 14.8400000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 0,
+          "s7_threshold_days": null
+        },
+        {
+          "month": "AUG",
+          "receipt_sha256": "6f6eea4a25b45bb5ccc5707057e603dbb59064d7e4dc2e06f60810e74b223330",
+          "positions": 2,
+          "deal_rows": 4,
+          "historical_net_usd": 19.4000000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 0,
+          "s7_threshold_days": null
+        }
+      ]
+    },
+    {
+      "sid": "S3",
+      "candidate": "TB500_S3_H1_SLOPE_PRICE",
+      "magic": 6301,
+      "slots": 1,
+      "basis": "STRATEGY_ID_WITH_SOURCE_AND_SET",
+      "source_sha256": "0f2901565718506bbdb3f344ceaab572bfef01e08efef8e28b12fcedff728f54",
+      "ex5_sha256": "fb9c30c97feb993ce115e6f225bc8097b7e664958ad03a0ce3d2f75aa6ee9615",
+      "original_risk_pct": 1,
+      "s1_to_s6_be_trigger_r": null,
+      "runs": [
+        {
+          "month": "JUNE",
+          "receipt_sha256": "0e861a1b2e3b6e75253091d630def125ff53214185c81bc33bd2768469a7579d",
+          "positions": 4,
+          "deal_rows": 8,
+          "historical_net_usd": 7.0300000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 0,
+          "s7_threshold_days": null
+        },
+        {
+          "month": "AUG",
+          "receipt_sha256": "26a01b5828b2c537fe03d696b6864155973a8d61d6f76bd217b7db32e5b1aba7",
+          "positions": 6,
+          "deal_rows": 12,
+          "historical_net_usd": 4.5700000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 1,
+          "s7_threshold_days": null
+        }
+      ]
+    },
+    {
+      "sid": "S4",
+      "candidate": "TB500_S4_BE125",
+      "magic": 6401,
+      "slots": 2,
+      "basis": "STRATEGY_ID_WITH_SOURCE_AND_SET",
+      "source_sha256": "f6abe1abc8d9cfca27e6483f344aab03110b9df11b8d1b458e3fce432d63be47",
+      "ex5_sha256": "dfc67a50a6fe7cc4ec297ad4d59017409bafe4244dadcbf18d410568d474bbfc",
+      "original_risk_pct": 2,
+      "s1_to_s6_be_trigger_r": 1.25,
+      "runs": [
+        {
+          "month": "JUNE",
+          "receipt_sha256": "7198374010d7347b4010b7c65b21a7088ddb111e6fd2912be67aea28b08ce9a4",
+          "positions": 50,
+          "deal_rows": 100,
+          "historical_net_usd": 66.1400000000,
+          "end_of_second_peak": 2,
+          "mixed_seconds": 3,
+          "s7_threshold_days": null
+        },
+        {
+          "month": "AUG",
+          "receipt_sha256": "e55ab6e7d5d32fab7e2542712bc9f025fb0ae79445ad75babc3a5895ec2f793d",
+          "positions": 56,
+          "deal_rows": 112,
+          "historical_net_usd": 102.0300000000,
+          "end_of_second_peak": 2,
+          "mixed_seconds": 0,
+          "s7_threshold_days": null
+        }
+      ]
+    },
+    {
+      "sid": "S5",
+      "candidate": "TB500_S5_REQUEST_FINALITY_V1",
+      "magic": 6501,
+      "slots": 1,
+      "basis": "STRATEGY_ID_WITH_SOURCE_AND_SET",
+      "source_sha256": "631ef2c3ce325fa2ec279766ce4c907f4d5a107509688f247fd2e3d99c2d99a1",
+      "ex5_sha256": "e519d018f0732d92063ea75ffe9c84ed7cd5fdd0bcf5606677043890b984e9dc",
+      "original_risk_pct": 1,
+      "s1_to_s6_be_trigger_r": null,
+      "runs": [
+        {
+          "month": "JUNE",
+          "receipt_sha256": "4c430594ffa3fad11002e8656ba24ca3880e0928101b563325eb818518fcd2f3",
+          "positions": 7,
+          "deal_rows": 14,
+          "historical_net_usd": 6.5900000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 1,
+          "s7_threshold_days": null
+        },
+        {
+          "month": "AUG",
+          "receipt_sha256": "2643f44494eed093e1ef1367de46c0012ab6dae6e6e0905abb56cb6c24e231ae",
+          "positions": 11,
+          "deal_rows": 22,
+          "historical_net_usd": 11.5300000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 0,
+          "s7_threshold_days": null
+        }
+      ]
+    },
+    {
+      "sid": "S6",
+      "candidate": "TB500_S6_DISTINCT_TRIGGER_BE1",
+      "magic": 6601,
+      "slots": 1,
+      "basis": "STRATEGY_ID_WITH_SOURCE_AND_SET",
+      "source_sha256": "956d2fec9c809b8cb60b879a7868e08b3b2114e8e7b384347777617becaf4bdf",
+      "ex5_sha256": "47c2a6d51306f6465746f274a52164a76dec1fc6264386cef1734cfe631ae3d0",
+      "original_risk_pct": 1,
+      "s1_to_s6_be_trigger_r": 1.0,
+      "runs": [
+        {
+          "month": "JUNE",
+          "receipt_sha256": "34f7c7a28d0678f69b848098aaf00e54b1250245292ca79114621374243824bc",
+          "positions": 15,
+          "deal_rows": 30,
+          "historical_net_usd": 17.3100000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 2,
+          "s7_threshold_days": null
+        },
+        {
+          "month": "AUG",
+          "receipt_sha256": "27f2b71fa40f189190385b8df3557f7b05dd0657e24d580d7015daedfdd111e8",
+          "positions": 10,
+          "deal_rows": 20,
+          "historical_net_usd": 22.0200000000,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 0,
+          "s7_threshold_days": null
+        }
+      ]
+    },
+    {
+      "sid": "S7",
+      "candidate": "TB500_Scalping_SPREAD20_I18",
+      "magic": 26082152,
+      "slots": 1,
+      "basis": "TRADE_REVIEW_MAGIC_AND_VERIFIED_POSITION",
+      "source_sha256": "41f443dd4ee26c495354f3955d7931be92e3b09c1e70458fbbf1a446baef4f2f",
+      "ex5_sha256": "6e53ed697aefe084e4d79fdf79c6e2b68abcac3b5198b544d1cf39bf18c10060",
+      "original_risk_pct": 2,
+      "s1_to_s6_be_trigger_r": null,
+      "runs": [
+        {
+          "month": "JUNE",
+          "receipt_sha256": "6720f17b3627d4981a8f64942964cced2c9fee474f8f07e15328c1b922e1524b",
+          "positions": 38,
+          "deal_rows": null,
+          "historical_net_usd": -22.60,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 0,
+          "s7_threshold_days": 0
+        },
+        {
+          "month": "AUG",
+          "receipt_sha256": "3edf1faef28bed223998ab34b191430bf3f3539b389640a0009c7482fcd5e3aa",
+          "positions": 38,
+          "deal_rows": null,
+          "historical_net_usd": 68.49,
+          "end_of_second_peak": 1,
+          "mixed_seconds": 0,
+          "s7_threshold_days": 0
+        }
+      ]
+    }
+  ],
+  "new_backtests": 0,
+  "integrated_runtime_verified": false,
+  "restart_verified": false,
+  "partial_fill_verified": false,
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET"
+}

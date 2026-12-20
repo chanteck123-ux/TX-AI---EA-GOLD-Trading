@@ -1,0 +1,61 @@
+#requires -Version 7.5
+# One bounded reproduction of the approved development batches. Offline analysis only.
+[CmdletBinding()]
+param(
+    [Parameter(Mandatory)][string]$Lab,
+    [Parameter(Mandatory)][string]$ReferenceRoot,
+    [Parameter(Mandatory)][string]$ArchiveRoot,
+    [Parameter(Mandatory)][string]$OutDir,
+    [string]$I18Package,
+    [ValidateRange(1,6)][int]$Workers=3,
+    [ValidateRange(1,1440)][int]$Passes=1,
+    [ValidateRange(1,3600)][int]$IntervalSeconds=60
+)
+Set-StrictMode -Version Latest
+$ErrorActionPreference='Stop'
+$tools=(Resolve-Path "$PSScriptRoot/../EIGHT_TESTER/analysis").Path
+$Lab=(Resolve-Path -LiteralPath $Lab).Path
+$ReferenceRoot=(Resolve-Path -LiteralPath $ReferenceRoot).Path
+$ArchiveRoot=(Resolve-Path -LiteralPath $ArchiveRoot).Path
+$OutDir=$ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutDir)
+$vf="$Lab/native/VFI_PAIR_01/PRODUCTION/TB500_S4_RE28/runs"
+$h8="$Lab/eight_native/R1/PRODUCTION/TB500_S4S8_V12/runs"
+foreach($tree in "$Lab/native","$Lab/eight_native",$ReferenceRoot,$ArchiveRoot,$PSScriptRoot,$tools) {
+    $relative=[IO.Path]::GetRelativePath($tree,$OutDir)
+    if(![IO.Path]::IsPathRooted($relative) -and !($relative -match '^\.\.([/\\]|$)')){throw 'Use an output folder separate from inputs'}
+}
+function Read-Analysis([string]$name,[string[]]$options){
+    $raw=& "$PSHOME/pwsh" -NoProfile -NonInteractive -File "$tools/$name.ps1" @options
+    if($LASTEXITCODE -or !$raw){throw "Could not reproduce $name"}
+    ($raw -join [char]10).Replace([string][char]13,'').TrimEnd()
+}
+function Compare-Proof([string]$file,[string]$text){
+    if($text -cne ([IO.File]::ReadAllText("$tools/../evidence/$file.json").Replace([string][char]13,'').TrimEnd())){throw "Evidence drift in $file"}
+}
+for($i=1;$i -le $Passes;$i++){
+    $s4=(& "$PSScriptRoot/paired/Watch-Paired.ps1" -RunsRoot $vf -ReferenceRoot $ReferenceRoot -Archive "$OutDir/paired")|ConvertFrom-Json
+    $s8=(Read-Analysis 'Watch-Hss' @('-RunsRoot',$h8,'-ArchiveRoot',$ArchiveRoot,'-OutDir',"$OutDir/hss",'-Workers',"$Workers"))|ConvertFrom-Json
+    if($s8.invalid -or $s8.state -ceq 'INVALID_EVIDENCE'){throw 'S8 evidence rejected'}
+    if($s4.completed -ne 4 -or $s8.completed -ne 12){
+        [ordered]@{pass=$i;state='WAIT_FOR_MATCHED_RUNS';S4=$s4.completed;S8=$s8.completed;new_orders=0}|ConvertTo-Json -Compress
+        if($i -lt $Passes){Start-Sleep -Seconds $IntervalSeconds}
+        continue
+    }
+    if($s4.id -ine (Get-FileHash "$PSScriptRoot/paired/results.json").Hash -or
+       $s8.snapshot -ine (Get-FileHash "$tools/../evidence/hss.json").Hash){throw 'Source snapshots changed'}
+    Compare-Proof 'match-vfi' (Read-Analysis 'Match-Vfi' @('-RunsRoot',$vf))
+    Compare-Proof 'entry-risk' (Read-Analysis 'Match-Vfi' @('-RunsRoot',$vf,'-EntryRisk'))
+    Compare-Proof 'execution-review' (Read-Analysis 'Audit-Executions' @('-RunsRoot',$h8))
+    Compare-Proof 'R4-regression' (Read-Analysis 'Check-Regression' @('-Lab',$Lab,'-Revision','R4'))
+    Compare-Proof 'reserve-results' (Read-Analysis 'Audit-Reserve' @('-Lab',$Lab))
+    Compare-Proof 'S7-scope' (Read-Analysis 'Audit-S7Scope' @('-Lab',$Lab))
+    if($I18Package){
+        Compare-Proof 'S7-ledger' (Read-Analysis 'Audit-S7Ledger' @('-Package',$I18Package))
+    }
+    $queue=& "$PSScriptRoot/Sync-Research.ps1" -Archive "$OutDir/queue"
+    $q=$queue|ConvertFrom-Json
+    [ordered]@{pass=$i;state='REPLAY_VERIFIED';S4=$s4.completed;S4_reserve=$q.S4.reserve_comparison.runs;
+        S7_history_checked=[bool]$I18Package;S7_admission_rechecked=$true;S8=$s8.completed;S4_next=$q.S4.state;S8_next=$q.S8.state;
+        setups=$q.S8.distinct_triggers;filled=$q.S8.filled_opportunities;approval=$false;new_orders=0}|ConvertTo-Json -Compress
+    break
+}

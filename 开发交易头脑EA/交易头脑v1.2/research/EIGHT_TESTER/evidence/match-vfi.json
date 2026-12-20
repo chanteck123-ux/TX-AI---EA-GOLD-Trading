@@ -1,0 +1,406 @@
+{
+  "status": "RECONCILED",
+  "family": "S4_GOLD_M5_VFI",
+  "scope": "VF1_DEVELOPMENT_ONLY",
+  "native_sha256": {
+    "VF1_ON_JUNE": "16b3ad53e6f6209fe9bb9d5357afb345589b048337f83b2958eeb5c424d8e21e",
+    "VF1_OFF_JUNE": "cd78fe99b27525416df70cfc87970c22f43ee44a1dcd078d4dc6a57aa635d130",
+    "VF1_ON_AUG": "1ae6b70f55c6fde516715bdac8b1c296cdc539bf06e527efbfdad515313345b2",
+    "VF1_OFF_AUG": "302696dc71eb46a3cbae63d560dfc07e46bfd64f0490f233236d464ed5d96ce4"
+  },
+  "interpretation": "Realized contributions to OFF minus ON. Unfilled means no booked contribution and unknown counterfactual. Last unfilled reason is last logged transition.",
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "automatic_promotion": false,
+  "months": {
+    "JUNE": {
+      "matched_setups": 81,
+      "on": {
+        "trades": 50,
+        "net": 66.1400000000,
+        "explicit_cost": 4.3000000000,
+        "matched_lots": 0.5500000000,
+        "last_unfilled": {
+          "VFI_BLOCK": 11,
+          "MIN_LOT_OVER_RISK": 10,
+          "ENTRY_PRICE_DEVIATION": 4,
+          "STRUCTURE_SL_CROSSED": 1,
+          "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 5
+        }
+      },
+      "off": {
+        "trades": 56,
+        "net": 68.2900000000,
+        "explicit_cost": 4.8400000000,
+        "matched_lots": 0.6200000000,
+        "last_unfilled": {
+          "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 8,
+          "MIN_LOT_OVER_RISK": 9,
+          "ENTRY_PRICE_DEVIATION": 4,
+          "DAILY_EQUITY_STOP": 2,
+          "STRUCTURE_SL_CROSSED": 1,
+          "STRATEGY_COOLDOWN": 1
+        }
+      },
+      "delta_net_usd": 2.1500000000,
+      "both_differences": {
+        "entry_msc": 10,
+        "entry_price": 10,
+        "volume": 2,
+        "exit_msc": 8,
+        "net": 12,
+        "later_on": {
+          "MIN_LOT_OVER_RISK": 3,
+          "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 2
+        },
+        "later_off": {
+          "MIN_LOT_OVER_RISK": 3,
+          "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 1,
+          "SPREAD_TOO_HIGH_RELATIVE": 1
+        }
+      },
+      "groups": {
+        "OFF_ONLY_VFI_BLOCK": {
+          "n": 9,
+          "off_minus_on": 10.5400000000,
+          "ON": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "VFI_BLOCK": 9
+            }
+          },
+          "OFF": {
+            "filled": 9,
+            "net": 10.5400000000,
+            "cost": 0.7800000000,
+            "lots": 0.1000000000,
+            "overruns": 0,
+            "last_unfilled": {}
+          }
+        },
+        "NEITHER_VFI_BLOCK": {
+          "n": 2,
+          "off_minus_on": 0.0,
+          "ON": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "VFI_BLOCK": 2
+            }
+          },
+          "OFF": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 2
+            }
+          }
+        },
+        "BOTH": {
+          "n": 46,
+          "off_minus_on": 3.2000000000,
+          "ON": {
+            "filled": 46,
+            "net": 54.6100000000,
+            "cost": 3.9800000000,
+            "lots": 0.5100000000,
+            "overruns": 4,
+            "last_unfilled": {}
+          },
+          "OFF": {
+            "filled": 46,
+            "net": 57.8100000000,
+            "cost": 3.9800000000,
+            "lots": 0.5100000000,
+            "overruns": 4,
+            "last_unfilled": {}
+          }
+        },
+        "NEITHER_AFTER_PASS": {
+          "n": 19,
+          "off_minus_on": 0.0,
+          "ON": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "MIN_LOT_OVER_RISK": 10,
+              "ENTRY_PRICE_DEVIATION": 4,
+              "STRUCTURE_SL_CROSSED": 1,
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 4
+            }
+          },
+          "OFF": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "MIN_LOT_OVER_RISK": 9,
+              "ENTRY_PRICE_DEVIATION": 4,
+              "DAILY_EQUITY_STOP": 1,
+              "STRUCTURE_SL_CROSSED": 1,
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 4
+            }
+          }
+        },
+        "ON_ONLY": {
+          "n": 4,
+          "off_minus_on": -11.5300000000,
+          "ON": {
+            "filled": 4,
+            "net": 11.5300000000,
+            "cost": 0.3200000000,
+            "lots": 0.0400000000,
+            "overruns": 1,
+            "last_unfilled": {}
+          },
+          "OFF": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 2,
+              "DAILY_EQUITY_STOP": 1,
+              "STRATEGY_COOLDOWN": 1
+            }
+          }
+        },
+        "OFF_ONLY_AFTER_PASS": {
+          "n": 1,
+          "off_minus_on": -0.0600000000,
+          "ON": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 1
+            }
+          },
+          "OFF": {
+            "filled": 1,
+            "net": -0.0600000000,
+            "cost": 0.0800000000,
+            "lots": 0.0100000000,
+            "overruns": 0,
+            "last_unfilled": {}
+          }
+        }
+      }
+    },
+    "AUG": {
+      "matched_setups": 93,
+      "on": {
+        "trades": 56,
+        "net": 102.0300000000,
+        "explicit_cost": 5.1400000000,
+        "matched_lots": 0.6700000000,
+        "last_unfilled": {
+          "VFI_BLOCK": 18,
+          "ENTRY_PRICE_DEVIATION": 12,
+          "MIN_LOT_OVER_RISK": 2,
+          "DAILY_EQUITY_STOP": 1,
+          "STRUCTURE_SL_CROSSED": 1,
+          "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 3
+        }
+      },
+      "off": {
+        "trades": 65,
+        "net": -0.6900000000,
+        "explicit_cost": 5.6200000000,
+        "matched_lots": 0.7200000000,
+        "last_unfilled": {
+          "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 4,
+          "ENTRY_PRICE_DEVIATION": 15,
+          "MIN_LOT_OVER_RISK": 2,
+          "STRATEGY_COOLDOWN": 1,
+          "DAILY_EQUITY_STOP": 3,
+          "STRUCTURE_SL_CROSSED": 2,
+          "STRATEGY_SLOT_FULL": 1
+        }
+      },
+      "delta_net_usd": -102.7200000000,
+      "both_differences": {
+        "entry_msc": 14,
+        "entry_price": 13,
+        "volume": 5,
+        "exit_msc": 8,
+        "net": 19,
+        "later_on": {
+          "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 1,
+          "ENTRY_PRICE_DEVIATION": 1
+        },
+        "later_off": {
+          "MIN_LOT_OVER_RISK": 9,
+          "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 2,
+          "SPREAD_TOO_HIGH_RELATIVE": 1
+        }
+      },
+      "groups": {
+        "BOTH": {
+          "n": 50,
+          "off_minus_on": 2.0900000000,
+          "ON": {
+            "filled": 50,
+            "net": 68.1900000000,
+            "cost": 4.6600000000,
+            "lots": 0.6100000000,
+            "overruns": 0,
+            "last_unfilled": {}
+          },
+          "OFF": {
+            "filled": 50,
+            "net": 70.2800000000,
+            "cost": 4.3600000000,
+            "lots": 0.5600000000,
+            "overruns": 1,
+            "last_unfilled": {}
+          }
+        },
+        "OFF_ONLY_VFI_BLOCK": {
+          "n": 14,
+          "off_minus_on": -77.1200000000,
+          "ON": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "VFI_BLOCK": 14
+            }
+          },
+          "OFF": {
+            "filled": 14,
+            "net": -77.1200000000,
+            "cost": 1.1800000000,
+            "lots": 0.1500000000,
+            "overruns": 1,
+            "last_unfilled": {}
+          }
+        },
+        "NEITHER_VFI_BLOCK": {
+          "n": 4,
+          "off_minus_on": 0.0,
+          "ON": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "VFI_BLOCK": 4
+            }
+          },
+          "OFF": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 3,
+              "STRATEGY_COOLDOWN": 1
+            }
+          }
+        },
+        "NEITHER_AFTER_PASS": {
+          "n": 18,
+          "off_minus_on": 0.0,
+          "ON": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "ENTRY_PRICE_DEVIATION": 12,
+              "MIN_LOT_OVER_RISK": 2,
+              "DAILY_EQUITY_STOP": 1,
+              "STRUCTURE_SL_CROSSED": 1,
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 2
+            }
+          },
+          "OFF": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "ENTRY_PRICE_DEVIATION": 12,
+              "MIN_LOT_OVER_RISK": 2,
+              "DAILY_EQUITY_STOP": 1,
+              "STRUCTURE_SL_CROSSED": 1,
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 1,
+              "STRATEGY_SLOT_FULL": 1
+            }
+          }
+        },
+        "ON_ONLY": {
+          "n": 6,
+          "off_minus_on": -33.8400000000,
+          "ON": {
+            "filled": 6,
+            "net": 33.8400000000,
+            "cost": 0.4800000000,
+            "lots": 0.0600000000,
+            "overruns": 0,
+            "last_unfilled": {}
+          },
+          "OFF": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "ENTRY_PRICE_DEVIATION": 3,
+              "DAILY_EQUITY_STOP": 2,
+              "STRUCTURE_SL_CROSSED": 1
+            }
+          }
+        },
+        "OFF_ONLY_AFTER_PASS": {
+          "n": 1,
+          "off_minus_on": 6.1500000000,
+          "ON": {
+            "filled": 0,
+            "net": 0.0,
+            "cost": 0.0,
+            "lots": 0.0,
+            "overruns": 0,
+            "last_unfilled": {
+              "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 1
+            }
+          },
+          "OFF": {
+            "filled": 1,
+            "net": 6.1500000000,
+            "cost": 0.0800000000,
+            "lots": 0.0100000000,
+            "overruns": 0,
+            "last_unfilled": {}
+          }
+        }
+      }
+    }
+  }
+}

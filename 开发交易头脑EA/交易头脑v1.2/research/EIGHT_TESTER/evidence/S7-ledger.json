@@ -1,0 +1,72 @@
+{
+  "status": "RECONCILED_I18_S7_SINGLE_PAIR_ONLY",
+  "manifest_sha256": "a86b891e2a468f192cb9c1bf416e5e5a1c1c6646cb91c45e9861f8a53e8fa1dd",
+  "source": "I18_SPREAD20_ONLY",
+  "role": "USED_DEVELOPMENT",
+  "initial_usd": 500,
+  "model": 4,
+  "delay_ms": 250,
+  "samples_independent_of_development": false,
+  "formal_setup_identity_verified": false,
+  "threshold_reached": false,
+  "new_engine_verified": false,
+  "promotion": false,
+  "months": {
+    "JUNE": {
+      "source_sha256": {
+        "report": "570f1abeec8f5de4ade412edd254159eca7be3be7df74fadacb594c479622407",
+        "review": "115e16b09f7a8683bd704e0f4af227257012069aa5e792ae56e2b2bf58fb04de",
+        "journal_2": "221d6179d8918b781980034ddf67535fd05056ba27b26f5a8468b016156efdb2",
+        "journal_3": "b6c89c8d226ecf7821b17c5e095f87eaa6c9cb99cc882caab50e542cf5505371",
+        "verification": "7def4780816456a6e7f8770bd116cf6efbb1cc058b26ea83f296e999905f0ec3"
+      },
+      "orders": 76,
+      "deals": 76,
+      "completed": 38,
+      "matched_lots": 0.38,
+      "wins": 14,
+      "losses": 24,
+      "zero": 0,
+      "server_days_with_closes": 20,
+      "max_daily_wins": 2,
+      "max_daily_losses": 3,
+      "days_locked": 0,
+      "overnight_positions": 0,
+      "identical_event_sequences": true,
+      "daily_snapshots": 59,
+      "before_entry_counts_checked": 38,
+      "gross_usd": -19.56,
+      "commission_signed_usd": -3.04,
+      "swap_usd": 0.00,
+      "net_usd": -22.60
+    },
+    "AUG": {
+      "source_sha256": {
+        "report": "f4e27a594a58011db2ad7594447a57ee571414ecea2e33d6bd93d773ae6a9a81",
+        "review": "eb87d8d5643aa0b386d6ac9ce47ff5ab9d9ac1471342210348d688d209b522f9",
+        "journal_2": "558704f0fd2b1e25b189c0c3b78085a1a1dfe2d9ad8f12ef617b81ff67c32491",
+        "journal_3": "b8908615811077f09371ac8a826983fdbf74b6c809773888cc6ee8d8d9f66801",
+        "verification": "27c3c89c94bef574b77d291c06c38107259dc3974db1506cb00a284dcb514ef6"
+      },
+      "orders": 76,
+      "deals": 76,
+      "completed": 38,
+      "matched_lots": 0.47,
+      "wins": 24,
+      "losses": 13,
+      "zero": 1,
+      "server_days_with_closes": 18,
+      "max_daily_wins": 3,
+      "max_daily_losses": 2,
+      "days_locked": 0,
+      "overnight_positions": 0,
+      "identical_event_sequences": true,
+      "daily_snapshots": 59,
+      "before_entry_counts_checked": 38,
+      "gross_usd": 72.07,
+      "commission_signed_usd": -3.58,
+      "swap_usd": 0.00,
+      "net_usd": 68.49
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "schema": 4,
+  "role": "USED_DEVELOPMENT_DIAGNOSTIC_ONLY",
+  "evidence": {
+    "paired/results.json": "166e1d0a70fb7459bf10cc7b90854bccbc943d8a77d0506d0152bf1616882da0",
+    "../EIGHT_TESTER/evidence/hss.json": "f15945aa44c953d7ee9cec66cfc0d6c13290abbd8d1f703c12d4a00db9f32c1c",
+    "../EIGHT_TESTER/evidence/execution-review.json": "a4e3230e1ae7acc698be1df2b49da7c9a95285eee2e017efe33fac6edc4469a6",
+    "../EIGHT_TESTER/evidence/match-vfi.json": "299f83c3185cc016e88845bac4dde9905c7ea430706bda889a9e8c9198c7b4ed",
+    "../EIGHT_TESTER/evidence/entry-risk.json": "c295f541027f99ec07fd173bc74e3ad9e7f0a281b9d6608e601b1f60f63aefad",
+    "../EIGHT_TESTER/evidence/R4-regression.json": "d20ae2395272c64ce583a9b50c22165eba402db3e0b0e70e49637b3390284c4f",
+    "../EIGHT_TESTER/evidence/reserve-results.json": "1a626bb454aa010618829d24be08f7568ab2f78cf65cc65ea71f7e605ee8020c"
+  },
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "weights": "V12_PF35_20261215",
+  "S4": {
+    "candidate": "S4_REMOVE_v1",
+    "runs": 4,
+    "result": "NO_IMPROVEMENT",
+    "state": "HOLD_FOR_RECONCILIATION",
+    "review_complete": false,
+    "matched_attribution": {
+      "JUNE": {
+        "matched": 81,
+        "net_change_off_usd": 2.15,
+        "newly_traded_after_removal": 9,
+        "realized_on_previously_blocked_usd": 10.54,
+        "other_realized_change_usd": -8.39,
+        "common_trade_entry_time_differences": 10
+      },
+      "AUG": {
+        "matched": 93,
+        "net_change_off_usd": -102.72,
+        "newly_traded_after_removal": 14,
+        "realized_on_previously_blocked_usd": -77.12,
+        "other_realized_change_usd": -25.6,
+        "common_trade_entry_time_differences": 14
+      }
+    },
+    "entry_reserve": {
+      "VF1_ON_JUNE": {
+        "p95_adverse_ticks": 39,
+        "above_reserve": 21,
+        "covered": 16,
+        "overruns": 5,
+        "at_min_lot": 5,
+        "net_on_overrun_trades_usd": -1.27
+      },
+      "VF1_OFF_JUNE": {
+        "p95_adverse_ticks": 39,
+        "above_reserve": 19,
+        "covered": 15,
+        "overruns": 4,
+        "at_min_lot": 4,
+        "net_on_overrun_trades_usd": -0.6
+      },
+      "VF1_ON_AUG": {
+        "p95_adverse_ticks": 16,
+        "above_reserve": 16,
+        "covered": 16,
+        "overruns": 0,
+        "at_min_lot": 0,
+        "net_on_overrun_trades_usd": 0.0
+      },
+      "VF1_OFF_AUG": {
+        "p95_adverse_ticks": 20,
+        "above_reserve": 15,
+        "covered": 13,
+        "overruns": 2,
+        "at_min_lot": 2,
+        "net_on_overrun_trades_usd": -0.4
+      }
+    },
+    "reserve_comparison": {
+      "status": "RETAIN_R4_HOLD_R7",
+      "runs": 4,
+      "matched": 174,
+      "control_overruns": 5,
+      "candidate_overruns": 6,
+      "months": {
+        "JUNE": {
+          "common": 48,
+          "only_control": 2,
+          "only_candidate": 1,
+          "retimed": 7,
+          "resized": 0,
+          "delta": {
+            "net_usd": 26.37,
+            "equity_dd_usd": -2.24,
+            "equity_relative_pct": -0.21115885,
+            "native_pf": 0.19707712,
+            "trades": -1.0,
+            "matched_lots": -0.01,
+            "explicit_net_cost_usd": -0.08,
+            "explicit_net_cost_usd_per_lot": -0.00336701,
+            "overruns": 1
+          }
+        },
+        "AUG": {
+          "common": 56,
+          "only_control": 0,
+          "only_candidate": 0,
+          "retimed": 2,
+          "resized": 0,
+          "delta": {
+            "net_usd": -0.21,
+            "equity_dd_usd": 0.0,
+            "equity_relative_pct": 0.0015509,
+            "native_pf": -0.0009501,
+            "trades": 0.0,
+            "matched_lots": 0.0,
+            "explicit_net_cost_usd": 0.0,
+            "explicit_net_cost_usd_per_lot": 0.0,
+            "overruns": 0
+          }
+        }
+      },
+      "next": [
+        "TRACE_POSITION_CLOSURE_DURING_PROTECTION_REQUEST",
+        "RECONCILE_RESIDUAL_FILL_OVERRUNS_AT_FIXED_RISK",
+        "ATTRIBUTE_ENTRY_TIMING_AND_BUDGET_PATH_BEFORE_NEW_ARM",
+        "RETAIN_R4_NO_PARAMETER_ROLLOUT"
+      ],
+      "promotion": false
+    },
+    "next": [
+      "RETAIN_CONTROL_JUNE",
+      "RETAIN_CONTROL_AUG",
+      "TRACE_POSITION_CLOSURE_DURING_PROTECTION_REQUEST",
+      "RECONCILE_RESIDUAL_FILL_OVERRUNS_AT_FIXED_RISK",
+      "ATTRIBUTE_ENTRY_TIMING_AND_BUDGET_PATH_BEFORE_NEW_ARM",
+      "RETAIN_R4_NO_PARAMETER_ROLLOUT",
+      "OFF_CONTROL_HALTED_TO_END_RESTART_UNVERIFIED"
+    ]
+  },
+  "S8": {
+    "candidate": "S8_HSS_TICK_VOLUME_LOOKBACK",
+    "runs": 12,
+    "result": "COMPLETE_HOLD_FOR_REVIEW",
+    "state": "HOLD_FOR_DATA",
+    "distinct_triggers": 11,
+    "filled_opportunities": 2,
+    "below_gross_one_R_at_fill": 1,
+    "no_trade_pairs": 7,
+    "fixed_stop_audit": {
+      "M15": {
+        "planned_stop_and_target_ticks": 317,
+        "adverse_ticks": 2,
+        "filled_stop_ticks": 319,
+        "filled_target_ticks": 315,
+        "planned_gross_R": 1,
+        "filled_gross_R": 0.987461,
+        "net_usd": -3.37
+      },
+      "M5": {
+        "planned_stop_and_target_ticks": 267,
+        "adverse_ticks": -35,
+        "filled_stop_ticks": 232,
+        "filled_target_ticks": 302,
+        "planned_gross_R": 1,
+        "filled_gross_R": 1.301724,
+        "net_usd": -2.48
+      }
+    },
+    "next": [
+      "COLLECT_MINIMUM_LOT_RISK_AT_ALL_TRIGGERS_WITHOUT_CHANGING_RISK",
+      "REVIEW_S8_SUB_ONE_R_FILL_WITHOUT_MOVING_INITIAL_STOP",
+      "REQUIRE_NEW_DEVELOPMENT_OPPORTUNITIES_BEFORE_WINDOW_SELECTION"
+    ]
+  },
+  "starts_new_tests": false,
+  "approved": false,
+  "live_actions": false,
+  "permits_promotion": false
+}

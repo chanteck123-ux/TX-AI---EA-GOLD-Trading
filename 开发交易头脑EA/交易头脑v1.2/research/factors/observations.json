@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "family": "S4_GOLD_M5_VFI",
+  "role": "DIAGNOSTIC_ONLY",
+  "manifest_sha256": "8d6b1d5f07c1af8340fb3d8bc28c74bc4655039cc1bfb127b59a71545e7d0333",
+  "counterfactual_pnl": null,
+  "runs": [
+    {
+      "run": "F28_08_JUNE",
+      "window": "2026-06",
+      "cells": {
+        "both": {
+          "setups": 53,
+          "armed": 53,
+          "reserved": 38,
+          "closed": 38,
+          "no_observed_trade": 15,
+          "observed_net_usd": 60.7100000000,
+          "last_reason": {
+            "ENTRY_PRICE_DEVIATION": 3,
+            "MIN_LOT_OVER_RISK": 9,
+            "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 2,
+            "STRUCTURE_SL_CROSSED": 1
+          }
+        },
+        "delta_only": {
+          "setups": 17,
+          "armed": 17,
+          "reserved": 12,
+          "closed": 12,
+          "no_observed_trade": 5,
+          "observed_net_usd": 5.4300000000,
+          "last_reason": {
+            "ENTRY_PRICE_DEVIATION": 1,
+            "MIN_LOT_OVER_RISK": 1,
+            "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 3
+          }
+        },
+        "zero_only": {
+          "setups": 11,
+          "armed": 0,
+          "reserved": 0,
+          "closed": 0,
+          "no_observed_trade": 11,
+          "observed_net_usd": null,
+          "last_reason": {
+            "VFI_FILTER": 11
+          }
+        },
+        "neither": {
+          "setups": 0,
+          "armed": 0,
+          "reserved": 0,
+          "closed": 0,
+          "no_observed_trade": 0,
+          "observed_net_usd": null,
+          "last_reason": {}
+        }
+      }
+    },
+    {
+      "run": "F28_09_AUG",
+      "window": "2026-08",
+      "cells": {
+        "both": {
+          "setups": 64,
+          "armed": 64,
+          "reserved": 48,
+          "closed": 48,
+          "no_observed_trade": 16,
+          "observed_net_usd": 54.6900000000,
+          "last_reason": {
+            "ENTRY_PRICE_DEVIATION": 10,
+            "MIN_LOT_OVER_RISK": 2,
+            "ORDER_BLOCKED_BY_PORTFOLIO_RISK": 3,
+            "STRUCTURE_SL_CROSSED": 1
+          }
+        },
+        "delta_only": {
+          "setups": 11,
+          "armed": 11,
+          "reserved": 8,
+          "closed": 8,
+          "no_observed_trade": 3,
+          "observed_net_usd": 47.3400000000,
+          "last_reason": {
+            "DAILY_EQUITY_STOP": 1,
+            "ENTRY_PRICE_DEVIATION": 2
+          }
+        },
+        "zero_only": {
+          "setups": 11,
+          "armed": 0,
+          "reserved": 0,
+          "closed": 0,
+          "no_observed_trade": 11,
+          "observed_net_usd": null,
+          "last_reason": {
+            "VFI_FILTER": 11
+          }
+        },
+        "neither": {
+          "setups": 7,
+          "armed": 0,
+          "reserved": 0,
+          "closed": 0,
+          "no_observed_trade": 7,
+          "observed_net_usd": null,
+          "last_reason": {
+            "VFI_FILTER": 7
+          }
+        }
+      }
+    }
+  ]
+}

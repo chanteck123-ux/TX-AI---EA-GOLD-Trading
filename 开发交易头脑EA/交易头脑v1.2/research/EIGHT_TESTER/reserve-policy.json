@@ -1,0 +1,65 @@
+{
+  "id": "S4_ENTRY_RESERVE_01",
+  "base_git": "e05d08a869abbcd6e61c59c61260ba021b955b8a",
+  "scope": "TESTER_ONLY_USED_DEVELOPMENT",
+  "query": "Does two additional entry ticks reduce post-fill risk overruns without loss of safety, matched opportunities or economics? Compare at fixed total risk and fixed stop-side reserve.",
+  "budget": {
+    "arms": 2,
+    "months_per_arm": 2,
+    "scheduled_runs": 4,
+    "optimizations": 0,
+    "chronology": "Both R6 controls must agree with R4 event for event before R7. No automatic retries after native failure."
+  },
+  "only": "GOLD S4 VFI ON M5",
+  "off": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "usd_per_month": 500,
+  "leverage": 1000,
+  "model": 4,
+  "delay_ms": 250,
+  "months": [
+    "2026-06",
+    "2026-08"
+  ],
+  "risk_pct": 2,
+  "total_pct": 2,
+  "stop_reserve_ticks": 2,
+  "break_even_trigger_R": 1.25,
+  "InpResetEmergencyLock": false,
+  "emergency": "Maintain lock until end of window. Record halt and censor subsequent trading. No reset.",
+  "builds": {
+    "R6": {
+      "entry_ticks": 2,
+      "local_source": "c14db8396b6322f34eba79c6895df8ab62781ac4",
+      "core": "F9D06D26C9F92DCFA5CB61CFB3D598CD1031FEC83EA4DBEB97F58C6B1F8B8655",
+      "set": "A84036F6E40E78345B1ECA136C6D4A7A3BD05700E4F2BD9A53A7AF70E30F5EC9"
+    },
+    "R7": {
+      "entry_ticks": 4,
+      "local_source": "05670ebb117460f25ac390ecd725c78276fc076a",
+      "core": "45F186E4B08BF7DEB744653E933323578D83E2D453097812942DDB165627FA2A",
+      "set": "50E88309EC3CB9A13DFFFA99B56CEA66084ACBDC273F161BFEE98604663520F1"
+    }
+  },
+  "reference": "T8_R4_S4_{JUNE,AUG}",
+  "control_streams": [
+    "orders_audit",
+    "deals",
+    "deal_times",
+    "complete_trades",
+    "execution_errors",
+    "decision_log"
+  ],
+  "analysis": "Pair by original setup and report retiming, quantity, loss budget, stop distance and common/one-sided opportunity attribution. Require identical pre-gate opportunities. No independent OOS.",
+  "decision": "Retain R4. Further study of R7 only if overruns decline overall, no month degrades in event count of overruns, net USD, equity drawdown, relative drawdown or PF, no emergency halt or unrecognized loss of protective actions. Compare sample and matched cost separately. Never auto-promote.",
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "live": false
+}

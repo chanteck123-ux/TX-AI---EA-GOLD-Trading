@@ -1,0 +1,134 @@
+{
+  "preregistration": "d7f813c4f9a34dee2dac0c9699dd9740b8437543",
+  "check_id": "S8-EMA-SEED-01",
+  "dll_sha256": "b418201736b498869eba186abc3d75e4eb37f7863af59e0c647628d44a6b131e",
+  "scope": "DEVELOPMENT_BAR_AND_SYNTHETIC_QUOTE_CHECK_NO_FILLS",
+  "groups": [
+    {
+      "timeframe": "M5",
+      "month": "2026-06",
+      "first_close_counts": [
+        2,
+        1,
+        1
+      ],
+      "sma_counts": [
+        2,
+        1,
+        1
+      ],
+      "first_close_trigger_rows": [
+        1001,
+        3175
+      ],
+      "sma_trigger_rows": [
+        1001,
+        3175
+      ],
+      "baseline_in_first_300": 0,
+      "added": [],
+      "removed": [],
+      "one_tick_accepted_unique": 2,
+      "one_tick_rejected_unique": 0,
+      "one_tick_accepted_all": 4,
+      "one_tick_rejected_all": 0,
+      "one_tick_rejections": []
+    },
+    {
+      "timeframe": "M5",
+      "month": "2026-08",
+      "first_close_counts": [
+        4,
+        3,
+        2
+      ],
+      "sma_counts": [
+        4,
+        3,
+        2
+      ],
+      "first_close_trigger_rows": [
+        733,
+        1675,
+        2663,
+        4907
+      ],
+      "sma_trigger_rows": [
+        733,
+        1675,
+        2663,
+        4907
+      ],
+      "baseline_in_first_300": 0,
+      "added": [],
+      "removed": [],
+      "one_tick_accepted_unique": 4,
+      "one_tick_rejected_unique": 0,
+      "one_tick_accepted_all": 9,
+      "one_tick_rejected_all": 0,
+      "one_tick_rejections": []
+    },
+    {
+      "timeframe": "M15",
+      "month": "2026-06",
+      "first_close_counts": [
+        1,
+        0,
+        0
+      ],
+      "sma_counts": [
+        1,
+        0,
+        0
+      ],
+      "first_close_trigger_rows": [
+        1287
+      ],
+      "sma_trigger_rows": [
+        1287
+      ],
+      "baseline_in_first_300": 0,
+      "added": [],
+      "removed": [],
+      "one_tick_accepted_unique": 1,
+      "one_tick_rejected_unique": 0,
+      "one_tick_accepted_all": 1,
+      "one_tick_rejected_all": 0,
+      "one_tick_rejections": []
+    },
+    {
+      "timeframe": "M15",
+      "month": "2026-08",
+      "first_close_counts": [
+        4,
+        3,
+        3
+      ],
+      "sma_counts": [
+        4,
+        3,
+        3
+      ],
+      "first_close_trigger_rows": [
+        177,
+        814,
+        1319,
+        1713
+      ],
+      "sma_trigger_rows": [
+        177,
+        814,
+        1319,
+        1713
+      ],
+      "baseline_in_first_300": 1,
+      "added": [],
+      "removed": [],
+      "one_tick_accepted_unique": 4,
+      "one_tick_rejected_unique": 0,
+      "one_tick_accepted_all": 10,
+      "one_tick_rejected_all": 0,
+      "one_tick_rejections": []
+    }
+  ]
+}

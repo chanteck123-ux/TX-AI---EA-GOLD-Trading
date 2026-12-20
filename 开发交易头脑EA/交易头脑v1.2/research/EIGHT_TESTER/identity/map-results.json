@@ -1,0 +1,502 @@
+{
+  "scope": "STATIC_IDENTITY_REFERENCE_ONLY",
+  "execution_authorized": false,
+  "mt5_runs": 0,
+  "references": {
+    "v1.1": {
+      "bytes": 76,
+      "sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "canonical": "TB_MAGIC_MAP_V1\nS1=6101\nS2=6201\nS3=6301\nS4=6401\nS5=6501\nS6=6601\nS7=26082152\n"
+    },
+    "v1.2": {
+      "bytes": 84,
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "canonical": "TB_MAGIC_MAP_V2\nS1=6101\nS2=6201\nS3=6301\nS4=6401\nS5=6501\nS6=6601\nS7=26082152\nS8=6801\n"
+    }
+  },
+  "passed": 60,
+  "matching_maps": 5,
+  "rejected_maps": 55,
+  "rows": [
+    {
+      "id": "legacy_seven_control",
+      "contract": "v1.1",
+      "decision": "MATCH",
+      "reason": "REGISTERED_IDENTITY",
+      "sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "bytes": 76
+    },
+    {
+      "id": "legacy_extra_S8",
+      "contract": "v1.1",
+      "decision": "REJECT",
+      "reason": "UNEXPECTED_ID",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "legacy_with_v2_hash",
+      "contract": "v1.1",
+      "decision": "REJECT",
+      "reason": "POLICY_HASH_MISMATCH",
+      "sha256": "4f399760e585925f19469972e8cd2a27b00515533c718acaff2298f54e08a5ce",
+      "bytes": 76
+    },
+    {
+      "id": "eight_ids",
+      "contract": "v1.2",
+      "decision": "MATCH",
+      "reason": "REGISTERED_IDENTITY",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "reversed_keys",
+      "contract": "v1.2",
+      "decision": "MATCH",
+      "reason": "REGISTERED_IDENTITY",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "unique_escape",
+      "contract": "v1.2",
+      "decision": "MATCH",
+      "reason": "REGISTERED_IDENTITY",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "extra_non_conflicting_ids",
+      "contract": "v1.2",
+      "decision": "MATCH",
+      "reason": "REGISTERED_IDENTITY",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "v2_missing_S8",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "MISSING_ID",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "v2_missing_S7",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "MISSING_ID",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "v2_ninth_id",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "UNEXPECTED_ID",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "lowercase",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "UNEXPECTED_ID",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "padded_key",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "UNEXPECTED_ID",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "suffix_whitespace",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "UNEXPECTED_ID",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "zero_width_key",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "UNEXPECTED_ID",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "embedded_zero",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "UNEXPECTED_ID",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "duplicate_key",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "DUPLICATE_KEY",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "duplicate_changed",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "DUPLICATE_KEY",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "duplicate_escaped",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "DUPLICATE_KEY",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "escaped_first",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "DUPLICATE_KEY",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "duplicate_S1_before_missing_S8",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "DUPLICATE_KEY",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "duplicate_magic_S8_S7",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "DUPLICATE_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "duplicate_magic_S8_S4",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "DUPLICATE_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "quoted",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "zero",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "negative",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "fraction",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "exponent",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "overflow",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "null_value",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "bool_value",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "object_value",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "array_value",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_MAGIC",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "leading_zero",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_JSON",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "plus",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_JSON",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "comment",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_JSON",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "trailing_comma",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_JSON",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "more_json",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_JSON",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "truncated",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_JSON",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "bom_raw",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_JSON",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "array_root",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "NOT_OBJECT",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "known_intraday",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "KNOWN_CONFLICT",
+      "sha256": "4bc6342ae8c163d825c9a818713acad57028a42e2ed45b17fcc2c1f3b66a4567",
+      "bytes": 88
+    },
+    {
+      "id": "known_swing",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "KNOWN_CONFLICT",
+      "sha256": "7731c34a683e6606d645417837f452f686dfeaccef14dad38a26e0d586c93634",
+      "bytes": 88
+    },
+    {
+      "id": "other_uses_S8",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "KNOWN_CONFLICT",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "other_uses_S4",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "KNOWN_CONFLICT",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "malformed_known",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_KNOWN_LIST",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "operator_edits_map_only",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "POLICY_HASH_MISMATCH",
+      "sha256": "e4d510e288ba157fa1260b7d71d3d5415075f99e643ca721b27d998d13f42500",
+      "bytes": 84
+    },
+    {
+      "id": "operator_edits_S8_and_hash",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "UNREGISTERED_MAPPING",
+      "sha256": "e4d510e288ba157fa1260b7d71d3d5415075f99e643ca721b27d998d13f42500",
+      "bytes": 84
+    },
+    {
+      "id": "operator_edits_S7_and_hash",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "UNREGISTERED_MAPPING",
+      "sha256": "44a0e2a653da264321a22dd0be9257fb29e7f2cc80ea6da36571a352770ab952",
+      "bytes": 84
+    },
+    {
+      "id": "operator_swaps_ids_and_hash",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "UNREGISTERED_MAPPING",
+      "sha256": "9d5890662a5e76eaa4b1257b4e704d4fd778c16659c881979425952d3a6495d1",
+      "bytes": 84
+    },
+    {
+      "id": "v2_wrong_digest_legacy",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "POLICY_HASH_MISMATCH",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "v2_wrong_digest_oldhead",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "POLICY_HASH_MISMATCH",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "v2_wrong_digest_noLF",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "POLICY_HASH_MISMATCH",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "v2_wrong_digest_crlf",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "POLICY_HASH_MISMATCH",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "v2_wrong_digest_bom",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "POLICY_HASH_MISMATCH",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "v2_wrong_digest_NUL",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "POLICY_HASH_MISMATCH",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "hash_uppercase",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_HASH_SYNTAX",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "hash_whitespace",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "INVALID_HASH_SYNTAX",
+      "sha256": "e09d68cc5115f0d33cd9db85c0de95060eda7e69338eec9d0442af394b0755bd",
+      "bytes": 84
+    },
+    {
+      "id": "version_unknown",
+      "contract": "v1.3",
+      "decision": "REJECT",
+      "reason": "UNSUPPORTED_VERSION",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "demo_blocked",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "TESTER_ONLY",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "live_blocked",
+      "contract": "v1.2",
+      "decision": "REJECT",
+      "reason": "TESTER_ONLY",
+      "sha256": null,
+      "bytes": null
+    }
+  ]
+}

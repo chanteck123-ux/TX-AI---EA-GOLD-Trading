@@ -1,0 +1,26 @@
+{
+  "id": "T8_R5_LIMIT",
+  "stage": "ENGINEERING_12_OF_12",
+  "parent": "4e3e7e243a12cdcc44dbf3516c1bc59fa1683578",
+  "source_base": "5b7197ccdceadec9dc1f0b0021eec0cba6c81c85",
+  "change": "INJECTION only. Keep all six R4 headers byte-identical. Simulate complete use of the two percent entry risk allowance only at the eight-way admission adapter. No S8 or S7 signals.",
+  "strategy": "S4",
+  "set": "native/eight_inputs/S4_ON.set",
+  "period": "SMOKE",
+  "from": "2026.06.01",
+  "to_exclusive": "2026.06.02",
+  "model": 4,
+  "requested_delay_ms": 250,
+  "initial_usd": 500,
+  "leverage": 1000,
+  "control": "R4 S4 June (same first day), unchanged shared headers",
+  "expected": [
+    "at least one distinct S4 signal reaches the shared admission guard",
+    "map OPEN, identity and ownership self-checks pass",
+    "decision_log records TOTAL_RISK and used=2.0000 with a positive additional percentage",
+    "zero reservations, zero submitted orders, zero deals, zero closed positions, no profit or equity drawdown",
+    "preserve state, hashes, journal, protected tester settings and restore terminal"
+  ],
+  "scope": "Synthetic capacity test only. No actual second position, portfolio return, genuine multi-strategy or production approval.",
+  "promotion": false
+}

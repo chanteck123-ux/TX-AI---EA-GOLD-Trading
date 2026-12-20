@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "family": "S4_GOLD_M5_VFI",
+  "revision": 1,
+  "use": "DEVELOPMENT_DIAGNOSTIC_ONLY",
+  "strategy": "S4",
+  "role": "DIRECTION_CONFIRMATION_AFTER_M5_BREAKOUT",
+  "inputs": {
+    "repo": "chanteck123-ux/gsm-mt5-indicators",
+    "revision": "c1a0021f2a6db562f9e791e620c08352a743e6ca",
+    "indicator": "Volume_Flow_Indicator_MT5",
+    "mq5_sha256": "a44356cdddf4f9eacc625fbf65995cd84b33695954eb0e97e0c80a14b612ac0e",
+    "ex5_sha256": "567d075f86a5a8798a766b7f0747d710300c8f5172f2e8ed3394ce0e589db9aa",
+    "buffers": {
+      "V": 0,
+      "EMA": 1
+    },
+    "params": {
+      "VFILength": 130,
+      "Coefficient": 0.2,
+      "MaxVolumeCoefficient": 2.5,
+      "SignalLength": 5,
+      "SmoothVFI": false,
+      "VolumeMode": 0
+    },
+    "timeframe": "M5",
+    "asof": "CLOSED_AT_TRIGGER_FIRST_EMIT",
+    "volume": "TICK",
+    "missing": "NO_NEW_RISK_REPORT_SEPARATELY",
+    "direction": "d=+1 LONG, -1 SHORT"
+  },
+  "components": [
+    {
+      "id": "S4_DELTA_v1",
+      "parent": null,
+      "rule": "d * (V[t] - EMA[t]) > 0",
+      "question": "成交量动能与突破方向一致时放行。",
+      "state": "BASELINE_ONLY"
+    },
+    {
+      "id": "S4_REMOVE_v1",
+      "parent": "S4_DELTA_v1",
+      "rule": "NO_VFI_GATE",
+      "question": "其他条件不变，移除 VFI 后承担了多少额外风险，又恢复了哪些机会？",
+      "state": "PROPOSED"
+    },
+    {
+      "id": "S4_ZERO_v1",
+      "parent": "S4_DELTA_v1",
+      "rule": "d * V[t] > 0",
+      "question": "成交量方向与突破同向，能否比短期差值更稳定？",
+      "state": "PROPOSED"
+    },
+    {
+      "id": "S4_CHANGE_v1",
+      "parent": "S4_DELTA_v1",
+      "rule": "d * ((V[t]-EMA[t]) - (V[t-1]-EMA[t-1])) > 0",
+      "question": "相邻有效闭柱的变化量是否更早确认动能？需要完整连续数据。",
+      "state": "NEEDS_ADJACENT_CLOSED_BARS"
+    },
+    {
+      "id": "S4_RANDOM_v1",
+      "parent": "S4_DELTA_v1",
+      "rule": "SEEDED_GATE_TRAIN_ONLY",
+      "question": "同一基础机会中，因子带来的价值是否高于相近通过率的随机筛选？",
+      "state": "NEEDS_FROZEN_SEEDS_TRAIN_RATE_AND_BUDGET"
+    }
+  ],
+  "risks": [
+    "SAMPLE_SELECTION",
+    "TIME_LEAKAGE",
+    "COST_AND_CAPACITY",
+    "DUPLICATE_TRIALS"
+  ],
+  "execution": "NONE"
+}

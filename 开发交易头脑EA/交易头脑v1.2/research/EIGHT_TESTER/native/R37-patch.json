@@ -1,0 +1,54 @@
+{
+  "study": "S4_ENTRY_RESERVE_01",
+  "base": "5b7197ccdceadec9dc1f0b0021eec0cba6c81c85",
+  "base_core_sha256": "75a8bfc3676e07975ad635478d09838f328d3976eec377a7899ef887490afaa7",
+  "author": "Claude Code",
+  "scope": "TESTER_ONLY",
+  "changes": [
+    {
+      "line": 62,
+      "op": "after",
+      "code": "input int InpS4EntryReserveTicks=2; // S4 下单前进场侧预留 Tick，仅登记 2（对照）或 4；止损侧仍用 InpSlippageReserveTicks"
+    },
+    {
+      "line": 258,
+      "op": "replace",
+      "code": " parameter_dump+=\"|S4EntryReserveTicks=\"+IntegerToString(InpS4EntryReserveTicks)+\"|\"+EightConfig();"
+    },
+    {
+      "line": 2736,
+      "op": "replace",
+      "code": "bool InitialRisk(int dir,double volume,double entry,double sl,double &risk,bool stress_entry=false,int sid=-1){"
+    },
+    {
+      "line": 2737,
+      "op": "replace",
+      "code": " double p=0,t=TickSize()*InpSlippageReserveTicks,te=(stress_entry?TickSize()*(sid==3?InpS4EntryReserveTicks:InpSlippageReserveTicks):0.0);"
+    },
+    {
+      "line": 2738,
+      "op": "replace",
+      "code": " if(!ProfitAt(_Symbol,dir,volume,entry+dir*te,sl-dir*t,p))return false;"
+    },
+    {
+      "line": 3047,
+      "op": "replace",
+      "code": " if(sl<=0||!InitialRisk(dir,volume,entry,sl,risk,true,sid)){g_risk_reason=\"OWN_PENDING_RISK_UNKNOWN\";continue;}g_initial_risk+=risk;g_equity_risk+=risk;"
+    },
+    {
+      "line": 3094,
+      "op": "replace",
+      "code": " if(!LegalVolume(minvol)||!InitialRisk(s.dir,minvol,entry,sl,unit,true,s.sid)||unit<=0){why=\"RISK_CALC_FAILED\";return false;}"
+    },
+    {
+      "line": 3106,
+      "op": "replace",
+      "code": " if(!InitialRisk(s.dir,volume,entry,sl,risk,true,s.sid)||risk>budget+1e-8){why=\"SINGLE_TRADE_RISK_EXCEEDED\";return false;}"
+    },
+    {
+      "line": 3332,
+      "op": "after",
+      "code": " if(InpSlippageReserveTicks!=2||(InpS4EntryReserveTicks!=2&&InpS4EntryReserveTicks!=4))return INIT_PARAMETERS_INCORRECT;"
+    }
+  ]
+}

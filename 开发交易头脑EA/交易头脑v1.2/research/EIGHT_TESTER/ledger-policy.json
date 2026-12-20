@@ -1,0 +1,33 @@
+{
+  "id": "S7_ADMISSION_SCOPE_01",
+  "study": "R39",
+  "scope": "TESTER_ONLY_GIVEN_COUNTERS",
+  "source_baseline": "R4",
+  "author": "Claude Code",
+  "budget": {
+    "scheduled_runs": 1,
+    "optimizations": 0
+  },
+  "builds": {
+    "R8": {
+      "local_source": "8a39ac26439ceab141e82fcf0c43f53b1c3647b6",
+      "bridge": "44BBAA4D9B37630C8456FB101224A0C00C1125E8CD8CAEF64AF4D3213542373D",
+      "set": "8369FA2DB0BE3CC8633724BC6B23F89E63C0F57D9C41BE5813EA773F38139C90"
+    }
+  },
+  "run_id": "T8_R8_S7_SMOKE",
+  "settings": "native/eight_inputs/legacy.set",
+  "test": "One June 1 2026 GOLD M5 replay with legacy seven-ID map. Six unchanged R4 files. 500 USD, leverage 1:1000, Model 4, 250 ms. S7 real route disabled, only copies of eight-route admission config enabled in pure startup tests.",
+  "require": [
+    "12 synthetic states x 8 strategies evaluated, marker S7_SCOPE_SELFTEST_OK exactly once before TB8_INIT_OK",
+    "E8_MAP_TEST 50/50",
+    "legacy map gate closed, at least one denial, zero reservation, zero orders, zero deals, zero positions, no profit and drawdown",
+    "unchanged real S7 disable switch and no live permission",
+    "original source, build, effective parameters, report, journals and restored settings verified"
+  ],
+  "except": [
+    "no account history integration, order cancellation, persistent setup ledger or live route",
+    "no S4/S8 parity or performance claim"
+  ],
+  "promotion": false
+}

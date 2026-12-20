@@ -72,10 +72,11 @@
     "criteria_id": null
   },
   "score_policy": {
+    "weight_version": "V12_PF35_20261215",
     "weights": {
-      "net_profit_usd": 35,
-      "relative_equity_drawdown": 25,
-      "native_mt5_pf": 20,
+      "native_mt5_pf": 35,
+      "net_profit_usd": 25,
+      "relative_equity_drawdown": 20,
       "complete_trades": 10,
       "cost_usd_per_round_turn_standard_lot": 10
     },

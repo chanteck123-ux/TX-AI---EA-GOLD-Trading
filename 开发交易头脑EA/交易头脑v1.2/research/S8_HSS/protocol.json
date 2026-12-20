@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "registered_local_date": "2026-12-16",
+  "strategy": "S8_HSS",
+  "scope": "OFFLINE_SIGNAL_DIAGNOSTIC_ONLY",
+  "image_sha256": "997e372fbb9ccd98626aa9648899f984fc04b93acae33f6f1184ce7fc9cc06ec",
+  "origin": "USER_SUPPLIED_OWNERSHIP_UNCONFIRMED",
+  "symbol": "GOLD",
+  "platform": "CSharp_offline",
+  "data_role": "USED_DEVELOPMENT_ONLY",
+  "execution": false,
+  "magic": null,
+  "account_risk_change": false,
+  "volume_source": "tick_volume",
+  "compare": "current >= max(previous N closed bars), excluding current",
+  "order": [
+    "M5",
+    "M15"
+  ],
+  "variants": [
+    1,
+    2,
+    3
+  ],
+  "signal_diagnostic_cells": 12,
+  "runs_per_engine_for_trades": 0,
+  "scoring": "N/A",
+  "tuning_after_observation": false,
+  "engineering_choices": {
+    "ema_period": 100,
+    "ema_price": "ordinary_close",
+    "doji_max_body_fraction": 0.1,
+    "wick_tolerance_ticks": 0,
+    "pivot_left_right": 2,
+    "buffer_ticks": 1,
+    "price_tick_size": 0.01,
+    "planned_rr": 1,
+    "matching_color": "preference_only",
+    "session_gap": "no signal if recent pullback, volume or trigger includes time gap",
+    "warmup": "inside each month only"
+  },
+  "source_bars": {
+    "M5": "293fd899dedea3c68a2e15caffd1c9acf2c7d9e32ce9a93b9c310ded54ca0312",
+    "M15": "b62ad8cd5ac815ececec69f9c8e4af2cdd742bb14d15ea784d2fccb43f0e580e"
+  },
+  "ema_reference": {
+    "commit": "c1a0021f2a6db562f9e791e620c08352a743e6ca",
+    "name": "EMA_20_50_100_200_MT5",
+    "buffer": 2,
+    "source_sha256": "7c69a5ffb8b108a7072aa0a0522cc1b2a4593401d40983ab742ffc7979563b1f",
+    "ex5_sha256": "977efc81263bf78ea3d8b73da860c45cb9e9c759f6067aeb45f535bfbf9cc171"
+  },
+  "inputs": [
+    {
+      "tf": "M5",
+      "month": "2026-06",
+      "input": "M5-06.csv",
+      "sha256": "d8607d9ff87ccf9544bb43ca266ff6f9c5a1948f40c657bd8ab501a70c4a4104",
+      "rows": 6023
+    },
+    {
+      "tf": "M5",
+      "month": "2026-08",
+      "input": "M5-08.csv",
+      "sha256": "f8a39adc1dc2dbe5cbd8c9982403e8191dd52a1c9ac7ccc6a8d3e8fb972b1fd0",
+      "rows": 5796
+    },
+    {
+      "tf": "M15",
+      "month": "2026-06",
+      "input": "M15-06.csv",
+      "sha256": "4ba5b0e7919c3e0e49d00b10d2545c8dcac9dc2a807a5d532b150a99f48e0340",
+      "rows": 2008
+    },
+    {
+      "tf": "M15",
+      "month": "2026-08",
+      "input": "M15-08.csv",
+      "sha256": "8c4913f17e04d3335d49d8bc76b765b98c26ddd195214e18444f5ccfccdc79f2",
+      "rows": 1932
+    }
+  ]
+}

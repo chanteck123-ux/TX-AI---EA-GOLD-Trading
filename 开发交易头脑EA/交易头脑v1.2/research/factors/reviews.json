@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "family": "S4_GOLD_M5_VFI",
+  "primary_metric": "matched_cost_adjusted_net_usd_vs_control_250ms",
+  "reviews": []
+}
