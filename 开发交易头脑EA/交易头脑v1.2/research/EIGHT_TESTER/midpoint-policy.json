@@ -1,0 +1,66 @@
+{
+  "id": "S4_MIDPOINT_01",
+  "base_git": "74d64e0790b6f5cb2cf1571e7eb823860832ecce",
+  "scope": "TESTER_ONLY_USED_DEVELOPMENT",
+  "query": "Is the intermediate 5 percent sizing reserve sufficient to retain R10 overrun counts while reducing missed opportunities? The two months have already been used for tuning. No performance selection across three levels.",
+  "budget": {
+    "arms": 1,
+    "months_per_arm": 2,
+    "scheduled_runs": 2,
+    "optimizations": 0,
+    "chronology": "After R9 and R10. JUNE then AUG. No automatic retries."
+  },
+  "only": "GOLD S4 VFI ON M5",
+  "off": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "usd_per_month": 500,
+  "leverage": 1000,
+  "model": 4,
+  "delay_ms": 250,
+  "months": [
+    "2026-06",
+    "2026-08"
+  ],
+  "risk_pct": 2,
+  "total_pct": 2,
+  "stop_reserve_ticks": 2,
+  "break_even_trigger_R": 1.25,
+  "InpResetEmergencyLock": false,
+  "emergency": "Maintain lock until end of window. Record halt and censor subsequent trading. No reset.",
+  "builds": {
+    "R11": {
+      "entry_ticks": 2,
+      "headroom_pct": 5,
+      "local_source": "592b8d5230ab1aeb0a309eb9fc13c167b1ffa0bb",
+      "core": "F30546355F7BFD0A99FF51312C2ECFF85DF3099690349706FD9DB349274A901E",
+      "set": "F3B8EA02FEED50A2244F43A86F304A7B63727996ECDD698EE9B3BA2F690C3E1F"
+    }
+  },
+  "reference": [
+    "R9",
+    "R10"
+  ],
+  "control_streams": [
+    "orders_audit",
+    "deals",
+    "deal_times",
+    "complete_trades",
+    "execution_errors",
+    "decision_log"
+  ],
+  "analysis": "Pair by original setup and report retiming, quantity, loss budget, stop distance and common/one-sided opportunity attribution. Require identical pre-gate opportunities. No independent OOS.",
+  "decision": "Retain R4. Consider further review only if each month's overrun count is no higher than R10, total overruns improve over R9, each month's net and PF are at least R9 and neither absolute nor relative equity drawdown exceeds R9. No emergency halt or unexplained protection loss. Report matched cost, timing, quantity and sample separately. Never auto-promote.",
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "live": false,
+  "sizing": "R10 unchanged except allow and default 5 percent holdback. Hard budget on fills still uses min of three hard constraints; two tick entry and two tick stop reserves.",
+  "timing": "Require broker position or closed history evidence, match request by id with old SL/TP and DEAL_TIME_MSC. Distinguish confirmed change, rejection, already closed, unresolved. Keep open ambiguous pending separate.",
+  "reference_sha256": "048afe782bdb922dad1137fccd82d8c3b9cef0254dccf0ef55c5eea92eddc9fa"
+}

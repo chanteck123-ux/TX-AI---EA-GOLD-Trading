@@ -1,0 +1,17 @@
+{
+  "base": "2f5c147d741f5271df52bfcd76f783fc7c6c708e",
+  "scope": "TESTER_ONLY",
+  "author": "Claude Code",
+  "changes": [
+    {
+      "line": 63,
+      "was": "input int InpS4HeadroomPct=10; // R40 仅 Tester：S4 计算仓量时保留的可动用额度百分比，只登记 0（等价对照）或 10",
+      "code": "input int InpS4HeadroomPct=5;"
+    },
+    {
+      "line": 3346,
+      "was": "if(InpS4HeadroomPct!=0&&InpS4HeadroomPct!=10)return INIT_PARAMETERS_INCORRECT;",
+      "code": "if(InpS4HeadroomPct!=0&&InpS4HeadroomPct!=5&&InpS4HeadroomPct!=10)return INIT_PARAMETERS_INCORRECT;"
+    }
+  ]
+}
