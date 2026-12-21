@@ -59,7 +59,11 @@ function Read-Build([string]$root,[string]$sha,[string]$label){
     if($label -ceq 'CONTROL'){
         Confirm-Evidence ($proof.source_sha256 -ieq $identity.source_sha256 -and $policy.id -ceq 'R41_BASE') 'I18 source changed'
     }else{
-        Confirm-Evidence ($policy.id -ceq 'R41' -and $proof.source_sha256 -ine $identity.source_sha256 -and
+        $allowed=@{
+            R41='8A492FCD1D284F1F7C0DD1B33A2A8A05D1AEA5F5507C3225192E9121F08ECA88'
+            R43='F686C33DF56BBE7609D89728115CDA90BC89A8A5B1E5124D8FA11D931FAB3996'
+        }
+        Confirm-Evidence ($allowed.ContainsKey($policy.id) -and $sha -ieq $allowed[$policy.id] -and $proof.source_sha256 -ine $identity.source_sha256 -and
             $policy.control_policy -ieq '6EF8AB8F18E3D5B93CEF1D5E86E1E6AF81840B6FFC1B9432F630D3AFCA4EADC0' -and
             (!$Control -or $policy.control_policy -ieq $ControlPolicySha)) 'R41 policy and control'
     }

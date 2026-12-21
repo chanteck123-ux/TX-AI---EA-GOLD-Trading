@@ -1,0 +1,54 @@
+{
+  "id": "R43",
+  "scope": "S7_TESTER_ONLY",
+  "role": "S7_HISTORY_CONSISTENCY_TESTER",
+  "candidate": {
+    "expert": "TB_S7_R41_HIST",
+    "source_sha256": "3cb83c1c213d49ce1a3b4663f3207545dd6a8f690b00ec422211628bc2bac28d"
+  },
+  "budget": {
+    "compile": 1,
+    "native": 2,
+    "optimization": 0
+  },
+  "symbol": "GOLD",
+  "period": "M5",
+  "currency": "USD",
+  "leverage": 1000,
+  "model": 4,
+  "months": {
+    "JUNE": {
+      "from_date": "2026.06.01",
+      "to_date": "2026.07.01",
+      "deposit": 500,
+      "execution_delay_ms": 250
+    },
+    "AUG": {
+      "from_date": "2026.08.01",
+      "to_date": "2026.09.01",
+      "deposit": 500,
+      "execution_delay_ms": 250
+    }
+  },
+  "settings": "I18 defaults retained. R41 attaches after existing protection and before S7 admission. No supplemental risk. Legacy day lock retained.",
+  "hypothesis": "Frozen attributes at completion should preserve all 76 prior setup bindings, net cents, daily counts, execution and protection. Require no R41_CHANGED marker, no unresolved or lock blocks and unchanged 6410 control. An isolated corruption injection requires its own registration.",
+  "local_driver": "Run-S7Study.ps1",
+  "runner": "CCD95A9AFCCB9D509D1DE851B18CBCABA1628F058208DCAD15D682D468672293",
+  "driver_origin": "44be3dc9b79d1be7bdb23f257338d16a3ea0c6d9f0ffba8075fe258f690376f2",
+  "compiler": "197DC3A0BF13409832EFC229530C9D834E8259C75EA31ADBDF989901FB704B01",
+  "terminal": "FD9BBF7214ED3583C49AF6816F243FF68245C1754E054B7A3DFB7B82E544CD82",
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "oos": false,
+  "live": false,
+  "control_policy": "6EF8AB8F18E3D5B93CEF1D5E86E1E6AF81840B6FFC1B9432F630D3AFCA4EADC0",
+  "unproven": [
+    "persistence",
+    "actual broker corrections",
+    "mixed portfolios",
+    "ownership and pending cancellation",
+    "sixth close on real market history",
+    "multi-fill lifecycle"
+  ],
+  "prior_policy": "8A492FCD1D284F1F7C0DD1B33A2A8A05D1AEA5F5507C3225192E9121F08ECA88"
+}

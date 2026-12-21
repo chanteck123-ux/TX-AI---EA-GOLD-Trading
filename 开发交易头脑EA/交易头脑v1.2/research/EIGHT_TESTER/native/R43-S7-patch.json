@@ -1,0 +1,43 @@
+{
+  "author": "Claude Code",
+  "scope": "S7_TESTER_ONLY",
+  "base": "7d5ed96172d0d3b41c8acc2beb02961342ab9150261ac6e2c805565c6de54e71",
+  "changes": [
+    {
+      "line": 9,
+      "op": "after",
+      "was": "long g41CD[],g41CN[]; // 已完结 Setup：最后平仓服务器日、净额美分",
+      "code": "string g41Sig[]; // R43：每个绑定的指纹，随 Setup 结清后冻结"
+    },
+    {
+      "line": 66,
+      "op": "replace",
+      "was": "      if(g41Done[b]){if(MathAbs(xv[b]-ev[b])>1e-8)R41Fail(\"DONE_CHANGED\");continue;}",
+      "code": "      // R43：原分支只比量差，已结清绑定移到第 69 行之后按冻结指纹复核"
+    },
+    {
+      "line": 69,
+      "op": "after",
+      "was": "      double fv=HistoryOrderGetDouble(o,ORDER_VOLUME_INITIAL)-HistoryOrderGetDouble(o,ORDER_VOLUME_CURRENT);",
+      "code": "      string s=IntegerToString(ps[b])+\"/\"+DoubleToString(ev[b],8)+\"/\"+DoubleToString(xv[b],8)+\"/\"+DoubleToString(fv,8)+\"/\"+IntegerToString(ct[b])+\"/\"+IntegerToString(lt[b])+\"/\"+IntegerToString(st)+(term?\"T\":\"F\"); // 仓位/入场量/出场量/订单成交量/现金美分/最后平仓秒/订单状态与终态\n      if(g41Done[b]){if(s!=g41Sig[b]){if(g41Stick==\"\")Print(\"R41_CHANGED|order=\",IntegerToString((long)o),\"|was=\",g41Sig[b],\"|now=\",s);R41StickSet(\"DONE_CHANGED\");}continue;} // 整笔消失、换仓位、后补费用或改平仓时间都黏性拒绝；已计入的计数不回改\n      g41Sig[b]=s;"
+    },
+    {
+      "line": 78,
+      "op": "replace",
+      "was": "      if(g41Done[b]||!cp[b])continue;",
+      "code": "      if(g41Bad!=\"\"||g41Done[b]||!cp[b])continue; // R43：任何未解决期间不新增结算"
+    },
+    {
+      "line": 115,
+      "op": "after",
+      "was": "      g41K[n]=g41Key;g41O[n]=order;g41Done[n]=false;",
+      "code": "      ArrayResize(g41Sig,n+1);g41Sig[n]=\"\";"
+    },
+    {
+      "line": 124,
+      "op": "after",
+      "was": "   ArrayResize(g41K,0);ArrayResize(g41O,0);ArrayResize(g41Done,0);ArrayResize(g41CK,0);ArrayResize(g41CD,0);ArrayResize(g41CN,0);",
+      "code": "   ArrayResize(g41Sig,0);"
+    }
+  ]
+}
