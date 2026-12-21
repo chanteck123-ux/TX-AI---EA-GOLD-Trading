@@ -1,0 +1,53 @@
+{
+  "id": "R41",
+  "scope": "S7_TESTER_ONLY",
+  "role": "SETUP_BOUND_S7_SERVER_LEDGER_DEVELOPMENT",
+  "candidate": {
+    "expert": "TB_S7_R41",
+    "source_sha256": "7d5ed96172d0d3b41c8acc2beb02961342ab9150261ac6e2c805565c6de54e71"
+  },
+  "budget": {
+    "compile": 1,
+    "native": 2,
+    "optimization": 0
+  },
+  "symbol": "GOLD",
+  "period": "M5",
+  "currency": "USD",
+  "leverage": 1000,
+  "model": 4,
+  "months": {
+    "JUNE": {
+      "from_date": "2026.06.01",
+      "to_date": "2026.07.01",
+      "deposit": 500,
+      "execution_delay_ms": 250
+    },
+    "AUG": {
+      "from_date": "2026.08.01",
+      "to_date": "2026.09.01",
+      "deposit": 500,
+      "execution_delay_ms": 250
+    }
+  },
+  "settings": "I18 defaults retained. R41 attaches after existing protection and before S7 admission. No supplemental risk. Legacy day lock retained.",
+  "hypothesis": "Single-instance ledger can reproduce every observed closed setup on Build 6410. Require a unique order association to the full closed-bar setup, final USD cents, daily win/loss/zero and exact control alignment for both months. Unmatched, unresolved or lost protective events require investigation. No automatic promotion.",
+  "local_driver": "Run-S7Study.ps1",
+  "runner": "CCD95A9AFCCB9D509D1DE851B18CBCABA1628F058208DCAD15D682D468672293",
+  "driver_origin": "44be3dc9b79d1be7bdb23f257338d16a3ea0c6d9f0ffba8075fe258f690376f2",
+  "compiler": "197DC3A0BF13409832EFC229530C9D834E8259C75EA31ADBDF989901FB704B01",
+  "terminal": "FD9BBF7214ED3583C49AF6816F243FF68245C1754E054B7A3DFB7B82E544CD82",
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "oos": false,
+  "live": false,
+  "control_policy": "6EF8AB8F18E3D5B93CEF1D5E86E1E6AF81840B6FFC1B9432F630D3AFCA4EADC0",
+  "unproven": [
+    "restart",
+    "late changes to history or charges",
+    "order cancellation",
+    "combined executor",
+    "sixth close on native data",
+    "incomplete and split fills"
+  ]
+}
