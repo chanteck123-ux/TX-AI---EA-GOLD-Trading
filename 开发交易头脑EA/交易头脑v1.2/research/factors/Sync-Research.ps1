@@ -64,7 +64,20 @@ foreach($month in 'JUNE','AUG'){
 . "$PSScriptRoot/Review-Reserve.ps1"
 $trial=Get-FrozenEvidence '../EIGHT_TESTER/evidence/reserve-results.json' '1a626bb454aa010618829d24be08f7568ab2f78cf65cc65ea71f7e605ee8020c'
 $review=Get-ReserveDecision $trial
-foreach($item in $review.next){$s4Tasks.Add($item)}
+. "$PSScriptRoot/Review-Headroom.ps1"
+$sizing=Get-FrozenEvidence '../EIGHT_TESTER/evidence/headroom.json' '048afe782bdb922dad1137fccd82d8c3b9cef0254dccf0ef55c5eea92eddc9fa'
+$clock=Get-FrozenEvidence '../EIGHT_TESTER/evidence/clock.json' '141e08567d192071d7869fd4723922b820957699057e937dab7f1dbee3c702be'
+$headroom=Get-HeadroomDecision $sizing $clock
+foreach($month in 'JUNE','AUG'){
+    if($headroom.months[$month].matched -ne $attribution[$month].matched -or
+       $sizing.months[$month].control.trades -ne $rd.runs["T8_R4_S4_$month"].trades){throw 'Headroom baseline mismatch'}
+}
+# Keep the R6/R7 action list intact under reserve_comparison. The R9/R10 clock
+# study now accounts for the closure, with still-open requests a separate case.
+foreach($item in $review.next){
+    if($item -cne 'TRACE_POSITION_CLOSURE_DURING_PROTECTION_REQUEST'){$s4Tasks.Add($item)}
+}
+foreach($item in $headroom.next){$s4Tasks.Add($item)}
 if($on.safety_review -match '/EMERGENCY_EQUITY_STOP$'){$s4Tasks.Add('OFF_CONTROL_HALTED_TO_END_RESTART_UNVERIFIED')}
 $s8Tasks=[Collections.Generic.List[string]]::new()
 $d=$exec.distinct_by_period_trigger_direction
@@ -100,10 +113,11 @@ if($below.Count){$s8Tasks.Add('REVIEW_S8_SUB_ONE_R_FILL_WITHOUT_MOVING_INITIAL_S
 $noTrade=@($hss.pairs|Where-Object assessment -ceq 'NO_TRADE_IN_ONE_OR_BOTH').Count
 if($noTrade){$s8Tasks.Add('REQUIRE_NEW_DEVELOPMENT_OPPORTUNITIES_BEFORE_WINDOW_SELECTION')}
 $result=[ordered]@{
-    schema=4; role='USED_DEVELOPMENT_DIAGNOSTIC_ONLY'; evidence=$receipts
+    schema=5; role='USED_DEVELOPMENT_DIAGNOSTIC_ONLY'; evidence=$receipts
     score=$null; score_status='SCORE_TARGETS_UNSET'; weights=$on.weight_version
     S4=[ordered]@{candidate='S4_REMOVE_v1';runs=$on.completed;result=$on.economic_rule;state=$on.result
-        review_complete=$false;matched_attribution=$attribution;entry_reserve=$entry;reserve_comparison=$review;next=$s4Tasks.ToArray()}
+        review_complete=$false;matched_attribution=$attribution;entry_reserve=$entry;reserve_comparison=$review
+        headroom=$headroom;next=$s4Tasks.ToArray()}
     S8=[ordered]@{candidate=$hss.family;runs=$hss.completed;result=$hss.state;state='HOLD_FOR_DATA'
         distinct_triggers=$d.triggers;filled_opportunities=$d.closed;below_gross_one_R_at_fill=$below.Count
         no_trade_pairs=$noTrade;fixed_stop_audit=$reward;next=$s8Tasks.ToArray()}

@@ -1,5 +1,5 @@
 {
-  "schema": 4,
+  "schema": 5,
   "role": "USED_DEVELOPMENT_DIAGNOSTIC_ONLY",
   "evidence": {
     "paired/results.json": "166e1d0a70fb7459bf10cc7b90854bccbc943d8a77d0506d0152bf1616882da0",
@@ -8,7 +8,9 @@
     "../EIGHT_TESTER/evidence/match-vfi.json": "299f83c3185cc016e88845bac4dde9905c7ea430706bda889a9e8c9198c7b4ed",
     "../EIGHT_TESTER/evidence/entry-risk.json": "c295f541027f99ec07fd173bc74e3ad9e7f0a281b9d6608e601b1f60f63aefad",
     "../EIGHT_TESTER/evidence/R4-regression.json": "d20ae2395272c64ce583a9b50c22165eba402db3e0b0e70e49637b3390284c4f",
-    "../EIGHT_TESTER/evidence/reserve-results.json": "1a626bb454aa010618829d24be08f7568ab2f78cf65cc65ea71f7e605ee8020c"
+    "../EIGHT_TESTER/evidence/reserve-results.json": "1a626bb454aa010618829d24be08f7568ab2f78cf65cc65ea71f7e605ee8020c",
+    "../EIGHT_TESTER/evidence/headroom.json": "048afe782bdb922dad1137fccd82d8c3b9cef0254dccf0ef55c5eea92eddc9fa",
+    "../EIGHT_TESTER/evidence/clock.json": "141e08567d192071d7869fd4723922b820957699057e937dab7f1dbee3c702be"
   },
   "score": null,
   "score_status": "SCORE_TARGETS_UNSET",
@@ -123,13 +125,74 @@
       ],
       "promotion": false
     },
+    "headroom": {
+      "status": "RETAIN_R4_HOLD_R10",
+      "matched": 174,
+      "runs": 4,
+      "control_overruns": 5,
+      "candidate_overruns": 0,
+      "closed_during_request_across_runs": 2,
+      "months": {
+        "JUNE": {
+          "matched": 81,
+          "both_traded": 42,
+          "blocked_at_least_once": 25,
+          "eventually_traded": 20,
+          "never_traded_after_holdback": 5,
+          "changed_entry_time": 19,
+          "changed_volume": 5,
+          "delta": {
+            "net_usd": -30.14,
+            "equity_dd_usd": -4.3,
+            "equity_relative_pct": -0.34468196,
+            "native_pf": -0.12542965,
+            "trades": -6.0,
+            "matched_lots": -0.11,
+            "explicit_net_cost_usd": -0.78,
+            "explicit_net_cost_usd_per_lot": 0.18181818,
+            "overruns": -5
+          }
+        },
+        "AUG": {
+          "matched": 93,
+          "both_traded": 56,
+          "blocked_at_least_once": 17,
+          "eventually_traded": 17,
+          "never_traded_after_holdback": 0,
+          "changed_entry_time": 16,
+          "changed_volume": 4,
+          "delta": {
+            "net_usd": 7.17,
+            "equity_dd_usd": 7.8,
+            "equity_relative_pct": 0.71831349,
+            "native_pf": 0.06328751,
+            "trades": 1.0,
+            "matched_lots": -0.03,
+            "explicit_net_cost_usd": -0.16,
+            "explicit_net_cost_usd_per_lot": 0.10960821,
+            "overruns": 0
+          }
+        }
+      },
+      "next": [
+        "ACCOUNT_FOR_LATER_FILLS_AFTER_HEADROOM_REFUSAL",
+        "ISOLATE_VOLUME_AND_LOST_OPPORTUNITIES_BEFORE_REVISING_SIZING",
+        "TEST_OPEN_POSITION_UNCONFIRMED_MODIFICATION_SEPARATELY",
+        "VERIFY_EQUITY_MARKS_AT_RESERVATION_BEFORE_PROMOTION"
+      ],
+      "promotion": false,
+      "changes_live_config": false
+    },
     "next": [
       "RETAIN_CONTROL_JUNE",
       "RETAIN_CONTROL_AUG",
-      "TRACE_POSITION_CLOSURE_DURING_PROTECTION_REQUEST",
       "RECONCILE_RESIDUAL_FILL_OVERRUNS_AT_FIXED_RISK",
       "ATTRIBUTE_ENTRY_TIMING_AND_BUDGET_PATH_BEFORE_NEW_ARM",
       "RETAIN_R4_NO_PARAMETER_ROLLOUT",
+      "ACCOUNT_FOR_LATER_FILLS_AFTER_HEADROOM_REFUSAL",
+      "ISOLATE_VOLUME_AND_LOST_OPPORTUNITIES_BEFORE_REVISING_SIZING",
+      "TEST_OPEN_POSITION_UNCONFIRMED_MODIFICATION_SEPARATELY",
+      "VERIFY_EQUITY_MARKS_AT_RESERVATION_BEFORE_PROMOTION",
       "OFF_CONTROL_HALTED_TO_END_RESTART_UNVERIFIED"
     ]
   },

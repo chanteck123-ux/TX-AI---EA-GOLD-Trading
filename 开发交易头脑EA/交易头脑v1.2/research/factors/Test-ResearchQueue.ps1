@@ -24,12 +24,13 @@ try {
     foreach($folder in 'factors/paired','EIGHT_TESTER/evidence'){
         [void][IO.Directory]::CreateDirectory((Join-Path $root $folder))
     }
-    foreach($file in 'Sync-Research.ps1','Review-Factors.ps1','Review-Reserve.ps1','catalog.json','development.json','observations.json','reviews.json','../candidate.template.json'){
+    foreach($file in 'Sync-Research.ps1','Review-Factors.ps1','Review-Reserve.ps1','Review-Headroom.ps1','catalog.json','development.json','observations.json','reviews.json','../candidate.template.json'){
         Copy-Item -LiteralPath "$PSScriptRoot/$file" -Destination "$f/$file"
     }
     $paths='paired/results.json','../EIGHT_TESTER/evidence/hss.json','../EIGHT_TESTER/evidence/execution-review.json','../EIGHT_TESTER/evidence/match-vfi.json','../EIGHT_TESTER/evidence/R4-regression.json'
     $paths+='../EIGHT_TESTER/evidence/entry-risk.json'
     $paths+='../EIGHT_TESTER/evidence/reserve-results.json'
+    $paths+='../EIGHT_TESTER/evidence/headroom.json','../EIGHT_TESTER/evidence/clock.json'
     foreach($path in $paths){Copy-Item -LiteralPath "$PSScriptRoot/$path" -Destination "$f/$path"}
     $tool="$f/Sync-Research.ps1"
     $archive=Join-Path $root 'snapshots'
@@ -55,7 +56,35 @@ try {
     Confirm-Rejection {Get-ReserveDecision $study} 'promotion' 'No promotion'
     $study.months.JUNE.control.entry_ticks=4
     Confirm-Rejection {Get-ReserveDecision $study} 'mislabelled control' 'Unverified entry comparison'
-    Confirm-Queue ($q.schema -eq 4 -and $rows.Count -eq 4 -and ($rows|Measure-Object above_reserve -Sum).Sum -eq 71 -and
+    . "$f/Review-Headroom.ps1"
+    $sizing=Get-Content "$f/../EIGHT_TESTER/evidence/headroom.json" -Raw|ConvertFrom-Json -AsHashtable
+    $clock=Get-Content "$f/../EIGHT_TESTER/evidence/clock.json" -Raw|ConvertFrom-Json -AsHashtable
+    $h=$q.S4.headroom
+    Confirm-Queue ($h.status -ceq 'RETAIN_R4_HOLD_R10' -and $h.runs -eq 4 -and $h.matched -eq 174 -and
+        $h.control_overruns -eq 5 -and $h.candidate_overruns -eq 0 -and !$h.promotion -and !$h.changes_live_config) 'hold despite lower overruns'
+    Confirm-Queue ($h.months.JUNE.blocked_at_least_once -eq 25 -and $h.months.JUNE.eventually_traded -eq 20 -and
+        $h.months.JUNE.never_traded_after_holdback -eq 5 -and (Get-Cents $h.months.JUNE.delta.net_usd) -eq -3014) 'June holdbacks and net'
+    Confirm-Queue ($h.months.AUG.blocked_at_least_once -eq 17 -and $h.months.AUG.eventually_traded -eq 17 -and
+        (Get-Cents $h.months.AUG.delta.net_usd) -eq 717 -and (Get-Cents $h.months.AUG.delta.equity_dd_usd) -eq 780) 'August net and drawdown'
+    Confirm-Queue ($h.closed_during_request_across_runs -eq 2 -and
+        'TEST_OPEN_POSITION_UNCONFIRMED_MODIFICATION_SEPARATELY' -cin $q.S4.next -and
+        'TRACE_POSITION_CLOSURE_DURING_PROTECTION_REQUEST' -cnotin $q.S4.next) 'follow-up for open positions'
+    $clock.server_effective_ms=250
+    Confirm-Rejection {Get-HeadroomDecision $sizing $clock} 'invented server time' 'Headroom study outside scope'
+    $clock.server_effective_ms=$null
+    $case=$clock.months.T8_R9_S4_AUG.closed_instead[0]
+    $case.modification_confirmed=$true
+    Confirm-Rejection {Get-HeadroomDecision $sizing $clock} 'closed mislabelled as confirmed' 'Closed request timing mismatch'
+    $case.modification_confirmed=$false
+    $case.exit_msc++
+    Confirm-Rejection {Get-HeadroomDecision $sizing $clock} 'deal time drift' 'Closed request timing mismatch'
+    $case.exit_msc--
+    $sizing.decision='PROMOTE'
+    Confirm-Rejection {Get-HeadroomDecision $sizing $clock} 'sizing promotion' 'Headroom policy mismatch'
+    $sizing.decision=$h.status
+    $sizing.months.JUNE.candidate.sizing.max_planned_pct_of_logged_hard=91
+    Confirm-Rejection {Get-HeadroomDecision $sizing $clock} 'sizing cap' 'Unverified headroom comparison'
+    Confirm-Queue ($q.schema -eq 5 -and $q.evidence.Count -eq $paths.Count -and $rows.Count -eq 4 -and ($rows|Measure-Object above_reserve -Sum).Sum -eq 71 -and
         ($rows|Measure-Object covered -Sum).Sum -eq 60 -and ($rows|Measure-Object overruns -Sum).Sum -eq 11 -and
         ($rows|Measure-Object at_min_lot -Sum).Sum -eq 11) 'budget versus reserve'
     Confirm-Queue ((($rows|ForEach-Object {Get-Cents $_.net_on_overrun_trades_usd})|Measure-Object -Sum).Sum -eq -227) 'net overrun trades'

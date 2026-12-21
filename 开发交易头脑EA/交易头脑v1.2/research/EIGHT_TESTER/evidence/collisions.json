@@ -1,0 +1,78 @@
+{
+  "status": "RECONCILED_OFFLINE_SHARED_CAP_ONLY",
+  "bridge_sha256": "44bbaa4d9b37630c8456fb101224a0c00c1125e8cd8caef64af4d3213542373d",
+  "parallel_analysis_sha256": "93cb48d148d89c58b9d172389149d11f38dd7cb7ee18b51deee1d3561856d537",
+  "parallel_evidence_sha256": "dc191e5b92c7d61b03dcb2fc81fe9e4d335d5f3c7a549b15f9de4032680796d3",
+  "inputs": "Two same-quote-millisecond I18 RESERVED pairs from separate runs; no ordering inferred",
+  "capital_usd": 500,
+  "capital_basis": "Fixed min(equity,balance); no lot resizing as capital varies",
+  "portfolio_pct": 2,
+  "tolerance_percentage_points": 1E-06,
+  "reference_limit_usd": 10,
+  "assumptions": "Empty book per ordering. Both routes hypothetically enabled with available slots and all preceding checks passed. Count first planned risk once until second check.",
+  "exclusions": "Actual R8 routes remain restricted. No observed shared book, no inferred portfolio breach or order acceptance, no return estimate.",
+  "pairs": {
+    "S1+S4": {
+      "month": "2026-08",
+      "planned_sum_usd": 10.3200000000,
+      "permutations": [
+        {
+          "first": "S1",
+          "first_planned_usd": 5.1600000000,
+          "first_shared_cap": "PASS",
+          "second": "S4",
+          "second_planned_usd": 5.1600000000,
+          "in_flight_before_second_usd": 5.1600000000,
+          "second_shared_cap": "TOTAL_RISK",
+          "retained_after_both_checks_usd": 5.1600000000,
+          "minimum_fixed_capital_usd_cent_grid": 516.0,
+          "one_cent_below_rejected": true
+        },
+        {
+          "first": "S4",
+          "first_planned_usd": 5.1600000000,
+          "first_shared_cap": "PASS",
+          "second": "S1",
+          "second_planned_usd": 5.1600000000,
+          "in_flight_before_second_usd": 5.1600000000,
+          "second_shared_cap": "TOTAL_RISK",
+          "retained_after_both_checks_usd": 5.1600000000,
+          "minimum_fixed_capital_usd_cent_grid": 516.0,
+          "one_cent_below_rejected": true
+        }
+      ]
+    },
+    "S1+S6": {
+      "month": "2026-08",
+      "planned_sum_usd": 6.1400000000,
+      "permutations": [
+        {
+          "first": "S1",
+          "first_planned_usd": 3.0700000000,
+          "first_shared_cap": "PASS",
+          "second": "S6",
+          "second_planned_usd": 3.0700000000,
+          "in_flight_before_second_usd": 3.0700000000,
+          "second_shared_cap": "PASS",
+          "retained_after_both_checks_usd": 6.1400000000,
+          "minimum_fixed_capital_usd_cent_grid": 307.0,
+          "one_cent_below_rejected": true
+        },
+        {
+          "first": "S6",
+          "first_planned_usd": 3.0700000000,
+          "first_shared_cap": "PASS",
+          "second": "S1",
+          "second_planned_usd": 3.0700000000,
+          "in_flight_before_second_usd": 3.0700000000,
+          "second_shared_cap": "PASS",
+          "retained_after_both_checks_usd": 6.1400000000,
+          "minimum_fixed_capital_usd_cent_grid": 307.0,
+          "one_cent_below_rejected": true
+        }
+      ]
+    }
+  },
+  "native_runs": 0,
+  "combined_runtime_verified": false
+}

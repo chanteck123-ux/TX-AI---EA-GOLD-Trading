@@ -48,13 +48,24 @@ for($i=1;$i -le $Passes;$i++){
     Compare-Proof 'execution-review' (Read-Analysis 'Audit-Executions' @('-RunsRoot',$h8))
     Compare-Proof 'R4-regression' (Read-Analysis 'Check-Regression' @('-Lab',$Lab,'-Revision','R4'))
     Compare-Proof 'reserve-results' (Read-Analysis 'Audit-Reserve' @('-Lab',$Lab))
+    Compare-Proof 'headroom' (Read-Analysis 'Test-Headroom' @('-Lab',$Lab))
+    Compare-Proof 'clock' (Read-Analysis 'Test-ProtectionClock' @('-Lab',$Lab))
     Compare-Proof 'S7-scope' (Read-Analysis 'Audit-S7Scope' @('-Lab',$Lab))
     if($I18Package){
         Compare-Proof 'S7-ledger' (Read-Analysis 'Audit-S7Ledger' @('-Package',$I18Package))
+        Compare-Proof 'S7-identity' (Read-Analysis 'Test-S7Identity' @('-Package',$I18Package))
+        Compare-Proof 'parallel-overlap' (Read-Analysis 'Compare-Parallel' @('-Package',$I18Package,'-RunsRoot',$h8))
+        Compare-Proof 'collisions' (Read-Analysis 'Test-Collisions' @('-Package',$I18Package,'-Lab',$Lab))
+        Compare-Proof 'S7-native' (Read-Analysis 'Test-S7Native' @('-Package',$I18Package,'-Control',"$Lab/r41control",
+            '-ControlPolicySha','6EF8AB8F18E3D5B93CEF1D5E86E1E6AF81840B6FFC1B9432F630D3AFCA4EADC0','-Study',"$Lab/r41",
+            '-PolicySha','8A492FCD1D284F1F7C0DD1B33A2A8A05D1AEA5F5507C3225192E9121F08ECA88'))
     }
     $queue=& "$PSScriptRoot/Sync-Research.ps1" -Archive "$OutDir/queue"
     $q=$queue|ConvertFrom-Json
     [ordered]@{pass=$i;state='REPLAY_VERIFIED';S4=$s4.completed;S4_reserve=$q.S4.reserve_comparison.runs;
+        S4_headroom=$q.S4.headroom.runs;S4_overruns_after=$q.S4.headroom.candidate_overruns;protection_clock_checked=$true;
+        S7_identity_checked=[bool]$I18Package;parallel_overlay_checked=[bool]$I18Package;
+        S7_native_checked=[bool]$I18Package;collision_cap_checked=[bool]$I18Package;
         S7_history_checked=[bool]$I18Package;S7_admission_rechecked=$true;S8=$s8.completed;S4_next=$q.S4.state;S8_next=$q.S8.state;
         setups=$q.S8.distinct_triggers;filled=$q.S8.filled_opportunities;approval=$false;new_orders=0}|ConvertTo-Json -Compress
     break

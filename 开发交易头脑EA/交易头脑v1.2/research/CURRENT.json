@@ -1,17 +1,17 @@
 {
   "latest_research_snapshot": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "scope": "RESEARCH_BRANCH_ONLY",
-    "main_observed": "df21032f8cc8fee1d64e3873879b2557d8c5594f",
+    "main_observed": "2596a89fa0aa649e6c41ccc90a8a8c983c7ca41f",
     "published_contract": "v1.1",
     "published_blob": "630b5d999b14650fa0467f00c7b0a1ff9345aae9",
     "pr27": "MERGED_EDFDC1BB",
     "index_note": "Prior entries describe earlier milestones and their then-current gates. Formal release records are separate.",
     "interface_candidate": "v1.2 TESTER ONLY",
-    "implementation": "S4_AND_S8_SEPARATE_RUNS",
+    "implementation": "S4_S8_SEPARATE_RUNS_S7_STANDALONE_HISTORY_LEDGER",
     "implementation_limits": [
       "S1_S2_S3_S5_S6_SIGNAL_PORTS_PENDING",
-      "S7_REAL_DAILY_LEDGER_PENDING",
+      "S7_PERSISTENCE_CANCELLATION_AND_SHARED_ROUTE_PENDING",
       "EIGHT_WAY_NEW_ENGINE_REGRESSION_PENDING",
       "RESTART_PARTIAL_FILL_FAULT_INJECTION_PENDING"
     ],
@@ -29,14 +29,17 @@
       "s8_development": 12,
       "engineering_attempts": 12,
       "s8_repair_replays": 5,
-      "archived_native_receipts": 38,
+      "archived_native_receipts": 42,
+      "additional_separate_s7_runs": 4,
+      "s7_native_study_setups": 76,
       "failed_engineering_diagnostic": "T8_R3_BASE",
       "failed_compile_no_tester": "R2",
       "recovery_build": "R4",
       "recovery_ex5_sha256": "8b849211801267d66a3891605132031f750e4395c4179760477486f9f39a92e8",
       "source_commit_local": "5b7197ccdceadec9dc1f0b0021eec0cba6c81c85",
       "synthetic_probe": "EIGHT_TESTER/knowledge/R34_CN.md",
-      "private_recovery_zip_sha256": "7aba62b3050527a808ccfcba2ae682f769b0e4de2893fb91fca2dacb73316799",
+      "private_recovery_zip_sha256": "cdd213896ef981bec325e1b5339136e60f7814f531eed20ef992ea0ce822b491",
+      "private_r39_recovery_zip_sha256": "7aba62b3050527a808ccfcba2ae682f769b0e4de2893fb91fca2dacb73316799",
       "private_r4_recovery_zip_sha256": "2725e4d275d693423d4fd2b6bd67fd8b5789a1fc430e48bbbbc5932742bfb644",
       "s4_entry_reserve_development": 4,
       "s7_scope_engineering": 1,
@@ -44,8 +47,10 @@
       "private_r5_recovery_zip_sha256": "8f1ded53fe353403b0f390725d4cfe68854db0bebafbd442eb48fab7c91cf56b",
       "reserve_decision": "RETAIN_R4_HOLD_R7",
       "s7_scope_candidate": "R8_SYNTHETIC_ONLY_REAL_S7_DISABLED",
-      "full_replay": "REPLAY_VERIFIED_4_VFI_4_RESERVE_12_HSS_I18_S7_AND_SCOPE",
-      "queue_sha256": "5f060f04e31c75d134af7b0f8911257c736ca7a6d5b9739b5468e1dd2cf915fc"
+      "s4_headroom_development": 4,
+      "headroom_decision": "RETAIN_R4_HOLD_R10",
+      "full_replay": "REPLAY_VERIFIED_4_VFI_4_RESERVE_4_HEADROOM_12_HSS_I18_S7_SCOPE_AND_OVERLAY",
+      "queue_sha256": "dcb9a1e3ec0d8ab4be2910ec4f452576f29ca9b508d65af5eff6ec94f6d69340"
     },
     "score": null,
     "score_status": "SCORE_TARGETS_UNSET",
@@ -55,7 +60,10 @@
     "live": false,
     "s4_reserve_control": "EIGHT_TESTER/knowledge/R37_CN.md",
     "s7_history": "EIGHT_TESTER/knowledge/R38_CN.md",
-    "s7_admission": "EIGHT_TESTER/knowledge/R39_CN.md"
+    "s7_admission": "EIGHT_TESTER/knowledge/R39_CN.md",
+    "s4_execution": "EIGHT_TESTER/knowledge/R40_CN.md",
+    "s7_native": "EIGHT_TESTER/knowledge/R41_CN.md",
+    "simultaneous_requests": "EIGHT_TESTER/knowledge/R42_CN.md"
   },
   "plan_b_20261205": {
     "evidence": "PLANB_STARTUP_20261202/README_CN.md",
@@ -67,7 +75,7 @@
     "requires_user_approval_for_pr": 27
   },
   "schema": "TRADINGBRAIN_CURRENT_V1",
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-21",
   "plan_b_phase1": {
     "status": "INDEPENDENT_REVIEW_COMPLETE_WITH_LIMITATIONS",
     "claude_review_commit": "56bba07e423b6a88c9aef0d9d38df5104db59bb5",

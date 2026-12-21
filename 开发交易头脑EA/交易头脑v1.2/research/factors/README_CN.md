@@ -1,6 +1,8 @@
 # V1.2 黄金因子研究库
 
-**最新清单见 [research-queue.json](research-queue.json)。** [同步脚本](Sync-Research.ps1) 连接四场 S4 配对、174 个机会的[路径归因](../EIGHT_TESTER/knowledge/R32_CN.md)、十二场 S8 及 [R4 回归](../EIGHT_TESTER/knowledge/R33_CN.md)。在本目录运行 `./Sync-Research.ps1 -Archive <新的归档目录>`，脚本按本批证据摘要作核对，拒绝不同批次和证据漂移，重复输入复用同一快照。未决清单与双签账本分开。S4 保留 VFI、先查风险；S8 窗口不排名，先补开发样本。两批记录均不触发自动下单或实盘参数变更。
+**研究队列 schema 5**　[最新清单](research-queue.json)将执行风险与信号因子分开。原 S4 VFI 保留，R7 入场预留与 R10 可用金额预留均未晋级。S8 的 12 个对照单元只覆盖 11 个独立触发、2 个实际成交机会，继续保留 M5 主试和 M15 对照，前 1、2、3 根 Tick 量最大值三种口径不排名。运行 `./Sync-Research.ps1 -Archive <输出目录>` 可按冻结证据更新清单，输入没有变化时复用原快照。
+
+[完整复算](Invoke-Research.ps1)依次检查 S4 四场 VFI、四场入场预留、四场预算预留与保护时钟，以及 S8 十二场。提供 `-I18Package` 时额外核对 S7 闭柱身份、日账本、6410 控制与候选、并行重叠及同毫秒额度。未提供时相关检查为 false。运行需本机私有原始档案。PowerShell 负责离线校验，EA 自行处理交易与保护。研究队列可重复轮询，未设常驻服务，不自动晋级或下单。
 
 [自动采集 S4](paired/Watch-Paired.ps1) 和 [自动采集 S8](../EIGHT_TESTER/analysis/Watch-Hss.ps1) 支持限次轮询。采集完成后可复算 [S4 机会](../EIGHT_TESTER/analysis/Match-Vfi.ps1) 和 [S8 成交](../EIGHT_TESTER/analysis/Audit-Executions.ps1)，再同步待办。新批次需登记新策略版本、窗口和证据，脚本不会把未复核批次自行批准。原始发现队列仅供追溯。
 

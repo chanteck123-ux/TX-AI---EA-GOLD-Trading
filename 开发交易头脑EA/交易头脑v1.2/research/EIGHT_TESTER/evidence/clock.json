@@ -1,0 +1,100 @@
+{
+  "clock": "Quote snapshots and DEAL_TIME_MSC",
+  "server_effective_ms": null,
+  "months": {
+    "T8_R9_S4_JUNE": {
+      "requests": 24,
+      "confirmed_same_ticket_and_sl": 24,
+      "closed_instead": [],
+      "pre_quote_differs_from_cache": 0,
+      "quote_gap_ms": [
+        198.0,
+        208.0
+      ],
+      "machine_elapsed_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "T8_R9_S4_AUG": {
+      "requests": 29,
+      "confirmed_same_ticket_and_sl": 28,
+      "closed_instead": [
+        {
+          "position": 102,
+          "direction": -1,
+          "retcode": 3,
+          "last_error": 4756,
+          "old_sl": 4615.8200000000,
+          "old_tp": 4594.8400000000,
+          "requested_sl": 4607.8300000000,
+          "quote_before_msc": 1787767372539,
+          "quote_after_msc": 1787767372741,
+          "exit_msc": 1787767372640,
+          "exit_server": "2026.08.26 18:02:52.640",
+          "exit_minus_before_ms": 101,
+          "after_minus_exit_ms": 101,
+          "exit_reason": 5,
+          "net_usd": 13.2700000000,
+          "modification_confirmed": false
+        }
+      ],
+      "pre_quote_differs_from_cache": 0,
+      "quote_gap_ms": [
+        190.0,
+        204.0
+      ],
+      "machine_elapsed_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "T8_R10_S4_JUNE": {
+      "requests": 22,
+      "confirmed_same_ticket_and_sl": 22,
+      "closed_instead": [],
+      "pre_quote_differs_from_cache": 0,
+      "quote_gap_ms": [
+        198.0,
+        208.0
+      ],
+      "machine_elapsed_ms": [
+        0.0,
+        0.0
+      ]
+    },
+    "T8_R10_S4_AUG": {
+      "requests": 30,
+      "confirmed_same_ticket_and_sl": 29,
+      "closed_instead": [
+        {
+          "position": 104,
+          "direction": -1,
+          "retcode": 3,
+          "last_error": 4756,
+          "old_sl": 4615.8200000000,
+          "old_tp": 4594.8400000000,
+          "requested_sl": 4607.8300000000,
+          "quote_before_msc": 1787767372539,
+          "quote_after_msc": 1787767372741,
+          "exit_msc": 1787767372640,
+          "exit_server": "2026.08.26 18:02:52.640",
+          "exit_minus_before_ms": 101,
+          "after_minus_exit_ms": 101,
+          "exit_reason": 5,
+          "net_usd": 13.2700000000,
+          "modification_confirmed": false
+        }
+      ],
+      "pre_quote_differs_from_cache": 0,
+      "quote_gap_ms": [
+        190.0,
+        203.0
+      ],
+      "machine_elapsed_ms": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
