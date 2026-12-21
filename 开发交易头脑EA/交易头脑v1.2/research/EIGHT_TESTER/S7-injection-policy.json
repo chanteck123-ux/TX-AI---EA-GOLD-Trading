@@ -1,0 +1,48 @@
+{
+  "id": "R44",
+  "scope": "S7_TESTER_ONLY",
+  "role": "S7_ISOLATED_TESTER_FAULT_ONLY",
+  "candidate": {
+    "expert": "TB_S7_R41_FAULT",
+    "source_sha256": "e24dcb21927fe5d24481dca478ca308e5bb82cc9822217fd0000d61817ae44c1"
+  },
+  "budget": {
+    "compile": 1,
+    "native": 1,
+    "optimization": 0
+  },
+  "symbol": "GOLD",
+  "period": "M5",
+  "currency": "USD",
+  "leverage": 1000,
+  "model": 4,
+  "months": {
+    "JUNE": {
+      "from_date": "2026.06.01",
+      "to_date": "2026.07.01",
+      "deposit": 500,
+      "execution_delay_ms": 250
+    }
+  },
+  "settings": "R43 with one isolated post-maintenance fault. No normal deployment or promotion. No real history or terminal data edits. SET changes audit names only.",
+  "hypothesis": "Corrupt exactly one in-memory frozen signature after the first complete setup and restore the original. Both admissions must reject with DAILY_LEDGER_UNRESOLVED and sticky DONE_CHANGED. Exactly one matching history change and one passing injection, original net and count preserved. End of month natural gate calls must increase and no new order, fill, binding or settlement may be made. Fail closed until a separate recovery process. This is a diagnostic, not a performance comparison.",
+  "local_driver": "Run-S7Study.ps1",
+  "runner": "CCD95A9AFCCB9D509D1DE851B18CBCABA1628F058208DCAD15D682D468672293",
+  "driver_origin": "44be3dc9b79d1be7bdb23f257338d16a3ea0c6d9f0ffba8075fe258f690376f2",
+  "compiler": "197DC3A0BF13409832EFC229530C9D834E8259C75EA31ADBDF989901FB704B01",
+  "terminal": "FD9BBF7214ED3583C49AF6816F243FF68245C1754E054B7A3DFB7B82E544CD82",
+  "score": null,
+  "score_status": "SCORE_TARGETS_UNSET",
+  "oos": false,
+  "live": false,
+  "control_policy": "6EF8AB8F18E3D5B93CEF1D5E86E1E6AF81840B6FFC1B9432F630D3AFCA4EADC0",
+  "unproven": [
+    "persistence",
+    "actual broker corrections",
+    "mixed portfolios",
+    "ownership and pending cancellation",
+    "sixth close on real market history",
+    "multi-fill lifecycle"
+  ],
+  "prior_policy": "F686C33DF56BBE7609D89728115CDA90BC89A8A5B1E5124D8FA11D931FAB3996"
+}
