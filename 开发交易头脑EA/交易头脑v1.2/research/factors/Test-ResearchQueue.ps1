@@ -31,6 +31,7 @@ try {
     $paths+='../EIGHT_TESTER/evidence/entry-risk.json'
     $paths+='../EIGHT_TESTER/evidence/reserve-results.json'
     $paths+='../EIGHT_TESTER/evidence/headroom.json','../EIGHT_TESTER/evidence/clock.json'
+    $paths+='../EIGHT_TESTER/evidence/midpoint.json'
     foreach($path in $paths){Copy-Item -LiteralPath "$PSScriptRoot/$path" -Destination "$f/$path"}
     $tool="$f/Sync-Research.ps1"
     $archive=Join-Path $root 'snapshots'
@@ -84,7 +85,11 @@ try {
     $sizing.decision=$h.status
     $sizing.months.JUNE.candidate.sizing.max_planned_pct_of_logged_hard=91
     Confirm-Rejection {Get-HeadroomDecision $sizing $clock} 'sizing cap' 'Unverified headroom comparison'
-    Confirm-Queue ($q.schema -eq 5 -and $q.evidence.Count -eq $paths.Count -and $rows.Count -eq 4 -and ($rows|Measure-Object above_reserve -Sum).Sum -eq 71 -and
+    Confirm-Queue ($q.S4.midpoint.runs -eq 2 -and !$q.S4.midpoint.promotion -and
+        $q.S4.midpoint.status -ceq 'RETAIN_R4_HOLD_R11') 'no adoption after increased August overrun count'
+    Confirm-Queue ($q.S4.midpoint.months.JUNE.overruns -eq 0 -and $q.S4.midpoint.months.AUG.overruns -eq 1 -and
+        $q.S4.midpoint.months.AUG.closed_instead -eq 3) 'keep closures distinct from stop acknowledgements'
+    Confirm-Queue ($q.schema -eq 6 -and $q.evidence.Count -eq $paths.Count -and $rows.Count -eq 4 -and ($rows|Measure-Object above_reserve -Sum).Sum -eq 71 -and
         ($rows|Measure-Object covered -Sum).Sum -eq 60 -and ($rows|Measure-Object overruns -Sum).Sum -eq 11 -and
         ($rows|Measure-Object at_min_lot -Sum).Sum -eq 11) 'budget versus reserve'
     Confirm-Queue ((($rows|ForEach-Object {Get-Cents $_.net_on_overrun_trades_usd})|Measure-Object -Sum).Sum -eq -227) 'net overrun trades'

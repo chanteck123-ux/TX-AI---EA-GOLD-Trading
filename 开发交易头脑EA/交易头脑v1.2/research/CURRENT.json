@@ -1,6 +1,6 @@
 {
   "latest_research_snapshot": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "scope": "RESEARCH_BRANCH_ONLY",
     "main_observed": "2596a89fa0aa649e6c41ccc90a8a8c983c7ca41f",
     "published_contract": "v1.1",
@@ -29,8 +29,8 @@
       "s8_development": 12,
       "engineering_attempts": 12,
       "s8_repair_replays": 5,
-      "archived_native_receipts": 42,
-      "additional_separate_s7_runs": 4,
+      "archived_native_receipts": 44,
+      "additional_separate_s7_runs": 7,
       "s7_native_study_setups": 76,
       "failed_engineering_diagnostic": "T8_R3_BASE",
       "failed_compile_no_tester": "R2",
@@ -49,8 +49,12 @@
       "s7_scope_candidate": "R8_SYNTHETIC_ONLY_REAL_S7_DISABLED",
       "s4_headroom_development": 4,
       "headroom_decision": "RETAIN_R4_HOLD_R10",
-      "full_replay": "REPLAY_VERIFIED_4_VFI_4_RESERVE_4_HEADROOM_12_HSS_I18_S7_SCOPE_AND_OVERLAY",
-      "queue_sha256": "dcb9a1e3ec0d8ab4be2910ec4f452576f29ca9b508d65af5eff6ec94f6d69340"
+      "s4_midpoint_development": 2,
+      "midpoint_decision": "RETAIN_R4_HOLD_R11",
+      "s7_history": "MATCHED_SINGLE_PAIR_DIAGNOSTIC",
+      "s7_corruption_probe": "VERIFIED_ISOLATED_STICKY_HISTORY_FAULT",
+      "full_replay": "REPLAY_VERIFIED_4_VFI_4_RESERVE_4_HEADROOM_2_MIDPOINT_12_HSS_S7_HISTORY_FAULT_AND_OVERLAY",
+      "queue_sha256": "71b1440ce57bca7cd7dad53112702878d480796460ac05089723f37c3797c4b5"
     },
     "score": null,
     "score_status": "SCORE_TARGETS_UNSET",
@@ -63,7 +67,9 @@
     "s7_admission": "EIGHT_TESTER/knowledge/R39_CN.md",
     "s4_execution": "EIGHT_TESTER/knowledge/R40_CN.md",
     "s7_native": "EIGHT_TESTER/knowledge/R41_CN.md",
-    "simultaneous_requests": "EIGHT_TESTER/knowledge/R42_CN.md"
+    "simultaneous_requests": "EIGHT_TESTER/knowledge/R42_CN.md",
+    "s4_midpoint_and_s7_history": "EIGHT_TESTER/knowledge/R43_CN.md",
+    "s7_history_fault": "EIGHT_TESTER/knowledge/R44_CN.md"
   },
   "plan_b_20261205": {
     "evidence": "PLANB_STARTUP_20261202/README_CN.md",
@@ -75,7 +81,7 @@
     "requires_user_approval_for_pr": 27
   },
   "schema": "TRADINGBRAIN_CURRENT_V1",
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-22",
   "plan_b_phase1": {
     "status": "INDEPENDENT_REVIEW_COMPLETE_WITH_LIMITATIONS",
     "claude_review_commit": "56bba07e423b6a88c9aef0d9d38df5104db59bb5",

@@ -1,5 +1,5 @@
 {
-  "schema": 5,
+  "schema": 6,
   "role": "USED_DEVELOPMENT_DIAGNOSTIC_ONLY",
   "evidence": {
     "paired/results.json": "166e1d0a70fb7459bf10cc7b90854bccbc943d8a77d0506d0152bf1616882da0",
@@ -10,7 +10,8 @@
     "../EIGHT_TESTER/evidence/R4-regression.json": "d20ae2395272c64ce583a9b50c22165eba402db3e0b0e70e49637b3390284c4f",
     "../EIGHT_TESTER/evidence/reserve-results.json": "1a626bb454aa010618829d24be08f7568ab2f78cf65cc65ea71f7e605ee8020c",
     "../EIGHT_TESTER/evidence/headroom.json": "048afe782bdb922dad1137fccd82d8c3b9cef0254dccf0ef55c5eea92eddc9fa",
-    "../EIGHT_TESTER/evidence/clock.json": "141e08567d192071d7869fd4723922b820957699057e937dab7f1dbee3c702be"
+    "../EIGHT_TESTER/evidence/clock.json": "141e08567d192071d7869fd4723922b820957699057e937dab7f1dbee3c702be",
+    "../EIGHT_TESTER/evidence/midpoint.json": "71f6a571fbf1d3dbf13bccf894b233581c6a620e4cfaf0a3d96c8f7be6635f18"
   },
   "score": null,
   "score_status": "SCORE_TARGETS_UNSET",
@@ -183,9 +184,53 @@
       "promotion": false,
       "changes_live_config": false
     },
+    "midpoint": {
+      "status": "RETAIN_R4_HOLD_R11",
+      "runs": 2,
+      "months": {
+        "JUNE": {
+          "complete": 48,
+          "overruns": 0,
+          "versus_R9": {
+            "net_usd": 25.14,
+            "equity_dd_usd": -2.39,
+            "equity_relative_pct": -0.4306929,
+            "native_pf": 0.12690236,
+            "trades": -2.0,
+            "matched_lots": -0.03,
+            "explicit_net_cost_usd": -0.22,
+            "explicit_net_cost_usd_per_lot": 0.02797203,
+            "overruns": -5
+          },
+          "closed_instead": 0,
+          "flags": []
+        },
+        "AUG": {
+          "complete": 57,
+          "overruns": 1,
+          "versus_R9": {
+            "net_usd": 15.75,
+            "equity_dd_usd": -0.09,
+            "equity_relative_pct": -0.14256932,
+            "native_pf": 0.11233709,
+            "trades": 1.0,
+            "matched_lots": -0.02,
+            "explicit_net_cost_usd": -0.1,
+            "explicit_net_cost_usd_per_lot": 0.08220436,
+            "overruns": 1
+          },
+          "closed_instead": 3,
+          "flags": [
+            "MORE_OVERRUNS_THAN_R10"
+          ]
+        }
+      },
+      "promotion": false
+    },
     "next": [
       "RETAIN_CONTROL_JUNE",
       "RETAIN_CONTROL_AUG",
+      "TRACE_AUGUST_OVERBUDGET_FILL_AT_MINIMUM_LOT_BEFORE_NEW_SIZING",
       "RECONCILE_RESIDUAL_FILL_OVERRUNS_AT_FIXED_RISK",
       "ATTRIBUTE_ENTRY_TIMING_AND_BUDGET_PATH_BEFORE_NEW_ARM",
       "RETAIN_R4_NO_PARAMETER_ROLLOUT",

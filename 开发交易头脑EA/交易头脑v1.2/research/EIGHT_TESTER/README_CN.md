@@ -1,6 +1,6 @@
 # 八策略执行接口候选与黄金 HSS 回测
 
-**当前进度**　[成交超预算与止损时序](knowledge/R40_CN.md)已做四场原生对照。[S7 独立 EA](knowledge/R41_CN.md)已用真实历史成交核对 76 个完整交易。原八路引擎仍只允许 S4、S8 的信号，S7 尚未接入共享执行器。[跨路重叠及额度](knowledge/R42_CN.md)采用独立交易档案复算。正式接口为 main 的 v1.1。尚无八路同账户业绩或部署许可。
+**当前进度**　[成交超预算与止损时序](knowledge/R40_CN.md)及[5% 预留](knowledge/R43_CN.md)已做六场原生对照，保留 R4。[S7 独立 EA](knowledge/R41_CN.md)已用真实历史成交核对 76 个完整交易，另已验证[历史不一致时阻断新增风险](knowledge/R44_CN.md)。原八路引擎仍只允许 S4、S8 的信号，S7 尚未接入共享执行器。[跨路重叠及额度](knowledge/R42_CN.md)采用独立交易档案复算。正式接口为 main 的 v1.1。尚无八路同账户业绩或部署许可。
 
 **最新进度**　[S4 两档入场预留回测](knowledge/R37_CN.md) 已完成四场。4 Tick 档六月多赚 26.37 USD，但超预算从 5 次增至 6 次，八月少赚 0.21 USD。保留 R4。另见 [Claude Code 复核](knowledge/CLAUDE_R37_CN.md)、[S7 原始日账](knowledge/R38_CN.md) 与 [96 项合成准入检查](knowledge/R39_CN.md)。S7 没有接通真实账本。各版本分开验证，本轮没有发布合并版。
 

@@ -49,6 +49,9 @@ for($i=1;$i -le $Passes;$i++){
     Compare-Proof 'R4-regression' (Read-Analysis 'Check-Regression' @('-Lab',$Lab,'-Revision','R4'))
     Compare-Proof 'reserve-results' (Read-Analysis 'Audit-Reserve' @('-Lab',$Lab))
     Compare-Proof 'headroom' (Read-Analysis 'Test-Headroom' @('-Lab',$Lab))
+    Compare-Proof 'midpoint' (Read-Analysis 'Test-Midpoint' @('-Lab',$Lab,'-PolicySha','EC2104E89310F439314CCAFB7B4CB671B4635A6F00F50ED0D8C15575392E4F0D'))
+    Compare-Proof 'S7-injection' (Read-Analysis 'Test-S7Injection' @('-Lab',$Lab,'-PolicySha','15C4F4309DFA7B0979DB1A56A9414CB64BBBA4C694AD173742C5137C9FFA4AE3'))
+    Compare-Proof 'overrun-trace' (Read-Analysis 'Test-OverrunTrace' @('-Lab',$Lab))
     Compare-Proof 'clock' (Read-Analysis 'Test-ProtectionClock' @('-Lab',$Lab))
     Compare-Proof 'S7-scope' (Read-Analysis 'Audit-S7Scope' @('-Lab',$Lab))
     if($I18Package){
@@ -59,6 +62,9 @@ for($i=1;$i -le $Passes;$i++){
         Compare-Proof 'S7-native' (Read-Analysis 'Test-S7Native' @('-Package',$I18Package,'-Control',"$Lab/r41control",
             '-ControlPolicySha','6EF8AB8F18E3D5B93CEF1D5E86E1E6AF81840B6FFC1B9432F630D3AFCA4EADC0','-Study',"$Lab/r41",
             '-PolicySha','8A492FCD1D284F1F7C0DD1B33A2A8A05D1AEA5F5507C3225192E9121F08ECA88'))
+        Compare-Proof 'S7-history' (Read-Analysis 'Test-S7Native' @('-Package',$I18Package,'-Control',"$Lab/r41control",
+            '-ControlPolicySha','6EF8AB8F18E3D5B93CEF1D5E86E1E6AF81840B6FFC1B9432F630D3AFCA4EADC0','-Study',"$Lab/r43",
+            '-PolicySha','F686C33DF56BBE7609D89728115CDA90BC89A8A5B1E5124D8FA11D931FAB3996'))
     }
     $queue=& "$PSScriptRoot/Sync-Research.ps1" -Archive "$OutDir/queue"
     $q=$queue|ConvertFrom-Json
@@ -66,6 +72,8 @@ for($i=1;$i -le $Passes;$i++){
         S4_headroom=$q.S4.headroom.runs;S4_overruns_after=$q.S4.headroom.candidate_overruns;protection_clock_checked=$true;
         S7_identity_checked=[bool]$I18Package;parallel_overlay_checked=[bool]$I18Package;
         S7_native_checked=[bool]$I18Package;collision_cap_checked=[bool]$I18Package;
+        S4_midpoint=$q.S4.midpoint.runs;S4_midpoint_status=$q.S4.midpoint.status;S4_august_trace_checked=$true;
+        S7_history_change_checked=[bool]$I18Package;S7_fault_checked=$true;
         S7_history_checked=[bool]$I18Package;S7_admission_rechecked=$true;S8=$s8.completed;S4_next=$q.S4.state;S8_next=$q.S8.state;
         setups=$q.S8.distinct_triggers;filled=$q.S8.filled_opportunities;approval=$false;new_orders=0}|ConvertTo-Json -Compress
     break

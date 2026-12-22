@@ -1,0 +1,134 @@
+{
+  "status": "MATCHED_AUGUST_INCIDENT",
+  "scope": "USED_DEVELOPMENT_SINGLE_SETUP_ONLY",
+  "strategy": "S4",
+  "side": "BUY",
+  "signal_server": "2026.08.19 16:00:00.070",
+  "tick_size": 0.0100000000,
+  "lots": 0.0100000000,
+  "sl": 4424.5500000000,
+  "usd_per_tick": 0.0100000000000000000000000000,
+  "entry_reserve_ticks": 2,
+  "stop_reserve_ticks": 2,
+  "other_reserve_usd_per_lot": 15,
+  "cost_calibrated": false,
+  "nominal_delay_ms": 250,
+  "arms": {
+    "R9": {
+      "receipt": "03B09490AC49D17159EC0C74D6FE95ABBE5FFDB120AA67C211B834291DC9657C",
+      "holdback_pct": 0,
+      "denial_transitions": [
+        {
+          "ms_after_signal": 0,
+          "reason": "MIN_LOT_OVER_RISK"
+        }
+      ],
+      "hard_usd": 10.7026000000,
+      "usable_usd": 10.7026000000,
+      "reservation_quote": "2026.08.19 16:00:07.939",
+      "planned_price": 4434.9300000000,
+      "reserved_usd": 10.5700000000,
+      "filled": "2026.08.19 16:00:08.189",
+      "deal_price": 4434.6000000000,
+      "adverse_ticks": -33.0,
+      "initial_risk_usd": 10.2200000000,
+      "overrun_close": null,
+      "exit": "2026.08.19 16:06:06.695",
+      "exit_reason": 4,
+      "exit_price": 4424.4800000000,
+      "gross_usd": -10.1200000000,
+      "commission_usd": -0.0800000000,
+      "net_usd": -10.2000000000
+    },
+    "R10": {
+      "receipt": "B4F875D6E114C3E110AC5AEB4684D99F1A6ED6104F31A9E076E0616CBAB49476",
+      "holdback_pct": 10,
+      "denial_transitions": [
+        {
+          "ms_after_signal": 0,
+          "reason": "MIN_LOT_OVER_RISK"
+        },
+        {
+          "ms_after_signal": 7155,
+          "reason": "ENTRY_HEADROOM"
+        },
+        {
+          "ms_after_signal": 8261,
+          "reason": "MIN_LOT_OVER_RISK"
+        },
+        {
+          "ms_after_signal": 8361,
+          "reason": "ENTRY_HEADROOM"
+        },
+        {
+          "ms_after_signal": 8479,
+          "reason": "MIN_LOT_OVER_RISK"
+        },
+        {
+          "ms_after_signal": 8576,
+          "reason": "ENTRY_HEADROOM"
+        }
+      ],
+      "hard_usd": 11.1798000000,
+      "usable_usd": 10.0618200000,
+      "reservation_quote": "2026.08.19 16:00:10.139",
+      "planned_price": 4434.1900000000,
+      "reserved_usd": 9.8300000000,
+      "filled": "2026.08.19 16:00:10.389",
+      "deal_price": 4434.2800000000,
+      "adverse_ticks": 9.0,
+      "initial_risk_usd": 9.9000000000,
+      "overrun_close": null,
+      "exit": "2026.08.19 16:06:06.695",
+      "exit_reason": 4,
+      "exit_price": 4424.4800000000,
+      "gross_usd": -9.8000000000,
+      "commission_usd": -0.0800000000,
+      "net_usd": -9.8800000000
+    },
+    "R11": {
+      "receipt": "13B3C08BC3CEB88A33AC9357B2FC1AA0F37C4E51EA4230F7997A3B29991FC3B5",
+      "holdback_pct": 5,
+      "denial_transitions": [
+        {
+          "ms_after_signal": 0,
+          "reason": "MIN_LOT_OVER_RISK"
+        },
+        {
+          "ms_after_signal": 7155,
+          "reason": "ENTRY_HEADROOM"
+        },
+        {
+          "ms_after_signal": 7355,
+          "reason": "MIN_LOT_OVER_RISK"
+        },
+        {
+          "ms_after_signal": 7456,
+          "reason": "ENTRY_HEADROOM"
+        }
+      ],
+      "hard_usd": 10.9190000000,
+      "usable_usd": 10.3730500000,
+      "reservation_quote": "2026.08.19 16:00:08.128",
+      "planned_price": 4434.6000000000,
+      "reserved_usd": 10.2400000000,
+      "filled": "2026.08.19 16:00:08.378",
+      "deal_price": 4435.6500000000,
+      "adverse_ticks": 105.0,
+      "initial_risk_usd": 11.2700000000,
+      "overrun_close": {
+        "risk_above_hard_usd": 0.3510000000,
+        "before_close_quote": "2026.08.19 16:00:08.431",
+        "before_close_quote_minus_fill_ms": 53,
+        "exit_minus_before_close_quote_ms": 250,
+        "confirmed": true
+      },
+      "exit": "2026.08.19 16:00:08.681",
+      "exit_reason": 3,
+      "exit_price": 4435.2700000000,
+      "gross_usd": -0.3800000000,
+      "commission_usd": -0.0800000000,
+      "net_usd": -0.4600000000
+    }
+  }
+}

@@ -68,6 +68,26 @@ $review=Get-ReserveDecision $trial
 $sizing=Get-FrozenEvidence '../EIGHT_TESTER/evidence/headroom.json' '048afe782bdb922dad1137fccd82d8c3b9cef0254dccf0ef55c5eea92eddc9fa'
 $clock=Get-FrozenEvidence '../EIGHT_TESTER/evidence/clock.json' '141e08567d192071d7869fd4723922b820957699057e937dab7f1dbee3c702be'
 $headroom=Get-HeadroomDecision $sizing $clock
+$mid=Get-FrozenEvidence '../EIGHT_TESTER/evidence/midpoint.json' '71f6a571fbf1d3dbf13bccf894b233581c6a620e4cfaf0a3d96c8f7be6635f18'
+if($mid.status -cne 'RECONCILED' -or $mid.id -cne 'S4_MIDPOINT_01' -or $mid.live -or $mid.approved -or
+   $mid.decision -cne 'RETAIN_R4_HOLD_R11' -or $mid.flags -cnotcontains 'AUG_MORE_OVERRUNS_THAN_R10'){
+    throw 'Midpoint policy or disposition changed'
+}
+$midpoint=[ordered]@{status=$mid.decision;runs=2;months=[ordered]@{};promotion=$false}
+foreach($month in 'JUNE','AUG'){
+    $sample=$mid.months[$month];$test=$sample.R11;$delta=$sample.versus_R9.test_minus_base
+    if($test.id -cne "T8_R11_S4_$month" -or $test.headroom_pct -ne 5 -or
+       $test.sizing.max_planned_pct_of_logged_hard -gt 95.000001 -or !$test.protection.consistent -or
+       $test.entry.overruns -ne $test.protection.overrun_closes -or $test.protection.new_risk_events_during_locks -or
+       $sample.versus_R9.matched -ne $attribution[$month].matched -or
+       $sample.R9.evidence.ex5_sha256 -ine $sizing.months[$month].control.evidence.ex5_sha256 -or
+       $sample.R10.evidence.ex5_sha256 -ine $sizing.months[$month].candidate.evidence.ex5_sha256){
+        throw "Midpoint verification failed $month"
+    }
+    $midpoint.months[$month]=[ordered]@{complete=$test.trades;overruns=$test.entry.overruns;versus_R9=$delta
+        closed_instead=$test.protection.closed_without_modification_confirmation;flags=$sample.flags}
+}
+$s4Tasks.Add('TRACE_AUGUST_OVERBUDGET_FILL_AT_MINIMUM_LOT_BEFORE_NEW_SIZING')
 foreach($month in 'JUNE','AUG'){
     if($headroom.months[$month].matched -ne $attribution[$month].matched -or
        $sizing.months[$month].control.trades -ne $rd.runs["T8_R4_S4_$month"].trades){throw 'Headroom baseline mismatch'}
@@ -113,11 +133,11 @@ if($below.Count){$s8Tasks.Add('REVIEW_S8_SUB_ONE_R_FILL_WITHOUT_MOVING_INITIAL_S
 $noTrade=@($hss.pairs|Where-Object assessment -ceq 'NO_TRADE_IN_ONE_OR_BOTH').Count
 if($noTrade){$s8Tasks.Add('REQUIRE_NEW_DEVELOPMENT_OPPORTUNITIES_BEFORE_WINDOW_SELECTION')}
 $result=[ordered]@{
-    schema=5; role='USED_DEVELOPMENT_DIAGNOSTIC_ONLY'; evidence=$receipts
+    schema=6; role='USED_DEVELOPMENT_DIAGNOSTIC_ONLY'; evidence=$receipts
     score=$null; score_status='SCORE_TARGETS_UNSET'; weights=$on.weight_version
     S4=[ordered]@{candidate='S4_REMOVE_v1';runs=$on.completed;result=$on.economic_rule;state=$on.result
         review_complete=$false;matched_attribution=$attribution;entry_reserve=$entry;reserve_comparison=$review
-        headroom=$headroom;next=$s4Tasks.ToArray()}
+        headroom=$headroom;midpoint=$midpoint;next=$s4Tasks.ToArray()}
     S8=[ordered]@{candidate=$hss.family;runs=$hss.completed;result=$hss.state;state='HOLD_FOR_DATA'
         distinct_triggers=$d.triggers;filled_opportunities=$d.closed;below_gross_one_R_at_fill=$below.Count
         no_trade_pairs=$noTrade;fixed_stop_audit=$reward;next=$s8Tasks.ToArray()}
