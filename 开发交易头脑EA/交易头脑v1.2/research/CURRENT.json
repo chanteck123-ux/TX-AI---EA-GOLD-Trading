@@ -54,7 +54,7 @@
       "s7_history": "MATCHED_SINGLE_PAIR_DIAGNOSTIC",
       "s7_corruption_probe": "VERIFIED_ISOLATED_STICKY_HISTORY_FAULT",
       "full_replay": "REPLAY_VERIFIED_4_VFI_4_RESERVE_4_HEADROOM_2_MIDPOINT_12_HSS_S7_HISTORY_FAULT_AND_OVERLAY",
-      "queue_sha256": "71b1440ce57bca7cd7dad53112702878d480796460ac05089723f37c3797c4b5"
+      "queue_sha256": "b55a2ef5a675c65b63ce5ec6fa90df5d4afc0e14c2b2955ada0c2371efa63536"
     },
     "score": null,
     "score_status": "SCORE_TARGETS_UNSET",
@@ -69,6 +69,7 @@
     "s7_native": "EIGHT_TESTER/knowledge/R41_CN.md",
     "simultaneous_requests": "EIGHT_TESTER/knowledge/R42_CN.md",
     "s4_midpoint_and_s7_history": "EIGHT_TESTER/knowledge/R43_CN.md",
+    "historical_matrix_static_recheck": "EIGHT_TESTER/evidence/migration-scope.json",
     "s7_history_fault": "EIGHT_TESTER/knowledge/R44_CN.md"
   },
   "plan_b_20261205": {

@@ -32,6 +32,7 @@ try {
     $paths+='../EIGHT_TESTER/evidence/reserve-results.json'
     $paths+='../EIGHT_TESTER/evidence/headroom.json','../EIGHT_TESTER/evidence/clock.json'
     $paths+='../EIGHT_TESTER/evidence/midpoint.json'
+    $paths+='../EIGHT_TESTER/evidence/overrun-trace.json'
     foreach($path in $paths){Copy-Item -LiteralPath "$PSScriptRoot/$path" -Destination "$f/$path"}
     $tool="$f/Sync-Research.ps1"
     $archive=Join-Path $root 'snapshots'
@@ -87,6 +88,9 @@ try {
     Confirm-Rejection {Get-HeadroomDecision $sizing $clock} 'sizing cap' 'Unverified headroom comparison'
     Confirm-Queue ($q.S4.midpoint.runs -eq 2 -and !$q.S4.midpoint.promotion -and
         $q.S4.midpoint.status -ceq 'RETAIN_R4_HOLD_R11') 'no adoption after increased August overrun count'
+    $incident=$q.S4.midpoint.incident
+    Confirm-Queue ($incident.adverse_ticks -eq 105 -and $incident.exit_delay_from_fill_ms -eq 303 -and
+        $incident.excess_risk_usd -eq 0.351 -and $incident.realized_net_usd -eq -0.46) 'planned exposure and realized net'
     Confirm-Queue ($q.S4.midpoint.months.JUNE.overruns -eq 0 -and $q.S4.midpoint.months.AUG.overruns -eq 1 -and
         $q.S4.midpoint.months.AUG.closed_instead -eq 3) 'keep closures distinct from stop acknowledgements'
     Confirm-Queue ($q.schema -eq 6 -and $q.evidence.Count -eq $paths.Count -and $rows.Count -eq 4 -and ($rows|Measure-Object above_reserve -Sum).Sum -eq 71 -and

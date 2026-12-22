@@ -11,7 +11,8 @@
     "../EIGHT_TESTER/evidence/reserve-results.json": "1a626bb454aa010618829d24be08f7568ab2f78cf65cc65ea71f7e605ee8020c",
     "../EIGHT_TESTER/evidence/headroom.json": "048afe782bdb922dad1137fccd82d8c3b9cef0254dccf0ef55c5eea92eddc9fa",
     "../EIGHT_TESTER/evidence/clock.json": "141e08567d192071d7869fd4723922b820957699057e937dab7f1dbee3c702be",
-    "../EIGHT_TESTER/evidence/midpoint.json": "71f6a571fbf1d3dbf13bccf894b233581c6a620e4cfaf0a3d96c8f7be6635f18"
+    "../EIGHT_TESTER/evidence/midpoint.json": "71f6a571fbf1d3dbf13bccf894b233581c6a620e4cfaf0a3d96c8f7be6635f18",
+    "../EIGHT_TESTER/evidence/overrun-trace.json": "5446e790edbca89effee6384376577779a43adad1b60e92b0a598167de6126d1"
   },
   "score": null,
   "score_status": "SCORE_TARGETS_UNSET",
@@ -225,12 +226,18 @@
           ]
         }
       },
-      "promotion": false
+      "promotion": false,
+      "incident": {
+        "adverse_ticks": 105.0,
+        "excess_risk_usd": 0.351,
+        "realized_net_usd": -0.46,
+        "exit_delay_from_fill_ms": 303
+      }
     },
     "next": [
       "RETAIN_CONTROL_JUNE",
       "RETAIN_CONTROL_AUG",
-      "TRACE_AUGUST_OVERBUDGET_FILL_AT_MINIMUM_LOT_BEFORE_NEW_SIZING",
+      "VERIFY_MINIMUM_LOT_EXECUTION_GAPS_WITH_FIXED_RISK_AND_DELAY_STRESS",
       "RECONCILE_RESIDUAL_FILL_OVERRUNS_AT_FIXED_RISK",
       "ATTRIBUTE_ENTRY_TIMING_AND_BUDGET_PATH_BEFORE_NEW_ARM",
       "RETAIN_R4_NO_PARAMETER_ROLLOUT",

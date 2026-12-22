@@ -87,7 +87,16 @@ foreach($month in 'JUNE','AUG'){
     $midpoint.months[$month]=[ordered]@{complete=$test.trades;overruns=$test.entry.overruns;versus_R9=$delta
         closed_instead=$test.protection.closed_without_modification_confirmation;flags=$sample.flags}
 }
-$s4Tasks.Add('TRACE_AUGUST_OVERBUDGET_FILL_AT_MINIMUM_LOT_BEFORE_NEW_SIZING')
+$trace=Get-FrozenEvidence '../EIGHT_TESTER/evidence/overrun-trace.json' '5446e790edbca89effee6384376577779a43adad1b60e92b0a598167de6126d1'
+$gap=$trace.arms.R11
+if($trace.status -cne 'MATCHED_AUGUST_INCIDENT' -or $trace.lots -ne 0.01 -or
+   $mid.months.AUG.R11.entry.overruns_at_min_lot -ne 1 -or !$gap.overrun_close.confirmed -or
+   [math]::Abs($gap.reserved_usd+($gap.adverse_ticks-$trace.entry_reserve_ticks)*$trace.usd_per_tick-$gap.initial_risk_usd) -gt 1e-7 -or
+   [math]::Abs($gap.initial_risk_usd-$gap.hard_usd-$gap.overrun_close.risk_above_hard_usd) -gt 1e-7 -or
+   [math]::Abs($gap.net_usd-$mid.months.AUG.R11.entry.net_on_overrun_trades_usd) -gt 1e-7){throw 'Incident mismatch'}
+$midpoint.incident=[ordered]@{adverse_ticks=$gap.adverse_ticks;excess_risk_usd=$gap.overrun_close.risk_above_hard_usd
+    realized_net_usd=$gap.net_usd;exit_delay_from_fill_ms=$gap.overrun_close.before_close_quote_minus_fill_ms+$gap.overrun_close.exit_minus_before_close_quote_ms}
+$s4Tasks.Add('VERIFY_MINIMUM_LOT_EXECUTION_GAPS_WITH_FIXED_RISK_AND_DELAY_STRESS')
 foreach($month in 'JUNE','AUG'){
     if($headroom.months[$month].matched -ne $attribution[$month].matched -or
        $sizing.months[$month].control.trades -ne $rd.runs["T8_R4_S4_$month"].trades){throw 'Headroom baseline mismatch'}

@@ -1,0 +1,122 @@
+{
+  "scope": "FROZEN_HISTORICAL_MATRIX_AND_STATIC_R11_ONLY",
+  "historical_matrix": "R3",
+  "historical_sha256": "074b4e5f41d839349cbbd7b49279188a247fe6c8f699ce282e7160d187c9576c",
+  "historical_verdict": "NOT_ACCEPTED",
+  "historical_rows": {
+    "PASS": [
+      "A1",
+      "A3",
+      "B1a",
+      "B3",
+      "C3",
+      "G1",
+      "G3",
+      "G6",
+      "H1",
+      "H5",
+      "I1",
+      "J3"
+    ],
+    "FAIL": [
+      "A2",
+      "B1b",
+      "B2",
+      "C1",
+      "D1",
+      "D2",
+      "D3",
+      "E1",
+      "F1",
+      "F2",
+      "G4",
+      "H2",
+      "H4"
+    ],
+    "UNTESTED": [
+      "A5",
+      "B4",
+      "B5",
+      "C2",
+      "D4",
+      "G2",
+      "I2",
+      "J1"
+    ],
+    "ASSUMPTION": [
+      "A4",
+      "A6",
+      "H3",
+      "J2"
+    ]
+  },
+  "historical_separate": {
+    "G5": "FAIL",
+    "F3": "UNTESTED"
+  },
+  "matrix_rescored": false,
+  "current_source": "R11",
+  "core_sha256": "f30546355f7bfd0a99ff51312c2ecff85df3099690349706fd9db349274a901e",
+  "bridge_sha256": "3f5d5b69bd6c5784d17f026492caa0e4ce88b2b300bc21eaa095ca14b05c7068",
+  "route_evidence": {
+    "lines": [
+      121,
+      325
+    ],
+    "allowed": [
+      "S4",
+      "S8"
+    ],
+    "standalone_S7_is_shared": false
+  },
+  "slot_evidence": {
+    "lines": [
+      3035,
+      3046,
+      3054
+    ],
+    "open_question": "One setup with two positions, unsettled and cancelled remainder"
+  },
+  "protection_evidence": {
+    "lines": [
+      3149,
+      3177
+    ],
+    "open_question": "Indeterminate modification while original position remains open"
+  },
+  "original_matrix_gaps": [
+    {
+      "id": "B1b",
+      "item": "entry delay 250 ms: fill TIME",
+      "status": "FAIL"
+    },
+    {
+      "id": "B4",
+      "item": "SL modify delay and effective time",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "C1",
+      "item": "ticks delivered during synchronous OrderSend",
+      "status": "FAIL"
+    },
+    {
+      "id": "D2",
+      "item": "partial fill",
+      "status": "FAIL"
+    },
+    {
+      "id": "D3",
+      "item": "unknown final state / timeout",
+      "status": "FAIL"
+    },
+    {
+      "id": "G4",
+      "item": "reservation scaled by remaining after partial fill",
+      "status": "FAIL"
+    }
+  ],
+  "shared_execution_verified": false,
+  "release": false,
+  "new_orders": 0
+}
